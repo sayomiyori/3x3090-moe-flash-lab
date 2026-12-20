@@ -1,0 +1,10 @@
+[ds4_xs_2gpu_tp2_uneven_off] 20/164 passed=20 (100.0%)
+[ds4_xs_2gpu_tp2_uneven_off] 40/164 passed=40 (100.0%)
+[ds4_xs_2gpu_tp2_uneven_off] 60/164 passed=60 (100.0%)
+[ds4_xs_2gpu_tp2_uneven_off] 80/164 passed=80 (100.0%)
+[ds4_xs_2gpu_tp2_uneven_off] 100/164 passed=99 (99.0%)
+[ds4_xs_2gpu_tp2_uneven_off] 120/164 passed=119 (99.2%)
+[ds4_xs_2gpu_tp2_uneven_off] 140/164 passed=139 (99.3%)
+[ds4_xs_2gpu_tp2_uneven_off] 160/164 passed=158 (98.8%)
+[ds4_xs_2gpu_tp2_uneven_off] 164/164 passed=162 (98.8%)
+HUMANEVAL ds4_xs_2gpu_tp2_uneven_off: passed=162/164 (98.8%) | total_tok=27071 | wall=423.8s | mean_decode_tps=20.3 | agg_wall_tps=63.9 | avg_ttft=1497.8ms

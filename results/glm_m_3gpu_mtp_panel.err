@@ -1,0 +1,7 @@
+smoke    PASS    375.6 tok/s  ttft  975.7 ms  
+ru       PASS     63.5 tok/s  ttft  668.8 ms  
+math     PASS    230.6 tok/s  ttft  994.6 ms  
+json     FAIL     51.2 tok/s  ttft  752.4 ms  не JSON
+code     FAIL     40.9 tok/s  ttft  696.5 ms  SyntaxError: invalid syntax
+tool     FAIL     76.8 tok/s  ttft 1456.7 ms  не JSON
+catalog  FAIL     74.7 tok/s  ttft  865.1 ms  ответ: Не могу ответить — каталог со строкой о перчатках не был предоставлен. Пожалуйст

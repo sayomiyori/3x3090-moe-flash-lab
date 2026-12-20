@@ -1,0 +1,1 @@
+glm_m_1gpu_mtp: prompt=174 out=6042 | ttft=2.83с | декод 23.2 tok/s | компилируется=False | классов 10

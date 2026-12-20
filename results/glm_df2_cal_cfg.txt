@@ -1,0 +1,2 @@
+CAL_ARGS: ['--glm-pack', '/path/to/maya-models/Maya-M/pack', '--max-context', '131072', '--expert-cache', 'auto', '--prefill', '32768', '--kv-streaming', 'on', '--expert-profile', '/path/to/project-maya/data/expert-profile-glm.bin', '--ablate', '/path/to/maya-models/refusal-directions/GLM-5.3-Flash-refusal-direction.gguf', '--ablate-default', 'off', '--parallel', '8', '--dflash', '/path/to/maya-models/GLM-5.3-Flash-DFlash2/GLM-5.3-Flash-DFlash2-Q4_K_M.gguf']
+CAL_ENV: {'MAYA_GLM_PCIE_SHARE': '0.25'}

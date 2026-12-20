@@ -1,0 +1,4 @@
+ds4_xs_2gpu_fastprefill прогон 1: 237.4 tok/s (600 ток. за 9.5с)
+ds4_xs_2gpu_fastprefill прогон 2: 287.1 tok/s (600 ток. за 7.5с)
+ds4_xs_2gpu_fastprefill прогон 3: 323.4 tok/s (600 ток. за 7.1с)
+ИТОГ ds4_xs_2gpu_fastprefill: средний декод 282.6 tok/s (мин 237.4 / макс 323.4)

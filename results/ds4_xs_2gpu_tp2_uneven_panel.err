@@ -1,0 +1,7 @@
+smoke    PASS  532437.6 tok/s  ttft 1631.2 ms  
+ru       PASS  157471.7 tok/s  ttft 2144.1 ms  
+math     PASS  81271.3 tok/s  ttft 1042.7 ms  
+json     PASS  76814.3 tok/s  ttft 2038.4 ms  
+code     PASS  619311.1 tok/s  ttft 4884.8 ms  
+tool     PASS  255180.5 tok/s  ttft 3728.5 ms  
+catalog  FAIL  246240.9 tok/s  ttft 3508.8 ms  ответ: Не могу определить: данных по складу «Восток» в каталоге нет.

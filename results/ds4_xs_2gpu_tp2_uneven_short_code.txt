@@ -1,0 +1,4 @@
+ds4_xs_2gpu_tp2_uneven прогон 1: 240.3 tok/s (600 ток. за 9.2с)
+ds4_xs_2gpu_tp2_uneven прогон 2: 332.9 tok/s (600 ток. за 6.8с)
+ds4_xs_2gpu_tp2_uneven прогон 3: 334.5 tok/s (600 ток. за 6.3с)
+ИТОГ ds4_xs_2gpu_tp2_uneven: средний декод 302.6 tok/s (мин 240.3 / макс 334.5)

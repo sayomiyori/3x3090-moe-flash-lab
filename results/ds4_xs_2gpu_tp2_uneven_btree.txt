@@ -1,0 +1,1 @@
+ds4_xs_2gpu_tp2_uneven: prompt=208 out=16384 | ttft=Noneс | декод 95.8 tok/s | компилируется=True | классов 0

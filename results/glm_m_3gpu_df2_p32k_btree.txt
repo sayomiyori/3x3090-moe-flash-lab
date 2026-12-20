@@ -1,0 +1,1 @@
+glm_m_3gpu_df2_p32k: prompt=174 out=5717 | ttft=1.53с | декод 67.8 tok/s | компилируется=False | классов 10

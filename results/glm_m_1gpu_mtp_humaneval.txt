@@ -1,0 +1,10 @@
+[glm_m_1gpu_mtp] 20/164 passed=20 (100.0%)
+[glm_m_1gpu_mtp] 40/164 passed=40 (100.0%)
+[glm_m_1gpu_mtp] 60/164 passed=60 (100.0%)
+[glm_m_1gpu_mtp] 80/164 passed=80 (100.0%)
+[glm_m_1gpu_mtp] 100/164 passed=98 (98.0%)
+[glm_m_1gpu_mtp] 120/164 passed=118 (98.3%)
+[glm_m_1gpu_mtp] 140/164 passed=137 (97.9%)
+[glm_m_1gpu_mtp] 160/164 passed=155 (96.9%)
+[glm_m_1gpu_mtp] 164/164 passed=158 (96.3%)
+HUMANEVAL glm_m_1gpu_mtp: passed=158/164 (96.3%) | total_tok=27373 | wall=1512.1s | mean_decode_tps=5.5 | agg_wall_tps=18.1 | avg_ttft=5453.5ms

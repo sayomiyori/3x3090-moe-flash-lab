@@ -1,0 +1,23 @@
+Project Maya v1.2.32 - NemoChonk Nano 95B-A7B, Qwen4-35B-A3B, GLM-5.3-Flash, DeepSeek-V4.1-Flash-1214 and -1017, MiniMax-M3.1-Flash, Hy4-Flash, Inkling 2 or Ling-3.2-air on your own GPU(s).
+
+  Tuning Maya for this PC: the output speed is measured with a few splits of the work between the CPU and
+  the PCIe link, and with fewer and more CPU threads. It takes about 10-15 minutes (the model loads first);
+  the PC is busy meanwhile.
+  Loading the model for the measurements (it reads the experts into RAM and VRAM first) ...
+[maya] starting the engine: reading the model's weights ...
+[maya] still starting (20 s) - please wait ...
+[maya] still starting (40 s) - please wait ...
+[maya] still starting (60 s) - please wait ...
+    the engine's own split (PCIe share 0.33): 58.6 tok/s
+    PCIe share 0.00: 53.0 tok/s
+    PCIe share 0.10: 56.7 tok/s
+    PCIe share 0.25: 59.2 tok/s
+    PCIe share 0.50: 49.9 tok/s
+    PCIe share 0.75: 40.6 tok/s
+    30 CPU threads: 59.1 tok/s
+    22 CPU threads: 57.1 tok/s
+    20 CPU threads: 55.3 tok/s
+    15 CPU threads: 50.5 tok/s
+    8 CPU threads: 43.0 tok/s
+    confirming against the engine's own settings ...
+  [ok] tuned for this PC: MAYA_GLM_PCIE_SHARE=0.25 (62.2 tok/s)

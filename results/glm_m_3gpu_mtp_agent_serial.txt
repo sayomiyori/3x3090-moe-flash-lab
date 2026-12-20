@@ -1,0 +1,22 @@
+PASS a1-merge-intervals     8.6s tools= 2 repairs=0 tok=185
+PASS a2-chunk-compress    10.3s tools= 2 repairs=0 tok=296
+PASS a3-parse-duration    18.1s tools= 4 repairs=0 tok=542
+PASS b1-inventory-paging     8.7s tools= 3 repairs=0 tok=158
+PASS b2-csv-quotes    22.6s tools= 5 repairs=1 tok=662
+PASS b3-ttl-cache    11.0s tools= 3 repairs=0 tok=241
+PASS c1-price-rename    27.2s tools= 8 repairs=0 tok=663
+PASS c2-pagination    23.3s tools= 7 repairs=0 tok=613
+PASS c3-validators    23.1s tools= 7 repairs=0 tok=588
+{
+ "label": "glm_m_3gpu_mtp-serial",
+ "parallel": 1,
+ "tasks": 9,
+ "passed": 9,
+ "success_rate": 1.0,
+ "wall_s": 153.0,
+ "total_completion_tokens": 3948,
+ "aggregate_tokens_per_s": 25.8,
+ "mean_e2e_s": 17.0,
+ "mean_repairs": 0.11,
+ "tool_calls": 41
+}

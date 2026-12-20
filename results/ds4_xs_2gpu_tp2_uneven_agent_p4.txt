@@ -1,0 +1,22 @@
+PASS b1-inventory-paging    44.0s tools= 5 repairs=0 tok=580
+PASS a2-chunk-compress    56.3s tools= 4 repairs=0 tok=751
+PASS b3-ttl-cache    21.9s tools= 5 repairs=0 tok=353
+PASS b2-csv-quotes    84.5s tools= 7 repairs=1 tok=1410
+PASS a1-merge-intervals   152.9s tools= 4 repairs=0 tok=1803
+PASS a3-parse-duration   181.6s tools= 6 repairs=0 tok=2525
+PASS c3-validators    62.1s tools= 7 repairs=0 tok=1365
+PASS c1-price-rename   156.6s tools= 7 repairs=0 tok=3208
+PASS c2-pagination   133.0s tools= 9 repairs=0 tok=3170
+{
+ "label": "ds4_xs_2gpu_tp2_uneven-p4",
+ "parallel": 4,
+ "tasks": 9,
+ "passed": 9,
+ "success_rate": 1.0,
+ "wall_s": 261.5,
+ "total_completion_tokens": 15165,
+ "aggregate_tokens_per_s": 58.0,
+ "mean_e2e_s": 99.2,
+ "mean_repairs": 0.11,
+ "tool_calls": 54
+}

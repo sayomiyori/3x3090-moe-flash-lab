@@ -1,0 +1,10 @@
+[glm_s24_2gpu_mtp] 20/164 passed=20 (100.0%)
+[glm_s24_2gpu_mtp] 40/164 passed=40 (100.0%)
+[glm_s24_2gpu_mtp] 60/164 passed=60 (100.0%)
+[glm_s24_2gpu_mtp] 80/164 passed=79 (98.8%)
+[glm_s24_2gpu_mtp] 100/164 passed=95 (95.0%)
+[glm_s24_2gpu_mtp] 120/164 passed=114 (95.0%)
+[glm_s24_2gpu_mtp] 140/164 passed=132 (94.3%)
+[glm_s24_2gpu_mtp] 160/164 passed=151 (94.4%)
+[glm_s24_2gpu_mtp] 164/164 passed=153 (93.3%)
+HUMANEVAL glm_s24_2gpu_mtp: passed=153/164 (93.3%) | total_tok=48476 | wall=953.1s | mean_decode_tps=43.2 | agg_wall_tps=50.9 | avg_ttft=6006.4ms

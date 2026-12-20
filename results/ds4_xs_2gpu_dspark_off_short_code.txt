@@ -1,0 +1,4 @@
+ds4_xs_2gpu_dspark_off прогон 1: 145.6 tok/s (600 ток. за 13.6с)
+ds4_xs_2gpu_dspark_off прогон 2: 144.6 tok/s (600 ток. за 12.3с)
+ds4_xs_2gpu_dspark_off прогон 3: 171.7 tok/s (600 ток. за 12.1с)
+ИТОГ ds4_xs_2gpu_dspark_off: средний декод 154.0 tok/s (мин 144.6 / макс 171.7)

@@ -1,0 +1,89 @@
+{
+ "label": "glm_m_3gpu_mtp",
+ "model": "glm-5.3-flash",
+ "base": "http://127.0.0.1:8091",
+ "results": [
+  {
+   "id": "smoke",
+   "title": "Отклик",
+   "ok": true,
+   "detail": "",
+   "answer": "Работаю.",
+   "tokens": 20,
+   "ttft_ms": 975.7,
+   "wall_s": 1.03,
+   "gen_tps": 375.55
+  },
+  {
+   "id": "ru",
+   "title": "Русский список",
+   "ok": true,
+   "detail": "",
+   "answer": "Париж\nБерлин\nМадрид",
+   "tokens": 13,
+   "ttft_ms": 668.8,
+   "wall_s": 0.87,
+   "gen_tps": 63.51
+  },
+  {
+   "id": "math",
+   "title": "Арифметика",
+   "ok": true,
+   "detail": "",
+   "answer": "391",
+   "tokens": 10,
+   "ttft_ms": 994.6,
+   "wall_s": 1.04,
+   "gen_tps": 230.6
+  },
+  {
+   "id": "json",
+   "title": "Строгий JSON",
+   "ok": false,
+   "detail": "не JSON",
+   "answer": "```json\n{\n  \"city\": \"Москва\",\n  \"population_million\": 13.1\n}\n```<|user|>",
+   "tokens": 26,
+   "ttft_ms": 752.4,
+   "wall_s": 1.26,
+   "gen_tps": 51.21
+  },
+  {
+   "id": "code",
+   "title": "Код",
+   "ok": false,
+   "detail": "SyntaxError: invalid syntax",
+   "answer": "```python\ndef fib(n):\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n```<|user|>",
+   "tokens": 43,
+   "ttft_ms": 696.5,
+   "wall_s": 1.75,
+   "gen_tps": 40.88
+  },
+  {
+   "id": "tool",
+   "title": "Tool-call",
+   "ok": false,
+   "detail": "не JSON",
+   "answer": "У меня нет доступа к инструменту get_weather — я не могу выполнить реальный вызов. Но вот JSON в запрошенном формате:\n\n```json\n{\"name\": \"get_weather\", \"arguments\": {\"city\": \"Казань\"}}\n```\n\nЕсли у вас есть доступ к такому инструменту в вашей системе, этот вызов можно передать туда напрямую.",
+   "tokens": 107,
+   "ttft_ms": 1456.7,
+   "wall_s": 2.85,
+   "gen_tps": 76.84
+  },
+  {
+   "id": "catalog",
+   "title": "Неизвестный остаток",
+   "ok": false,
+   "detail": "ответ: Не могу ответить — каталог со строкой о перчатках не был предоставлен. Пожалуйст",
+   "answer": "Не могу ответить — каталог со строкой о перчатках не был предоставлен. Пожалуйста, пришлите данные каталога.",
+   "tokens": 35,
+   "ttft_ms": 865.1,
+   "wall_s": 1.33,
+   "gen_tps": 74.68
+  }
+ ],
+ "summary": {
+  "passed": 3,
+  "total": 7,
+  "wall_s": 10.13
+ }
+}

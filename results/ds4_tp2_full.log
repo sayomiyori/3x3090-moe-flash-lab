@@ -1,0 +1,26 @@
+=== WAIT_1GPU_BATCH8 2026-12-20T19:52:46+00:00
+ds4_xs_1gpu [1]: 400 ток. за 9.19с | агрегат 43.5 tok/s | по стриму [43.5] | ttft [7.2] | ошибок 0
+ds4_xs_1gpu [4]: 1600 ток. за 40.77с | агрегат 39.2 tok/s | по стриму [9.8, 10.0, 10.0, 10.0] | ttft [36.35, 31.44, 32.42, 33.71] | ошибок 0
+ds4_xs_1gpu [8]: 3200 ток. за 73.56с | агрегат 43.5 tok/s | по стриму [5.4, 5.4, 5.5, 5.4, 5.5, 5.4, 5.6, 5.4] | ttft [57.27, 57.6, 57.6, 57.94, 56.92, 59.34, 55.21, 58.64] | ошибок 0
+UP ds4_tp2u_full after 12x5s gmem=[0, 20843 MiB 1, 23729 MiB 2, 23703 MiB ]
+=== FULL_PROBES_START 2026-12-20T19:54:25+00:00
+DONE btree 2026-12-20T19:57:16+00:00
+DONE refusal 2026-12-20T20:04:33+00:00 ИТОГ: отказов 0/10
+DONE needle 2026-12-20T20:05:50+00:00
+DONE panel 2026-12-20T20:06:09+00:00
+DONE club 2026-12-20T20:12:45+00:00
+DONE long_gen 2026-12-20T20:13:11+00:00 GEN: out=1500 wall=25.8s ttft=None decode=58.2 tok/s
+DONE agent_serial 2026-12-20T20:20:20+00:00
+DONE agent_p4 2026-12-20T20:24:42+00:00
+DONE he_low 2026-12-20T21:04:29+00:00 HUMANEVAL ds4_xs_2gpu_tp2_uneven: passed=156/164 (95.1%) | total_tok=220071 | wall=2387.6s | mean_decode_tps=99758.3 | agg_wall_tp
+DONE he_off 2026-12-20T21:11:54+00:00 HUMANEVAL ds4_xs_2gpu_tp2_uneven_off: passed=162/164 (98.8%) | total_tok=27071 | wall=423.8s | mean_decode_tps=20.3 | agg_wall_tps
+HE_HIGH_PARTIAL 2026-12-20T22:04:54+00:00
+DONE he_high 2026-12-20T22:04:54+00:00 [ds4_xs_2gpu_tp2_uneven_high] 140/164 passed=137 (97.9%)
+=== BONUS_S24_GPU12 2026-12-20T22:04:54+00:00
+UP glm_s24_2gpu_mtp after 18x5s gmem=[0, 20903 MiB 1, 23575 MiB 2, 23569 MiB ]
+S24_GPU12_DONE 2026-12-20T22:30:50+00:00
+=== DS4_TP2_FULL_DONE 2026-12-20T22:30:50+00:00
+RESTORE_GPU2_BEGIN 2026-12-20T22:30:50+00:00
+GPU0_KEPT_OCCUPIED mem=20903MiB brain=inactive
+RESTORE_GPU2_DONE 2026-12-20T22:31:10+00:00 tela=active edserver=active bgworker=active
+0, 20903 MiB 1, 1 MiB 2, 267 MiB 

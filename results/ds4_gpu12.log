@@ -1,0 +1,16 @@
+=== DS4_GPU12_START 2026-12-20T19:36:43+00:00
+0, 20443 MiB 1, 1 MiB 2, 267 MiB 
+UP ds4_xs_2gpu_tp1 after 12x5s gmem=[0, 20483 MiB 1, 23685 MiB 2, 23689 MiB ] ram=132/503G
+SWEEP_DONE ds4_xs_2gpu_tp1 2026-12-20T19:40:05+00:00 batch1=- rd=[prompt=102064 tok  out=600 tok  prefill=54.1s (1886 tok/s)  decode=62.8 tok/s  wall=63.7s]
+UP ds4_xs_2gpu_dspark_off after 12x5s gmem=[0, 20483 MiB 1, 23677 MiB 2, 23681 MiB ] ram=128/503G
+SWEEP_DONE ds4_xs_2gpu_dspark_off 2026-12-20T19:42:47+00:00 batch1=- rd=[]
+UP ds4_xs_2gpu_fastprefill after 13x5s gmem=[0, 20603 MiB 1, 23689 MiB 2, 23691 MiB ] ram=132/503G
+SWEEP_DONE ds4_xs_2gpu_fastprefill 2026-12-20T19:45:30+00:00 batch1=- rd=[prompt=102064 tok  out=600 tok  prefill=54.3s (1880 tok/s)  decode=63.4 tok/s  wall=63.7s]
+UP ds4_xs_2gpu_tp2_uneven after 12x5s gmem=[0, 20683 MiB 1, 23727 MiB 2, 23687 MiB ] ram=134/503G
+SWEEP_DONE ds4_xs_2gpu_tp2_uneven 2026-12-20T19:49:05+00:00 batch1=- rd=[prompt=102064 tok  out=600 tok  prefill=61.9s (1649 tok/s)  decode=63.5 tok/s  wall=71.4s]
+UP ds4_xs_1gpu after 13x5s gmem=[0, 20683 MiB 1, 23763 MiB 2, 267 MiB ] ram=155/503G
+SWEEP_DONE ds4_xs_1gpu 2026-12-20T19:53:11+00:00 batch1=- rd=[]
+DS4_2GPU_WINNER= batch1=0 cfg=
+S24_SKIPPED (still downloading)
+=== DS4_GPU12_DONE 2026-12-20T19:53:11+00:00
+RESTORE_GPU2_BEGIN 2026-12-20T19:53:11+00:00

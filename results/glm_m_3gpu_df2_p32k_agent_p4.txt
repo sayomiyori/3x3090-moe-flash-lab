@@ -1,0 +1,22 @@
+PASS b1-inventory-paging    18.3s tools= 3 repairs=0 tok=160
+PASS a1-merge-intervals    36.7s tools= 2 repairs=0 tok=362
+PASS a2-chunk-compress    54.2s tools= 2 repairs=0 tok=531
+PASS a3-parse-duration    59.8s tools= 6 repairs=1 tok=559
+PASS b3-ttl-cache    29.9s tools= 3 repairs=0 tok=238
+PASS b2-csv-quotes    74.4s tools= 5 repairs=1 tok=690
+PASS c2-pagination    47.7s tools= 7 repairs=0 tok=549
+PASS c1-price-rename    58.2s tools= 8 repairs=0 tok=663
+PASS c3-validators    50.2s tools= 7 repairs=0 tok=708
+{
+ "label": "glm_m_3gpu_df2_p32k-p4",
+ "parallel": 4,
+ "tasks": 9,
+ "passed": 9,
+ "success_rate": 1.0,
+ "wall_s": 116.9,
+ "total_completion_tokens": 4460,
+ "aggregate_tokens_per_s": 38.2,
+ "mean_e2e_s": 47.7,
+ "mean_repairs": 0.22,
+ "tool_calls": 43
+}

@@ -1,0 +1,10 @@
+[glm_m_3gpu_df2_p32k] 20/164 passed=20 (100.0%)
+[glm_m_3gpu_df2_p32k] 40/164 passed=40 (100.0%)
+[glm_m_3gpu_df2_p32k] 60/164 passed=60 (100.0%)
+[glm_m_3gpu_df2_p32k] 80/164 passed=80 (100.0%)
+[glm_m_3gpu_df2_p32k] 100/164 passed=97 (97.0%)
+[glm_m_3gpu_df2_p32k] 120/164 passed=117 (97.5%)
+[glm_m_3gpu_df2_p32k] 140/164 passed=134 (95.7%)
+[glm_m_3gpu_df2_p32k] 160/164 passed=154 (96.2%)
+[glm_m_3gpu_df2_p32k] 164/164 passed=157 (95.7%)
+HUMANEVAL glm_m_3gpu_df2_p32k: passed=157/164 (95.7%) | total_tok=37481 | wall=672.8s | mean_decode_tps=63.1 | agg_wall_tps=55.7 | avg_ttft=3393.1ms

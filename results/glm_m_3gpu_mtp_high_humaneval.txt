@@ -1,0 +1,10 @@
+[glm_m_3gpu_mtp_high] 20/164 passed=20 (100.0%)
+[glm_m_3gpu_mtp_high] 40/164 passed=40 (100.0%)
+[glm_m_3gpu_mtp_high] 60/164 passed=60 (100.0%)
+[glm_m_3gpu_mtp_high] 80/164 passed=80 (100.0%)
+[glm_m_3gpu_mtp_high] 100/164 passed=98 (98.0%)
+[glm_m_3gpu_mtp_high] 120/164 passed=117 (97.5%)
+[glm_m_3gpu_mtp_high] 140/164 passed=137 (97.9%)
+[glm_m_3gpu_mtp_high] 160/164 passed=156 (97.5%)
+[glm_m_3gpu_mtp_high] 164/164 passed=158 (96.3%)
+HUMANEVAL glm_m_3gpu_mtp_high: passed=158/164 (96.3%) | total_tok=82499 | wall=1356.6s | mean_decode_tps=35.1 | agg_wall_tps=60.8 | avg_ttft=8805.9ms

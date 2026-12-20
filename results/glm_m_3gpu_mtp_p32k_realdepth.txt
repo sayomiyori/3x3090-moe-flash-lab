@@ -1,0 +1,7 @@
+prompt=97813 tok  out=600 tok  prefill=41.1s (2378 tok/s)  decode=64.5 tok/s  wall=50.4s
+--- начало ответа ---
+# Резюме документа
+
+## О чём документ
+
+Это инженерный журнал проекта **3x3090 AI Lab** — локального AI-сервера на **3× RTX 3090 (72 ГиБ VRAM)** с AMD EPYC 7543, Supermicro H12SSL-i, 503 ГиБ RAM, Ubuntu 24.04. Документ охватывает: бенчмарки движков инференса (seppia, QEngine, Strata, llama.cpp, vLLM,

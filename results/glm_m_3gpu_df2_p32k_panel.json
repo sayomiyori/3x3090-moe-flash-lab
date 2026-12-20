@@ -1,0 +1,89 @@
+{
+ "label": "glm_m_3gpu_df2_p32k",
+ "model": "glm-5.3-flash",
+ "base": "http://127.0.0.1:8091",
+ "results": [
+  {
+   "id": "smoke",
+   "title": "Отклик",
+   "ok": true,
+   "detail": "",
+   "answer": "Да",
+   "tokens": 47,
+   "ttft_ms": 1348.9,
+   "wall_s": 1.36,
+   "gen_tps": 4806.46
+  },
+  {
+   "id": "ru",
+   "title": "Русский список",
+   "ok": true,
+   "detail": "",
+   "answer": "Париж\nБерлин\nРим",
+   "tokens": 12,
+   "ttft_ms": 597.9,
+   "wall_s": 0.82,
+   "gen_tps": 53.12
+  },
+  {
+   "id": "math",
+   "title": "Арифметика",
+   "ok": true,
+   "detail": "",
+   "answer": "391",
+   "tokens": 10,
+   "ttft_ms": 917.8,
+   "wall_s": 0.93,
+   "gen_tps": 1204.22
+  },
+  {
+   "id": "json",
+   "title": "Строгий JSON",
+   "ok": false,
+   "detail": "не JSON",
+   "answer": "```json\n{\n  \"city\": \"Москва\",\n  \"population_million\": 13.1\n}\n```<|user|>",
+   "tokens": 26,
+   "ttft_ms": 678.2,
+   "wall_s": 1.12,
+   "gen_tps": 58.96
+  },
+  {
+   "id": "code",
+   "title": "Код",
+   "ok": false,
+   "detail": "SyntaxError: invalid syntax",
+   "answer": "```python\ndef fib(n):\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n```<|user|>",
+   "tokens": 43,
+   "ttft_ms": 667.4,
+   "wall_s": 1.33,
+   "gen_tps": 65.19
+  },
+  {
+   "id": "tool",
+   "title": "Tool-call",
+   "ok": false,
+   "detail": "не JSON",
+   "answer": "{\"name\": \"get_weather\", \"arguments\": {\"city\": \"Казань\"}}\n\nОбратите внимание: у меня нет доступа к реальным инструментам, поэтому фактический вызов функции get_weather выполнить нельзя — я лишь сформировал корректный JSON-запрос в указанном формате.",
+   "tokens": 84,
+   "ttft_ms": 930.0,
+   "wall_s": 2.08,
+   "gen_tps": 73.29
+  },
+  {
+   "id": "catalog",
+   "title": "Неизвестный остаток",
+   "ok": false,
+   "detail": "ответ: Не могу ответить — каталог со строкой о перчатках не был предоставлен. Пожалуйст",
+   "answer": "Не могу ответить — каталог со строкой о перчатках не был предоставлен. Пожалуйста, пришлите данные каталога.",
+   "tokens": 35,
+   "ttft_ms": 749.2,
+   "wall_s": 1.21,
+   "gen_tps": 76.58
+  }
+ ],
+ "summary": {
+  "passed": 3,
+  "total": 7,
+  "wall_s": 8.84
+ }
+}

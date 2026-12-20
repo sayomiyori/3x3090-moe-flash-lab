@@ -1,0 +1,44 @@
+=== WINDOW_START 2026-12-20T18:05:19+00:00
+GPUS_FREED 0, 1 MiB 1, 1 MiB 2, 267 MiB 
+=== PART_3A_GLM 2026-12-20T18:05:23+00:00
+CAL_GLM_BEGIN 2026-12-20T18:05:23+00:00
+CAL_GLM_END 2026-12-20T18:09:47+00:00
+UP glm_m_3gpu_df2_p32k after 15x5s gmem=[0, 22571 MiB 1, 22889 MiB 2, 22881 MiB ] ram=102/503G
+SWEEP_DONE glm_m_3gpu_df2_p32k 2026-12-20T18:13:21+00:00 sc=ИТОГ glm_m_3gpu_df2_p32k: средний декод 63.4 tok/s (мин 56.9 / макс
+GLM_WINNER=df2_p32k tps=63.4 (>58.2 MTP), running full probes
+FULL_DONE glm_m_3gpu_df2_p32k 2026-12-20T18:41:06+00:00 he=HUMANEVAL glm_m_3gpu_df2_p32k: passed=157/164 (95.7%) | total_tok=37481 | wall=672.8s | mean_decode_tps=63.1 | agg_wall_
+UP glm_m_3gpu_mtp_p32k after 16x5s gmem=[0, 22859 MiB 1, 22841 MiB 2, 22903 MiB ] ram=108/503G
+SWEEP_DONE glm_m_3gpu_mtp_p32k 2026-12-20T18:45:03+00:00 sc=ИТОГ glm_m_3gpu_mtp_p32k: средний декод 66.6 tok/s (мин 62.0 / макс
+WARN stop_maya: port 8091 or process still busy
+UP glm_m_2gpu_df2 after 17x5s gmem=[0, 23605 MiB 1, 23603 MiB 2, 267 MiB ] ram=110/503G
+SWEEP_DONE glm_m_2gpu_df2 2026-12-20T18:49:11+00:00 sc=ИТОГ glm_m_2gpu_df2: средний декод 43.0 tok/s (мин 35.8 / макс 47.0
+WARN stop_maya: port 8091 or process still busy
+UP glm_m_2gpu_mtp after 18x5s gmem=[0, 23611 MiB 1, 23605 MiB 2, 267 MiB ] ram=117/503G
+SWEEP_DONE glm_m_2gpu_mtp 2026-12-20T18:53:12+00:00 sc=ИТОГ glm_m_2gpu_mtp: средний декод 49.2 tok/s (мин 47.2 / макс 50.9
+=== PART_3B_DS4 2026-12-20T18:53:12+00:00
+WARN stop_maya: port 8091 or process still busy
+UP ds4_smoke after 10x5s gmem=[0, 23595 MiB 1, 23601 MiB 2, 23607 MiB ] ram=81/503G
+=== DS4_SMOKE_TEST
+-- low ({"reasoning_effort":"low"})
+{"id": "chatcmpl-0d123c8d9b4440bc82f332ac", "object": "chat.completion", "created": 1797792862, "model": "deepseek-v4.1-flash-1214", "choices": [{"index": 0, "message": {"role": "assistant", "content": "4", "reasoning_content": "The user asks a simple arithmetic question: 2+2. Answer briefly. Need respond concise."}, "finish_reason": "stop"}], "usage": {"prompt_tokens": 40, "completion_tokens": 23, "total_tokens": 63, "prompt_tokens_details": {"cached_tokens": 0}}, "timings": {"cache_n": 0, "prompt_n": 40, "prompt_ms": 342.5, "prompt_per_token_ms": 8.562, "prompt_per_second": 116.8, "predicted_n": 23, "predicted_ms": 317.7, "predicted_per_token_ms": 13.813, "predicted_per_second": 72.4, "draft_n": 16, "draft_n_accepted": 12}}
+HTTP=200
+
+-- off ({"enable_thinking":false})
+{"id": "chatcmpl-cf276a3f242148b68931aeff", "object": "chat.completion", "created": 1797792863, "model": "deepseek-v4.1-flash-1214", "choices": [{"index": 0, "message": {"role": "assistant", "content": "4"}, "finish_reason": "stop"}], "usage": {"prompt_tokens": 14, "completion_tokens": 2, "total_tokens": 16, "prompt_tokens_details": {"cached_tokens": 0}}, "timings": {"cache_n": 0, "prompt_n": 14, "prompt_ms": 128.4, "prompt_per_token_ms": 9.171, "prompt_per_second": 109.0, "predicted_n": 2, "predicted_ms": 36.5, "predicted_per_token_ms": 18.25, "predicted_per_second": 54.8, "draft_n": 2, "draft_n_accepted": 1}}
+HTTP=200
+
+-- high ({"reasoning_effort":"high"})
+{"id": "chatcmpl-64fc9f30997d429c94dc556d", "object": "chat.completion", "created": 1797792863, "model": "deepseek-v4.1-flash-1214", "choices": [{"index": 0, "message": {"role": "assistant", "content": "4", "reasoning_content": "The user asks a simple arithmetic question: 2+2. Answer briefly."}, "finish_reason": "stop"}], "usage": {"prompt_tokens": 40, "completion_tokens": 19, "total_tokens": 59, "prompt_tokens_details": {"cached_tokens": 0}}, "timings": {"cache_n": 0, "prompt_n": 40, "prompt_ms": 553.8, "prompt_per_token_ms": 13.845, "prompt_per_second": 72.2, "predicted_n": 19, "predicted_ms": 216.5, "predicted_per_token_ms": 11.395, "predicted_per_second": 87.8, "draft_n": 13, "draft_n_accepted": 11}}
+HTTP=200
+
+CAL_DS4_BEGIN 2026-12-20T18:54:37+00:00
+CAL_DS4_END 2026-12-20T19:00:19+00:00
+UP ds4_xs_3gpu_dspark after 13x5s gmem=[0, 23641 MiB 1, 23647 MiB 2, 23647 MiB ] ram=81/503G
+SWEEP_DONE ds4_xs_3gpu_dspark 2026-12-20T19:03:45+00:00 sc=ИТОГ ds4_xs_3gpu_dspark: средний декод 311.9 tok/s (мин 305.9 / мак�
+UP ds4_xs_3gpu_mmap_off after 13x5s gmem=[0, 23639 MiB 1, 23645 MiB 2, 23649 MiB ] ram=81/503G
+SWEEP_DONE ds4_xs_3gpu_mmap_off 2026-12-20T19:06:22+00:00 sc=ИТОГ ds4_xs_3gpu_mmap_off: средний декод 304.2 tok/s (мин 274.3 / ма�
+UP ds4_xs_3gpu_dspark_off after 12x5s gmem=[0, 23691 MiB 1, 23679 MiB 2, 23677 MiB ] ram=124/503G
+SWEEP_DONE ds4_xs_3gpu_dspark_off 2026-12-20T19:09:32+00:00 sc=ИТОГ ds4_xs_3gpu_dspark_off: средний декод 123.7 tok/s (мин 121.3 / м�
+UP ds4_xs_3gpu_fastprefill after 12x5s gmem=[0, 24101 MiB 1, 23685 MiB 2, 23685 MiB ] ram=127/503G
+SWEEP_DONE ds4_xs_3gpu_fastprefill 2026-12-20T19:12:56+00:00 sc=ИТОГ ds4_xs_3gpu_fastprefill: средний декод 218.5 tok/s (мин 215.1 / м
+FAILED_START ds4_xs_3gpu_tp2_uneven:   File "/path/to/project-maya/serve/server.py", line 9295, in main     engine = StrataEngine(cfg["exe"], eargs, cwd=cfg.get("cwd"), log=cfg.get("log"), env=engine_env)              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^   File "/path/to/project-maya/serve/server.py", line 1385, in __init__     ra

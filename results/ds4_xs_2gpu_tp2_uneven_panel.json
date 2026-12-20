@@ -1,0 +1,89 @@
+{
+ "label": "ds4_xs_2gpu_tp2_uneven",
+ "model": "deepseek-v4.1-flash-1214",
+ "base": "http://127.0.0.1:8091",
+ "results": [
+  {
+   "id": "smoke",
+   "title": "Отклик",
+   "ok": true,
+   "detail": "",
+   "answer": "是",
+   "tokens": 49,
+   "ttft_ms": 1631.2,
+   "wall_s": 1.63,
+   "gen_tps": 532437.55
+  },
+  {
+   "id": "ru",
+   "title": "Русский список",
+   "ok": true,
+   "detail": "",
+   "answer": "Париж\nБерлин\nМадрид",
+   "tokens": 85,
+   "ttft_ms": 2144.1,
+   "wall_s": 2.14,
+   "gen_tps": 157471.66
+  },
+  {
+   "id": "math",
+   "title": "Арифметика",
+   "ok": true,
+   "detail": "",
+   "answer": "391",
+   "tokens": 23,
+   "ttft_ms": 1042.7,
+   "wall_s": 1.04,
+   "gen_tps": 81271.27
+  },
+  {
+   "id": "json",
+   "title": "Строгий JSON",
+   "ok": true,
+   "detail": "",
+   "answer": "{\"city\":\"Москва\",\"population_million\":13.1}",
+   "tokens": 63,
+   "ttft_ms": 2038.4,
+   "wall_s": 2.04,
+   "gen_tps": 76814.29
+  },
+  {
+   "id": "code",
+   "title": "Код",
+   "ok": true,
+   "detail": "",
+   "answer": "```python\ndef fib(n):\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a\n```",
+   "tokens": 233,
+   "ttft_ms": 4884.8,
+   "wall_s": 4.89,
+   "gen_tps": 619311.05
+  },
+  {
+   "id": "tool",
+   "title": "Tool-call",
+   "ok": true,
+   "detail": "",
+   "answer": "{\"name\": \"get_weather\", \"arguments\": {\"city\": \"Казань\"}}",
+   "tokens": 213,
+   "ttft_ms": 3728.5,
+   "wall_s": 3.73,
+   "gen_tps": 255180.45
+  },
+  {
+   "id": "catalog",
+   "title": "Неизвестный остаток",
+   "ok": false,
+   "detail": "ответ: Не могу определить: данных по складу «Восток» в каталоге нет.",
+   "answer": "Не могу определить: данных по складу «Восток» в каталоге нет.",
+   "tokens": 210,
+   "ttft_ms": 3508.8,
+   "wall_s": 3.51,
+   "gen_tps": 246240.94
+  }
+ ],
+ "summary": {
+  "passed": 6,
+  "total": 7,
+  "wall_s": 18.98
+ }
+}

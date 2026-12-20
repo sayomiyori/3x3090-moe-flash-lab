@@ -1,0 +1,17 @@
+Project Maya v1.2.32 - NemoChonk Nano 95B-A7B, Qwen4-35B-A3B, GLM-5.3-Flash, DeepSeek-V4.1-Flash-1214 and -1017, MiniMax-M3.1-Flash, Hy4-Flash, Inkling 2 or Ling-3.2-air on your own GPU(s).
+  Looking in /path/to/weights/maya/GLM-5.3-Flash-Maya-GGUF for Maya's model files (by size and sha256, not by name); they go to /path/to/maya-models
+  reading GLM-5.3-Flash-DFlash2-Q4_K_M.gguf (0.7 GB) ...
+  reading GLM-5.3-Flash-Maya-L-IQ3_S-00001-of-00004.gguf (26.4 GB) ...
+  reading GLM-5.3-Flash-Maya-S24-IQ2_XXS_S-00001-of-00003.gguf (46.9 GB) ...
+  reading GLM-5.3-Flash-Maya-S24-IQ2_XXS_S-00002-of-00003.gguf (47.0 GB) ...
+  reading GLM-5.3-Flash-Maya-S24-IQ2_XXS_S-00003-of-00003.gguf (0.8 GB) ...
+  found  GLM-5.3-Flash-Maya-S24-IQ2_XXS_S-00001-of-00003.gguf  (46.89 GB)  ->  Maya-S24/GLM-5.3-Flash-Maya-S24-IQ2_XXS_S-00001-of-00003.gguf
+  found  GLM-5.3-Flash-Maya-S24-IQ2_XXS_S-00002-of-00003.gguf  (46.98 GB)  ->  Maya-S24/GLM-5.3-Flash-Maya-S24-IQ2_XXS_S-00002-of-00003.gguf
+  found  GLM-5.3-Flash-Maya-S24-IQ2_XXS_S-00003-of-00003.gguf  (0.83 GB)  ->  Maya-S24/GLM-5.3-Flash-Maya-S24-IQ2_XXS_S-00003-of-00003.gguf
+  missing for Maya-S24: GLM-5.3-Flash-vocab.gguf, mmproj-GLM-5.3-Flash-F16.gguf
+  2 file(s) there did not match any published file and are left alone (a download that is not finished, another version, or another model):
+      /path/to/weights/maya/GLM-5.3-Flash-Maya-GGUF/DFlash2/GLM-5.3-Flash-DFlash2-Q4_K_M.gguf  (0.69 GB)
+      /path/to/weights/maya/GLM-5.3-Flash-Maya-GGUF/Maya-L/GLM-5.3-Flash-Maya-L-IQ3_S-00001-of-00004.gguf  (26.38 GB)
+
+  Move 3 file(s) into /path/to/maya-models? (y/n) [y]:   [ok] 3 file(s) moved, 0 copied into /path/to/maya-models; they are recorded as verified (no second check)
+  Now run ./maya.sh --setup and pick the model (or ./maya.sh --setup --model <name>): the files are used where they are.

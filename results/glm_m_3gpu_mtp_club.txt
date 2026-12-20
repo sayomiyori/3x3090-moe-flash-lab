@@ -1,0 +1,39 @@
+endpoint http://127.0.0.1:8091  model glm-5.3-flash
+warmups 3  measured 5
+
+club temp=0.6  narrative  out= 1000.0 wall_tps=   58.2 decode_tps=   58.3 fastest_wall= 17.01s
+club temp=0.6  code       out=  800.0 wall_tps=   57.1 decode_tps=   57.3 fastest_wall= 13.89s
+lab greedy T=0 narrative  out= 1000.0 wall_tps=   58.3 decode_tps=   58.4 fastest_wall= 17.04s
+lab greedy T=0 code       out=  800.0 wall_tps=   57.7 decode_tps=   57.9 fastest_wall= 13.75s
+
+json:
+[
+  {
+    "sampler": "club temp=0.6",
+    "prompt": "narrative",
+    "completion_tokens": 1000.0,
+    "wall_tps": 58.18,
+    "decode_tps": 58.35
+  },
+  {
+    "sampler": "club temp=0.6",
+    "prompt": "code",
+    "completion_tokens": 800.0,
+    "wall_tps": 57.15,
+    "decode_tps": 57.3
+  },
+  {
+    "sampler": "lab greedy T=0",
+    "prompt": "narrative",
+    "completion_tokens": 1000.0,
+    "wall_tps": 58.3,
+    "decode_tps": 58.44
+  },
+  {
+    "sampler": "lab greedy T=0",
+    "prompt": "code",
+    "completion_tokens": 800.0,
+    "wall_tps": 57.74,
+    "decode_tps": 57.89
+  }
+]

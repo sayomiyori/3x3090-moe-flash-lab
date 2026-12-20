@@ -1,0 +1,2 @@
+DS4_CAL_ARGS: ['--pack', '/path/to/maya-models/DeepSeek-V4.1-Flash-1214-Maya-GGUF/Maya-XS/maya-ds4', '--max-context', '131072', '--tp', '1', '--dspark', 'on', '--ablate', '/path/to/maya-models/refusal-directions/DeepSeek-V4.1-Flash-1214-refusal-direction.gguf', '--ablate-default', 'off', '--parallel', '8', '--mmap-experts', 'auto']
+DS4_CAL_ENV: None

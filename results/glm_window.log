@@ -1,0 +1,15 @@
+STOP 2026-12-20T03:11:55+00:00
+0, 267 MiB 1, 611 MiB 2, 1438 MiB 
+RELAUNCH 2026-12-20T03:13:08+00:00
+STOP 2026-12-20T03:13:08+00:00
+0, 267 MiB 1, 611 MiB 2, 1438 MiB 
+UP gpus=0,1,2 after 17x5s
+QUICKDONE glm_m_3gpu_mtp 2026-12-20T03:28:17+00:00
+FULLDONE glm_m_3gpu_mtp 2026-12-20T03:45:29+00:00
+LEVELDONE high 2026-12-20T04:10:48+00:00
+LEVELDONE max 2026-12-20T04:41:34+00:00
+FAILED start gpus=0,1:                  [--host HOST] [--script SCRIPT] [--port PORT] [--gpu GPU]                  [--tokenizer TOKENIZER] [--open] [--idle-unload SECONDS]                  [--fit-max-tokens] [--api-key API_KEY]                  [--mcp-config MCP_CONFIG] [--parent-pipe] server.py: error: port 8091 is alrea
+UP gpus=0 after 21x5s
+QUICKDONE glm_m_1gpu_mtp 2026-12-20T05:37:52+00:00
+GLMWINDOWDONE
+RESTORED 2026-12-20T05:38:14+00:00 8003={"object":"list","data":[{"id":"qwen4-35 diff=4
