@@ -4,6 +4,8 @@
 
 [English version](README.md)
 
+> **Общее сравнение 4 моделей:** см. флагманский хаб [`rtx3090-llm-benchmarks`](https://github.com/sayomiyori/rtx3090-llm-benchmarks) ([интерактивный дашборд](https://sayomiyori.github.io/rtx3090-llm-benchmarks/)) с SVG-графиками по **Qwen4-35B-A3B**, **Glimmer 1.5 30B**, **GLM-5.3-Flash** и **DeepSeek-V4.1-Flash-1214**.
+
 > **Статус: 20.12.2026.** Полный цикл оптимизации **GLM-5.3-Flash** (`Maya-M` 1/2/3 GPU, MTP против DFlash2, калибровка PCIe share, плюс `Maya-S24` на 2×3090) и **DeepSeek-V4.1-Flash-1214** (`Maya-XS` чистая база на 3×3090, свип 1/2 GPU `[1,2]`, победитель `MAYA_DS4_TP_GGUF_UNEVEN=1` TP2, трейд-офф DSpark on/off и полный набор проб на `off`/`low`/`high`).
 
 ## Коротко

@@ -4,6 +4,8 @@ Hands-on benchmarks and optimization sweeps of **GLM-5.3-Flash** (321B-A18B) and
 
 [Русская версия](README.ru.md)
 
+> **Cross-model comparison:** See the flagship hub [`rtx3090-llm-benchmarks`](https://github.com/sayomiyori/rtx3090-llm-benchmarks) ([live dashboard](https://sayomiyori.github.io/rtx3090-llm-benchmarks/)) for SVG charts comparing **Qwen4-35B-A3B**, **Glimmer 1.5 30B**, **GLM-5.3-Flash**, and **DeepSeek-V4.1-Flash-1214**.
+
 > **Status: 2026-12-20.** Complete optimization sweeps for **GLM-5.3-Flash** (`Maya-M` 1/2/3 GPU, MTP vs DFlash2, PCIe share calibration, plus `Maya-S24` on 2×3090) and **DeepSeek-V4.1-Flash-1214** (`Maya-XS` 3×3090 clean baseline, 1/2-GPU `[1,2]` sweep, `MAYA_DS4_TP_GGUF_UNEVEN=1` TP2 winner, DSpark on/off tradeoff, and full probe suite across `off`/`low`/`high`).
 
 ## TL;DR
