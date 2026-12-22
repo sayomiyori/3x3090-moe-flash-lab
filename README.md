@@ -113,6 +113,43 @@ Key DeepSeek findings:
 5. **DS4 `btree` `0 cls`:** Stopped at `16,384` tokens without emitting class definitions (`compiles=True` is an empty/partial pass, not a complete B-tree).
 6. **Port 8091:** Port `8080` was occupied by an unrelated web server on this rig; all Maya runs used `--port 8091`.
 
+## Update: 2026-12-22 — Project Maya v1.2.35, 3× RTX 3090 TP3, ReBAR 32 GiB & Direct BAR1 P2P
+
+Raw artifacts: [`results/ds4_dec22/`](results/ds4_dec22/) (`maya1235/`, `maya1235_accel/`, `maya1235_p2p/`, `maya1235_p2p_full/`, `p2p_bw_3x3090_rebar.txt`, and 5 summary logs).
+
+### Hardware fix: permanent 32 GiB BAR1 on all 3 GPUs + ACS root-port fix
+- Enabled permanent **32 GiB BAR1** on GPU 1 (`0000:82:00.0`, previously stuck at `256 MiB` via VBIOS) using `Cinderella-Man/geforce-bar1-resize` (`0fe3e4b2`, `--layout off --driver-option off --enable --yes`), preserving static BAR1 for `nvidia-open-p2p` `580.196.07`.
+- Fixed ACS root-port typo `0000:c0:01.1` → `0000:c0:03.1` in `/usr/local/sbin/nvidia-p2p-acs-setup.sh` and `/usr/local/sbin/nvidia-p2p-rebuild.sh`.
+- Verified `owner_verify --peer` **6/6 PASS** (`guard_errors=0`, clean `dmesg`) and `p2pBandwidthLatencyTest`:
+  - **Unidirectional (P2P Writes):** **`26.30–26.40 GB/s`** (vs `11.26–11.77 GB/s` disabled, **~2.3×**).
+  - **Bidirectional (P2P Writes):** **`51.96–52.14 GB/s`** across all pairs incl. cross-root `0-2` / `1-2` (vs `14.92–16.55 GB/s` disabled, **~3.2–3.5×**).
+  - **GPU-to-GPU latency:** **`1.03–1.06 us`** (vs `11.44–16.02 us` disabled, **11–15× lower**); CPU-to-GPU `1.87–2.02 us` (vs `7.01–7.30 us`).
+
+### Project Maya v1.2.35 (`51748ca0ee99`) — DeepSeek-V4.1-Flash-1214 `Maya-XS` baseline (`DS4_TP_UNEVEN_HEADS=1`, `MAYA_DS4_TP_GGUF_UNEVEN=1`)
+- **`3×3090 TP3` (`p8`, DSpark on):** `short_code off` **148.6 tok/s** (`125.7–168.1`), `realdepth @102K` **3,314 / 80.8** (`34.5 s`), `batch 1/4/8` **130.5 / 136.1 / 142.9**, `club` T=0.6 `83.4 / 114.6`, T=0 `88.4 / 125.8`, `long_gen` **81.3**, `refusal` **0/10** (`low`/`high`), `agent_loop` serial **9/9 (`210.9 s`, `70.0 tok/s`)** & p4 **9/9 (`189.1 s`, `79.0 tok/s`, `0.11` repairs)**, `HE off` **161/164 (98.2 %, `291.9 s`, `88.6 agg_wall`)**, `HE low` **159/164 (97.0 %, `1,527.7 s`, `118.5 agg_wall`)**.
+- **`3×3090 TP3` (DSpark OFF):** `batch 1/4/8` `60.0 / 149.1 / `**`182.2 tok/s`** (**+27.5 % @8** over DSpark on).
+- **`2×3090 TP2u`:** `short_code off` `106.8` (`79.1–132.5`), `realdepth @102K` `1,947 / 45.2`, `batch 1/4/8` `94.8 / 87.0 / 98.3`.
+
+### Acceleration hypotheses (`H1–H6`) & Direct BAR1 P2P (`DS4_AR_P2P=1`, `MAYA_DS4_PEER_VMM=1`)
+
+| Variant | Key change | `short_code off` avg (max) | `realdepth` prefill / decode | `batch` 1 / 4 / 8 | `club` T=0.6 (narr/code) | `club` T=0 (narr/code) |
+|---|---|---:|---|---:|---:|---:|
+| Baseline `p8` | `--parallel 8 --vision on` | 148.6 (168.1) | 3,314 / 80.8 @102K | 130.5 / 136.1 / 142.9 | 83.4 / 114.6 | 88.4 / 125.8 |
+| `H1` (rejected) | `ARENA_THP=1` + `ENGRAM_CACHE=16G` | 146.5 (166.8) | 3,335 / 79.2 @102K | - | - | - |
+| `H2` (rejected) | `DS4_DSPARK_CHAIN=1` | 148.4 (167.4) | - / 78.7 @102K | - | - | - |
+| `H3` (`p8`) | `MAYA_DS4_DRAFT_COST=1` | 147.6 (164.2) | 3,330 / 76.4 @102K | 118.9 / 136.7 / **151.8** | - | - |
+| `H4` (rejected) | `DS4_FLOW_TP=1` + `YOCO_TP=1` (pre-ReBAR) | 152.1 (170.1) | 2,099 / 77.4 @102K (-36.7 %) | - | - | - |
+| `H5` (`p1`) | `--parallel 1 --vision off` | 155.2 (172.1) | **3,452** / 81.6 @102K | - | - | - |
+| `H6` (`p8`) | `DRAFT_COST=1`, `p8` | 139.7 (159.7) | 3,328 / 78.7 @102K | 94.9 / 137.6 / 150.8 | 86.4 / 117.6 | 90.5 / 128.7 |
+| `H6` (`p1`) | `DRAFT_COST=1`, `p1 --vision off` | **157.9 (175.6)** | 3,445 / 81.6 @102K | - | 87.3 / **123.2** | 88.2 / 130.0 |
+| **`P2P p8` (`reserve=600`)** | `DS4_AR_P2P=1`, `340.9 MB` GPU0 / `960 MiB` host | 146.7 (165.8) | - (no `realtext` post-reboot) | 102.0 / **143.3 / 154.5** | 87.2 / 121.4 | **93.7 / 132.8** |
+| **`P2P p1` (`reserve=600`)** | `DS4_AR_P2P=1`, `340.9 MB` GPU0 / `960 MiB` host | 156.9 (171.5) | - | - | **88.9** / 121.9 | 92.8 / 130.4 |
+| `P2P p1` (`reserve=1700`) | Full BAR1 P2P (`1,347.5 MB` GPU0, `0` host) | 151.2 (**174.8**) | 2,972 / **84.5** @83.6K | - | 86.2 / 122.9 | 88.6 / 122.3 |
+| `P2P p8` (`reserve=1700`) | Full BAR1 P2P (`1,347.5 MB` GPU0, `0` host) | 144.2 (164.5) | 2,992 / 73.1 @83.6K | 92.7 / 142.5 / 153.2 | 85.0 / 117.5 | 89.4 / 130.0 |
+
+- **`P2P p8` (`reserve=600`)** beat baseline by **+8.1 %** on `batch @8` (`154.5` vs `142.9`) and **+6.0 % / +5.6 %** on `club` T=0 (`93.7 / 132.8` vs `88.4 / 125.8`). Full-VRAM P2P (`reserve=1700`) reached `174.8 tok/s` warm peak and `84.5 tok/s` decode at `83.6K` context, but traded ~690 experts/GPU from VRAM to RAM (`p1` `6,571` vs `7,260`), making `reserve=600` preferable for `p8`.
+- **Note:** `needle100k` failed in the `maya1235` script due to an argument/import error (see `maya1235_3g_tp3_needle100k.txt`). Overnight runs for **NInfer-all `2026-12-22.2`**, **llama.cpp `b13598`**, and **llamAmpere `v0.9.2.2`** are currently queued (`overnight_ds4_pipeline.sh`; `dunkman/Basalt-Ampere v0.10.0-ampere.1` is installed for follow-up).
+
 ## Reproduce
 
 ```bash

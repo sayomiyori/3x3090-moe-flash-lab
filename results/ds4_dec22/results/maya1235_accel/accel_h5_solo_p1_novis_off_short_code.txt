@@ -1,0 +1,4 @@
+accel_h5_solo_p1_novis_off прогон 1: 135.1 tok/s (600 ток. за 4.7с)
+accel_h5_solo_p1_novis_off прогон 2: 158.3 tok/s (600 ток. за 3.8с)
+accel_h5_solo_p1_novis_off прогон 3: 172.1 tok/s (600 ток. за 3.5с)
+ИТОГ accel_h5_solo_p1_novis_off: средний декод 155.2 tok/s (мин 135.1 / макс 172.1)

@@ -1,0 +1,143 @@
+=== MAYA1235_ACCEL_H1_H5_START 2026-12-22T10:44:51+00:00 ===
+Binary: maya-ds4 1.2.35 (build 51748ca0ee99)
+ulimit_Sl=65998384 ulimit_Hl=65998384
+THP=always [madvise] never
+OVERNIGHT_CHECK=hp_loca+ 1091128       1  0 10:08 ?        00:00:00 bash /srv/models/weights/ds4-dec22/overnight_ds4_pipeline.sh hp_loca+ 1091134 1091128 18 10:08 ?        00:06:39 curl -fSL -C - --retry 10 --retry-delay 15 -o /srv/mode
+=== PAUSING_GPU_SERVICES 2026-12-22T10:44:51+00:00 ===
+GPUS_FREE 2026-12-22T10:44:54+00:00 m0=1 m1=1 m2=1
+H1_MODE=ENGRAM_CACHE_16G_T16 (memlock=65998384KB < 200GB)
+GPUS_FREE 2026-12-22T10:44:55+00:00 m0=1 m1=1 m2=1
+--- START accel_h1_thp_engram 2026-12-22T10:44:55+00:00 ---
+READY accel_h1_thp_engram pid=1103102 after 141s vram_sum=70727MB
+ds4: prompt chunk 8192 (about 46% of the experts on the CPU lane)
+ds4: the experts VRAM leaves over (~62.3 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (517.1 GB of RAM free to keep them: the most-routed 62.3 GB read ahead; prompts in chunks of 8192)
+ds4: prompt chunk 8192 (about 46% of the experts on the CPU lane)
+ds4: the experts VRAM leaves over (~62.4 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (515.1 GB of RAM free to keep them: the most-routed 62.4 GB read ahead; prompts in chunks of 8192)
+ds4: --mmap-experts auto: the CPU lane's experts (63.2 GB) fit the RAM this process can get (509.8 GB): copied into RAM (--mmap-experts on keeps them in the files)
+ds4: copy arena: transparent huge pages requested (MAYA_DS4_ARENA_THP=1)
+ds4: 8772 of the CPU lane's 8772 experts copied into RAM (62.9 GB, 1 NUMA part) in 96.5 s
+ds4: CUDA0: 531 MiB of VRAM free with everything loaded (the reserve 600 MiB, 96 MiB for drafting)
+ds4: CUDA1: 497 MiB of VRAM free with everything loaded (the reserve 600 MiB, 32 MiB for drafting)
+ds4: CUDA2: 617 MiB of VRAM free with everything loaded (the reserve 600 MiB, 32 MiB for drafting)
+ds4: abliteration: /srv/models/maya-models/refusal-directions/DeepSeek-V4.1-Flash-1214-refusal-direction.gguf direction.1, scale 1.38, projected out of every layer's attention and MoE writes
+ds4: CUDA0 layers [0, 40] (tensor parallel 3, part 0) + head + blocks 0: weights 2.13 GB, experts 18.19 GB (6846 of 15488 in VRAM), caches 1.00 GB, 531 MiB free
+ds4: CUDA1 layers [0, 41] (tensor parallel 3, part 1) + blocks 1: weights 3.93 GB, experts 16.22 GB (6781 of 15488 in VRAM), caches 1.00 GB, 497 MiB free
+ds4: CUDA2 layers [0, 42] (tensor parallel 3, part 2) + blocks 2: weights 3.92 GB, experts 16.10 GB (6781 of 15488 in VRAM), caches 1.00 GB, 617 MiB free
+ds4: 8772 routed experts on the CPU lane (62.9 GB): 8772 copied into RAM (1 NUMA parts), the rest in place in the model's files; 32 threads
+SMOKE_OFF_OK accel_h1_thp_engram
+=== BENCH accel_h1_thp_engram 2026-12-22T10:47:14+00:00 ===
+  short_code off: accel_h1_thp_engram_off прогон 1: 122.2 tok/s (600 ток. за 5.2с) accel_h1_thp_engram_off прогон 2: 150.6 tok/s (600 ток. за 4.0с) accel_h1_thp_engram_off прогон 3: 166.8 tok/s (600 ток. за 3.6с) ИТОГ 
+  realdepth: prompt=102038 tok  out=300 tok  prefill=30.6s (3335 tok/s)  decode=79.2 tok/s  wall=34.4s
+GPUS_FREE 2026-12-22T10:48:08+00:00 m0=1 m1=1 m2=1
+--- START accel_h2_dspark_chain 2026-12-22T10:48:08+00:00 ---
+READY accel_h2_dspark_chain pid=1104331 after 72s vram_sum=70755MB
+ds4: prompt chunk 8192 (about 46% of the experts on the CPU lane)
+ds4: the experts VRAM leaves over (~62.3 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (516.6 GB of RAM free to keep them: the most-routed 62.3 GB read ahead; prompts in chunks of 8192)
+ds4: prompt chunk 8192 (about 46% of the experts on the CPU lane)
+ds4: the experts VRAM leaves over (~62.4 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (514.6 GB of RAM free to keep them: the most-routed 62.4 GB read ahead; prompts in chunks of 8192)
+ds4: --mmap-experts auto: the CPU lane's experts (63.1 GB) fit the RAM this process can get (507.3 GB): copied into RAM (--mmap-experts on keeps them in the files)
+ds4: copy arena: transparent huge pages not requested (MAYA_DS4_ARENA_THP=1 requests them)
+ds4: 8769 of the CPU lane's 8769 experts copied into RAM (62.8 GB, 1 NUMA part) in 26.3 s
+ds4: CUDA0: 531 MiB of VRAM free with everything loaded (the reserve 600 MiB, 96 MiB for drafting)
+ds4: CUDA1: 483 MiB of VRAM free with everything loaded (the reserve 600 MiB, 32 MiB for drafting)
+ds4: CUDA2: 603 MiB of VRAM free with everything loaded (the reserve 600 MiB, 32 MiB for drafting)
+ds4: abliteration: /srv/models/maya-models/refusal-directions/DeepSeek-V4.1-Flash-1214-refusal-direction.gguf direction.1, scale 1.38, projected out of every layer's attention and MoE writes
+ds4: CUDA0 layers [0, 40] (tensor parallel 3, part 0) + head + blocks 0: weights 2.13 GB, experts 18.19 GB (6847 of 15488 in VRAM), caches 1.00 GB, 531 MiB free
+ds4: CUDA1 layers [0, 41] (tensor parallel 3, part 1) + blocks 1: weights 3.93 GB, experts 16.23 GB (6783 of 15488 in VRAM), caches 1.00 GB, 483 MiB free
+ds4: CUDA2 layers [0, 42] (tensor parallel 3, part 2) + blocks 2: weights 3.92 GB, experts 16.11 GB (6783 of 15488 in VRAM), caches 1.00 GB, 603 MiB free
+ds4: 8769 routed experts on the CPU lane (62.8 GB): 8769 copied into RAM (1 NUMA parts), the rest in place in the model's files; 32 threads
+SMOKE_OFF_OK accel_h2_dspark_chain
+=== BENCH accel_h2_dspark_chain 2026-12-22T10:49:18+00:00 ===
+  short_code off: accel_h2_dspark_chain_off прогон 1: 125.7 tok/s (600 ток. за 5.1с) accel_h2_dspark_chain_off прогон 2: 152.1 tok/s (600 ток. за 4.0с) accel_h2_dspark_chain_off прогон 3: 167.4 tok/s (600 ток. за 3.6с) И�
+  realdepth: prompt=102038 tok  out=300 tok  prefill=30.7s (3323 tok/s)  decode=78.7 tok/s  wall=34.5s
+GPUS_FREE 2026-12-22T10:50:18+00:00 m0=1 m1=1 m2=1
+--- START accel_h3_draft_cost 2026-12-22T10:50:18+00:00 ---
+READY accel_h3_draft_cost pid=1105354 after 72s vram_sum=70761MB
+ds4: prompt chunk 8192 (about 46% of the experts on the CPU lane)
+ds4: the experts VRAM leaves over (~62.3 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (516.4 GB of RAM free to keep them: the most-routed 62.3 GB read ahead; prompts in chunks of 8192)
+ds4: prompt chunk 8192 (about 46% of the experts on the CPU lane)
+ds4: the experts VRAM leaves over (~62.4 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (514.5 GB of RAM free to keep them: the most-routed 62.4 GB read ahead; prompts in chunks of 8192)
+ds4: --mmap-experts auto: the CPU lane's experts (63.1 GB) fit the RAM this process can get (506.2 GB): copied into RAM (--mmap-experts on keeps them in the files)
+ds4: copy arena: transparent huge pages not requested (MAYA_DS4_ARENA_THP=1 requests them)
+ds4: 8767 of the CPU lane's 8767 experts copied into RAM (62.8 GB, 1 NUMA part) in 27.2 s
+ds4: CUDA0: 531 MiB of VRAM free with everything loaded (the reserve 600 MiB, 96 MiB for drafting)
+ds4: CUDA1: 481 MiB of VRAM free with everything loaded (the reserve 600 MiB, 32 MiB for drafting)
+ds4: CUDA2: 599 MiB of VRAM free with everything loaded (the reserve 600 MiB, 32 MiB for drafting)
+ds4: abliteration: /srv/models/maya-models/refusal-directions/DeepSeek-V4.1-Flash-1214-refusal-direction.gguf direction.1, scale 1.38, projected out of every layer's attention and MoE writes
+ds4: CUDA0 layers [0, 40] (tensor parallel 3, part 0) + head + blocks 0: weights 2.13 GB, experts 18.19 GB (6849 of 15488 in VRAM), caches 1.00 GB, 531 MiB free
+ds4: CUDA1 layers [0, 41] (tensor parallel 3, part 1) + blocks 1: weights 3.93 GB, experts 16.24 GB (6785 of 15488 in VRAM), caches 1.00 GB, 481 MiB free
+ds4: CUDA2 layers [0, 42] (tensor parallel 3, part 2) + blocks 2: weights 3.92 GB, experts 16.12 GB (6785 of 15488 in VRAM), caches 1.00 GB, 599 MiB free
+ds4: 8767 routed experts on the CPU lane (62.8 GB): 8767 copied into RAM (1 NUMA parts), the rest in place in the model's files; 32 threads
+maya-ds4: DS4_DRAFT_COST: DSpark's window by the measured cost of its rows (the same tokens; DS4_DRAFT_COST=0: off)
+SMOKE_OFF_OK accel_h3_draft_cost
+=== BENCH accel_h3_draft_cost 2026-12-22T10:51:28+00:00 ===
+  short_code off: accel_h3_draft_cost_off прогон 1: 125.3 tok/s (600 ток. за 5.1с) accel_h3_draft_cost_off прогон 2: 153.2 tok/s (600 ток. за 3.9с) accel_h3_draft_cost_off прогон 3: 164.2 tok/s (600 ток. за 3.7с) ИТОГ 
+  realdepth: prompt=102038 tok  out=300 tok  prefill=30.6s (3330 tok/s)  decode=76.4 tok/s  wall=34.6s
+  batch: 
+GPUS_FREE 2026-12-22T10:53:05+00:00 m0=1 m1=1 m2=1
+--- START accel_h4_p2p_flow 2026-12-22T10:53:05+00:00 ---
+READY accel_h4_p2p_flow pid=1106569 after 72s vram_sum=70767MB
+ds4: prompt chunk 8192 (about 46% of the experts on the CPU lane)
+ds4: DS4_AR_P2P: the group CUDA0 BAR1 32768 MiB (peer access -1) CUDA1 BAR1 256 MiB (peer access 1) CUDA2 BAR1 32768 MiB (peer access 1) stays host-mapped (BAR1 under 1 GiB, no peer access, or AMD)
+ds4: DS4_AR_P2P: the group CUDA0 BAR1 32768 MiB (peer access -1) CUDA1 BAR1 256 MiB (peer access 1) CUDA2 BAR1 32768 MiB (peer access 1) stays host-mapped (BAR1 under 1 GiB, no peer access, or AMD)
+ds4: DS4_AR_P2P: the group CUDA0 BAR1 32768 MiB (peer access -1) CUDA1 BAR1 256 MiB (peer access 1) CUDA2 BAR1 32768 MiB (peer access 1) stays host-mapped (BAR1 under 1 GiB, no peer access, or AMD)
+ds4: DS4_AR_P2P: the group CUDA0 BAR1 32768 MiB (peer access -1) CUDA1 BAR1 256 MiB (peer access 1) CUDA2 BAR1 32768 MiB (peer access 1) stays host-mapped (BAR1 under 1 GiB, no peer access, or AMD)
+ds4: DS4_AR_P2P: the group CUDA0 BAR1 32768 MiB (peer access -1) CUDA1 BAR1 256 MiB (peer access 1) CUDA2 BAR1 32768 MiB (peer access 1) stays host-mapped (BAR1 under 1 GiB, no peer access, or AMD)
+ds4: DS4_AR_P2P: the group CUDA0 BAR1 32768 MiB (peer access -1) CUDA1 BAR1 256 MiB (peer access 1) CUDA2 BAR1 32768 MiB (peer access 1) stays host-mapped (BAR1 under 1 GiB, no peer access, or AMD)
+ds4: DS4_AR_P2P: the group CUDA0 BAR1 32768 MiB (peer access -1) CUDA1 BAR1 256 MiB (peer access 1) CUDA2 BAR1 32768 MiB (peer access 1) stays host-mapped (BAR1 under 1 GiB, no peer access, or AMD)
+ds4: DS4_AR_P2P: the group CUDA0 BAR1 32768 MiB (peer access -1) CUDA1 BAR1 256 MiB (peer access 1) CUDA2 BAR1 32768 MiB (peer access 1) stays host-mapped (BAR1 under 1 GiB, no peer access, or AMD)
+ds4: the experts VRAM leaves over (~62.3 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (516.5 GB of RAM free to keep them: the most-routed 62.3 GB read ahead; prompts in chunks of 8192)
+ds4: prompt chunk 8192 (about 46% of the experts on the CPU lane)
+ds4: DS4_AR_P2P: the group CUDA0 BAR1 32768 MiB (peer access -1) CUDA1 BAR1 256 MiB (peer access 1) CUDA2 BAR1 32768 MiB (peer access 1) stays host-mapped (BAR1 under 1 GiB, no peer access, or AMD)
+ds4: DS4_AR_P2P: the group CUDA0 BAR1 32768 MiB (peer access -1) CUDA1 BAR1 256 MiB (peer access 1) CUDA2 BAR1 32768 MiB (peer access 1) stays host-mapped (BAR1 under 1 GiB, no peer access, or AMD)
+ds4: DS4_AR_P2P: the group CUDA0 BAR1 32768 MiB (peer access -1) CUDA1 BAR1 256 MiB (peer access 1) CUDA2 BAR1 32768 MiB (peer access 1) stays host-mapped (BAR1 under 1 GiB, no peer access, or AMD)
+ds4: DS4_AR_P2P: the group CUDA0 BAR1 32768 MiB (peer access -1) CUDA1 BAR1 256 MiB (peer access 1) CUDA2 BAR1 32768 MiB (peer access 1) stays host-mapped (BAR1 under 1 GiB, no peer access, or AMD)
+ds4: DS4_AR_P2P: the group CUDA0 BAR1 32768 MiB (peer access -1) CUDA1 BAR1 256 MiB (peer access 1) CUDA2 BAR1 32768 MiB (peer access 1) stays host-mapped (BAR1 under 1 GiB, no peer access, or AMD)
+ds4: DS4_AR_P2P: the group CUDA0 BAR1 32768 MiB (peer access -1) CUDA1 BAR1 256 MiB (peer access 1) CUDA2 BAR1 32768 MiB (peer access 1) stays host-mapped (BAR1 under 1 GiB, no peer access, or AMD)
+ds4: DS4_AR_P2P: the group CUDA0 BAR1 32768 MiB (peer access -1) CUDA1 BAR1 256 MiB (peer access 1) CUDA2 BAR1 32768 MiB (peer access 1) stays host-mapped (BAR1 under 1 GiB, no peer access, or AMD)
+ds4: DS4_AR_P2P: the group CUDA0 BAR1 32768 MiB (peer access -1) CUDA1 BAR1 256 MiB (peer access 1) CUDA2 BAR1 32768 MiB (peer access 1) stays host-mapped (BAR1 under 1 GiB, no peer access, or AMD)
+ds4: the experts VRAM leaves over (~62.4 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (514.6 GB of RAM free to keep them: the most-routed 62.4 GB read ahead; prompts in chunks of 8192)
+ds4: --mmap-experts auto: the CPU lane's experts (63.1 GB) fit the RAM this process can get (505.7 GB): copied into RAM (--mmap-experts on keeps them in the files)
+ds4: copy arena: transparent huge pages not requested (MAYA_DS4_ARENA_THP=1 requests them)
+ds4: 8769 of the CPU lane's 8769 experts copied into RAM (62.8 GB, 1 NUMA part) in 26.7 s
+ds4: tensor-parallel members on the prompt path's flow: CUDA0, CUDA1, CUDA2 - each streams its own part of the experts a prompt picks (DS4_FLOW_TP)
+ds4: CUDA0: 529 MiB of VRAM free with everything loaded (the reserve 600 MiB, 96 MiB for drafting)
+SMOKE_OFF_OK accel_h4_p2p_flow
+=== BENCH accel_h4_p2p_flow 2026-12-22T10:54:15+00:00 ===
+  short_code off: accel_h4_p2p_flow_off прогон 1: 129.5 tok/s (600 ток. за 5.2с) accel_h4_p2p_flow_off прогон 2: 156.7 tok/s (600 ток. за 3.9с) accel_h4_p2p_flow_off прогон 3: 170.1 tok/s (600 ток. за 3.6с) ИТОГ accel_
+  realdepth: prompt=102038 tok  out=300 tok  prefill=48.6s (2099 tok/s)  decode=77.4 tok/s  wall=52.5s
+GPUS_FREE 2026-12-22T10:55:34+00:00 m0=1 m1=1 m2=1
+--- START accel_h5_solo_p1_novis 2026-12-22T10:55:34+00:00 ---
+READY accel_h5_solo_p1_novis pid=1107729 after 69s vram_sum=70697MB
+ds4: prompt chunk 8192 (about 46% of the experts on the CPU lane)
+ds4: the experts VRAM leaves over (~59.3 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (517.5 GB of RAM free to keep them: the most-routed 59.3 GB read ahead; prompts in chunks of 8192)
+ds4: prompt chunk 8192 (about 46% of the experts on the CPU lane)
+ds4: the experts VRAM leaves over (~59.4 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (515.5 GB of RAM free to keep them: the most-routed 59.4 GB read ahead; prompts in chunks of 8192)
+ds4: --mmap-experts auto: the CPU lane's experts (60.2 GB) fit the RAM this process can get (508.4 GB): copied into RAM (--mmap-experts on keeps them in the files)
+ds4: copy arena: transparent huge pages not requested (MAYA_DS4_ARENA_THP=1 requests them)
+ds4: 8361 of the CPU lane's 8361 experts copied into RAM (59.9 GB, 1 NUMA part) in 25.2 s
+ds4: CUDA0: 713 MiB of VRAM free with everything loaded (the reserve 600 MiB, 96 MiB for drafting)
+ds4: CUDA1: 471 MiB of VRAM free with everything loaded (the reserve 600 MiB, 32 MiB for drafting)
+ds4: CUDA2: 491 MiB of VRAM free with everything loaded (the reserve 600 MiB, 32 MiB for drafting)
+ds4: abliteration: /srv/models/maya-models/refusal-directions/DeepSeek-V4.1-Flash-1214-refusal-direction.gguf direction.1, scale 1.38, projected out of every layer's attention and MoE writes
+ds4: CUDA0 layers [0, 40] (tensor parallel 3, part 0) + head + blocks 0: weights 2.13 GB, experts 19.01 GB (7255 of 15488 in VRAM), caches 0.12 GB, 713 MiB free
+ds4: CUDA1 layers [0, 41] (tensor parallel 3, part 1) + blocks 1: weights 3.93 GB, experts 17.22 GB (7191 of 15488 in VRAM), caches 0.12 GB, 471 MiB free
+ds4: CUDA2 layers [0, 42] (tensor parallel 3, part 2) + blocks 2: weights 3.93 GB, experts 17.20 GB (7191 of 15488 in VRAM), caches 0.12 GB, 491 MiB free
+ds4: 8361 routed experts on the CPU lane (59.9 GB): 8361 copied into RAM (1 NUMA parts), the rest in place in the model's files; 32 threads
+SMOKE_OFF_OK accel_h5_solo_p1_novis
+=== BENCH accel_h5_solo_p1_novis 2026-12-22T10:56:40+00:00 ===
+  short_code off: accel_h5_solo_p1_novis_off прогон 1: 135.1 tok/s (600 ток. за 4.7с) accel_h5_solo_p1_novis_off прогон 2: 158.3 tok/s (600 ток. за 3.8с) accel_h5_solo_p1_novis_off прогон 3: 172.1 tok/s (600 ток. за 3.5с) 
+  realdepth: prompt=102038 tok  out=300 tok  prefill=29.6s (3452 tok/s)  decode=81.6 tok/s  wall=33.2s
+=== MAYA1235_ACCEL_H1_H5_DONE 2026-12-22T10:57:26+00:00 ===
+=== RESTORE_ALL_START 2026-12-22T10:57:26+00:00 ===
+GPUS_FREE 2026-12-22T10:57:39+00:00 m0=1 m1=1 m2=1
+SVC miyori-agent.service=active
+SVC miyori-bg-worker.service=active
+SVC hardpro-media-tela.service=active
+SVC hardpro-media-edserver.service=active
+SVC hardpro-media-upscaler.service=active
+index, memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+0, 1 MiB, 24576 MiB, 0 %
+1, 1 MiB, 24576 MiB, 0 %
+2, 40 MiB, 24576 MiB, 1 %
+=== RESTORE_ALL_DONE 2026-12-22T10:57:40+00:00 ===

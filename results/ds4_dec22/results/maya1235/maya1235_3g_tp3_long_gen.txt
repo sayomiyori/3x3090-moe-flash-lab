@@ -1,0 +1,1 @@
+GEN: out=1500 wall=18.5s ttft=None decode=81.3 tok/s

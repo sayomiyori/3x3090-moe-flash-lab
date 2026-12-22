@@ -1,0 +1,4 @@
+accel_h4_p2p_flow_off прогон 1: 129.5 tok/s (600 ток. за 5.2с)
+accel_h4_p2p_flow_off прогон 2: 156.7 tok/s (600 ток. за 3.9с)
+accel_h4_p2p_flow_off прогон 3: 170.1 tok/s (600 ток. за 3.6с)
+ИТОГ accel_h4_p2p_flow_off: средний декод 152.1 tok/s (мин 129.5 / макс 170.1)

@@ -1,0 +1,4 @@
+accel_h3_draft_cost_off прогон 1: 125.3 tok/s (600 ток. за 5.1с)
+accel_h3_draft_cost_off прогон 2: 153.2 tok/s (600 ток. за 3.9с)
+accel_h3_draft_cost_off прогон 3: 164.2 tok/s (600 ток. за 3.7с)
+ИТОГ accel_h3_draft_cost_off: средний декод 147.6 tok/s (мин 125.3 / макс 164.2)

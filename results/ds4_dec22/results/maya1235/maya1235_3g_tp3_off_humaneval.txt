@@ -1,0 +1,10 @@
+[maya1235_3g_tp3_off] 20/164 passed=20 (100.0%)
+[maya1235_3g_tp3_off] 40/164 passed=40 (100.0%)
+[maya1235_3g_tp3_off] 60/164 passed=60 (100.0%)
+[maya1235_3g_tp3_off] 80/164 passed=80 (100.0%)
+[maya1235_3g_tp3_off] 100/164 passed=100 (100.0%)
+[maya1235_3g_tp3_off] 120/164 passed=119 (99.2%)
+[maya1235_3g_tp3_off] 140/164 passed=138 (98.6%)
+[maya1235_3g_tp3_off] 160/164 passed=157 (98.1%)
+[maya1235_3g_tp3_off] 164/164 passed=161 (98.2%)
+HUMANEVAL maya1235_3g_tp3_off: passed=161/164 (98.2%) | total_tok=25848 | wall=291.9s | mean_decode_tps=27.5 | agg_wall_tps=88.6 | avg_ttft=1013.3ms

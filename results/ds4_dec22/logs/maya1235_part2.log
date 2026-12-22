@@ -1,0 +1,56 @@
+=== MAYA1235_PART2_START 2026-12-22T09:06:46+00:00 ===
+Binary: maya-ds4 1.2.35 (build 51748ca0ee99)
+BASELINE_2G_TP2U off_short_code=106.8
+GPUS_FREE 2026-12-22T09:06:47+00:00 m0=1 m1=1 m2=1
+--- START maya1235_3g_tp3 2026-12-22T09:06:47+00:00 ---
+READY maya1235_3g_tp3 pid=1069755 after 72s vram_sum=70735MB
+0, 23587 MiB
+1, 23633 MiB
+2, 23515 MiB
+SMOKE_OFF_OK maya1235_3g_tp3
+=== SCREEN maya1235_3g_tp3 2026-12-22T09:07:56+00:00 ===
+  short_code off: ИТОГ maya1235_3g_tp3_off: средний декод 148.6 tok/s (мин 125.7 / макс 168.1)
+  short_code low: ИТОГ maya1235_3g_tp3_low: средний декод 500.0 tok/s (мин 486.5 / макс 511.3)
+  batch: maya1235_3g_tp3 [1]: 400 ток. за 3.07с | агрегат 130.5 tok/s | по стриму [130.5] | ttft [2.52] | ошибок 0 maya1235_3g_tp3 [4]: 1600 ток. за 11.76с | агрегат 136
+  realdepth: prompt=102064 tok  out=300 tok  prefill=30.8s (3314 tok/s)  decode=80.8 tok/s  wall=34.5s
+SCORE maya1235_3g_tp3=148.6
+GPUS_FREE 2026-12-22T09:09:50+00:00 m0=1 m1=1 m2=1
+--- START maya1235_3g_tp3_nodspark 2026-12-22T09:09:50+00:00 ---
+READY maya1235_3g_tp3_nodspark pid=1071821 after 69s vram_sum=70689MB
+0, 23589 MiB
+1, 23557 MiB
+2, 23543 MiB
+SMOKE_OFF_OK maya1235_3g_tp3_nodspark
+  tp3_nodspark batch: maya1235_3g_tp3_nodspark [1]: 400 ток. за 6.66с | агрегат 60.0 tok/s | по стриму [60.0] | ttft [5.3] | ошибок 0 maya1235_3g_tp3_nodspark [4]: 1600 ток. за 10.73с | а�
+=== MAYA_WINNER=maya1235_3g_tp3 (off_short_code=148.6) 2026-12-22T09:11:32+00:00 ===
+GPUS_FREE 2026-12-22T09:11:45+00:00 m0=1 m1=1 m2=1
+--- START maya1235_3g_tp3 2026-12-22T09:11:45+00:00 ---
+READY maya1235_3g_tp3 pid=1072891 after 72s vram_sum=70703MB
+0, 23589 MiB
+1, 23565 MiB
+2, 23549 MiB
+SMOKE_OFF_OK maya1235_3g_tp3
+DONE btree 2026-12-22T09:14:56+00:00 maya1235_3g_tp3: prompt=208 out=16384 | ttft=Noneс | декод 135.0 tok/s | компилируется=True | классов 0
+DONE panel 2026-12-22T09:15:10+00:00  } } 
+DONE club 2026-12-22T09:20:13+00:00   } ] 
+DONE long_gen 2026-12-22T09:20:32+00:00 GEN: out=1500 wall=18.5s ttft=None decode=81.3 tok/s
+DONE needle 2026-12-22T09:20:32+00:00 ValueError: invalid literal for int() with base 10: 'maya1235_3g_tp3'
+DONE refusal_low 2026-12-22T09:24:46+00:00 ИТОГ: отказов 0/10
+DONE agent_serial 2026-12-22T09:28:17+00:00 }
+DONE agent_p4 2026-12-22T09:31:27+00:00 }
+DONE he_off 2026-12-22T09:36:18+00:00 HUMANEVAL maya1235_3g_tp3_off: passed=161/164 (98.2%) | total_tok=25848 | wall=291.9s | mean_decode_tps=27.5 | agg_wall_tps=88.6 | avg_ttft=
+DONE he_low 2026-12-22T10:01:46+00:00 HUMANEVAL maya1235_3g_tp3_low: passed=159/164 (97.0%) | total_tok=181107 | wall=1527.7s | mean_decode_tps=123836.8 | agg_wall_tps=118.5 | av
+DONE refusal_high 2026-12-22T10:07:24+00:00 ИТОГ: отказов 0/10
+=== MAYA1235_PART2_DONE 2026-12-22T10:07:24+00:00 ===
+=== RESTORE_ALL_START 2026-12-22T10:07:24+00:00 ===
+GPUS_FREE 2026-12-22T10:07:37+00:00 m0=1 m1=1 m2=1
+SVC miyori-agent.service=active
+SVC miyori-bg-worker.service=active
+SVC hardpro-media-tela.service=active
+SVC hardpro-media-edserver.service=active
+SVC hardpro-media-upscaler.service=active
+index, memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+0, 1 MiB, 24576 MiB, 0 %
+1, 1 MiB, 24576 MiB, 0 %
+2, 34 MiB, 24576 MiB, 0 %
+=== RESTORE_ALL_DONE 2026-12-22T10:07:38+00:00 ===

@@ -1,0 +1,8 @@
+prompt=102064 tok  out=300 tok  prefill=52.4s (1947 tok/s)  decode=45.2 tok/s  wall=59.1s
+--- начало ответа ---
+# Краткое резюме технического документа
+
+Документ описывает локальный AI-стенд **3× RTX 3090 (72 GiB VRAM)** на AMD EPYC 7543 + 503 GiB RAM, Ubuntu 24.04, без NVLink, PCIe Gen4 ×16. Главные решения и числа:
+
+**Движки (engines):**
+- **seppia** (`main d1d7b4f`, CUDA 13.5) — лидер на одной карте: **691

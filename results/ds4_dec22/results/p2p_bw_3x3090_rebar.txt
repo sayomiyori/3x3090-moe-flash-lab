@@ -1,0 +1,61 @@
+[P2P (Peer-to-Peer) GPU Bandwidth Latency Test]
+Device: 0, NVIDIA GeForce RTX 3090, pciBusID: 81, pciDeviceID: 0, pciDomainID:0
+Device: 1, NVIDIA GeForce RTX 3090, pciBusID: 82, pciDeviceID: 0, pciDomainID:0
+Device: 2, NVIDIA GeForce RTX 3090, pciBusID: c1, pciDeviceID: 0, pciDomainID:0
+Device=0 CAN Access Peer Device=1
+Device=0 CAN Access Peer Device=2
+Device=1 CAN Access Peer Device=0
+Device=1 CAN Access Peer Device=2
+Device=2 CAN Access Peer Device=0
+Device=2 CAN Access Peer Device=1
+
+***NOTE: In case a device doesn't have P2P access to other one, it falls back to normal memcopy procedure.
+So you can see lesser Bandwidth (GB/s) and unstable Latency (us) in those cases.
+
+P2P Connectivity Matrix
+     D\D     0     1     2
+     0	     1     1     1
+     1	     1     1     1
+     2	     1     1     1
+Unidirectional P2P=Disabled Bandwidth Matrix (GB/s)
+   D\D     0      1      2 
+     0 831.19  11.39  11.26 
+     1  11.28 833.33  11.33 
+     2  11.77  11.72 836.46 
+Unidirectional P2P=Enabled Bandwidth (P2P Writes) Matrix (GB/s)
+   D\D     0      1      2 
+     0 832.89  26.39  26.30 
+     1  26.39 835.17  26.40 
+     2  26.39  26.39 835.11 
+Bidirectional P2P=Disabled Bandwidth Matrix (GB/s)
+   D\D     0      1      2 
+     0 839.83  14.97  16.40 
+     1  14.92 840.00  16.37 
+     2  16.55  16.52 840.05 
+Bidirectional P2P=Enabled Bandwidth Matrix (GB/s)
+   D\D     0      1      2 
+     0 839.60  52.13  51.96 
+     1  52.13 840.05  52.13 
+     2  52.14  52.13 839.32 
+P2P=Disabled Latency Matrix (us)
+   GPU     0      1      2 
+     0   1.52  15.25  14.33 
+     1  16.02   1.53  12.74 
+     2  11.44  12.79   1.54 
+
+   CPU     0      1      2 
+     0   2.41   7.30   7.01 
+     1   7.15   2.31   7.11 
+     2   7.10   7.04   2.27 
+P2P=Enabled Latency (P2P Writes) Matrix (us)
+   GPU     0      1      2 
+     0   1.55   1.05   1.04 
+     1   1.05   1.48   1.06 
+     2   1.03   1.03   1.57 
+
+   CPU     0      1      2 
+     0   2.32   1.87   1.89 
+     1   2.02   2.33   1.92 
+     2   1.96   1.96   2.41 
+
+NOTE: The CUDA Samples are not meant for performance measurements. Results may vary when GPU Boost is enabled.

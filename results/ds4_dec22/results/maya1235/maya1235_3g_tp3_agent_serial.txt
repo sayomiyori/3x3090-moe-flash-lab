@@ -1,0 +1,22 @@
+PASS a1-merge-intervals    11.0s tools= 4 repairs=0 tok=393
+PASS a2-chunk-compress    14.7s tools= 4 repairs=0 tok=956
+PASS a3-parse-duration    35.3s tools= 4 repairs=0 tok=3048
+PASS b1-inventory-paging     9.6s tools= 5 repairs=0 tok=429
+PASS b2-csv-quotes    18.6s tools= 7 repairs=1 tok=1131
+PASS b3-ttl-cache    10.4s tools= 5 repairs=0 tok=481
+PASS c1-price-rename    45.3s tools= 9 repairs=0 tok=3640
+PASS c2-pagination    43.0s tools= 9 repairs=0 tok=3142
+PASS c3-validators    23.0s tools= 8 repairs=0 tok=1541
+{
+ "label": "maya1235_3g_tp3-serial",
+ "parallel": 1,
+ "tasks": 9,
+ "passed": 9,
+ "success_rate": 1.0,
+ "wall_s": 210.9,
+ "total_completion_tokens": 14761,
+ "aggregate_tokens_per_s": 70.0,
+ "mean_e2e_s": 23.4,
+ "mean_repairs": 0.11,
+ "tool_calls": 55
+}

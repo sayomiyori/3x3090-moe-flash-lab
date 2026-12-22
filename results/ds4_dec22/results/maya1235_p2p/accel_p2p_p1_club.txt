@@ -1,0 +1,39 @@
+endpoint http://127.0.0.1:8091  model deepseek-v4.1-flash-1214
+warmups 3  measured 5
+
+club temp=0.6  narrative  out= 1000.0 wall_tps=   88.9 decode_tps=   89.2 fastest_wall= 10.85s
+club temp=0.6  code       out=  800.0 wall_tps=  121.9 decode_tps=  122.3 fastest_wall=  6.34s
+lab greedy T=0 narrative  out= 1000.0 wall_tps=   92.8 decode_tps=   93.0 fastest_wall= 10.51s
+lab greedy T=0 code       out=  800.0 wall_tps=  130.4 decode_tps=  130.8 fastest_wall=  5.91s
+
+json:
+[
+  {
+    "sampler": "club temp=0.6",
+    "prompt": "narrative",
+    "completion_tokens": 1000.0,
+    "wall_tps": 88.95,
+    "decode_tps": 89.17
+  },
+  {
+    "sampler": "club temp=0.6",
+    "prompt": "code",
+    "completion_tokens": 800.0,
+    "wall_tps": 121.86,
+    "decode_tps": 122.34
+  },
+  {
+    "sampler": "lab greedy T=0",
+    "prompt": "narrative",
+    "completion_tokens": 1000.0,
+    "wall_tps": 92.8,
+    "decode_tps": 93.02
+  },
+  {
+    "sampler": "lab greedy T=0",
+    "prompt": "code",
+    "completion_tokens": 800.0,
+    "wall_tps": 130.36,
+    "decode_tps": 130.81
+  }
+]

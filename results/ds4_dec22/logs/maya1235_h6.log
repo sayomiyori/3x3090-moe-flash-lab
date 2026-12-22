@@ -1,0 +1,50 @@
+=== MAYA1235_H6_START 2026-12-22T10:58:33+00:00 ===
+GPUS_FREE 2026-12-22T10:58:35+00:00 m0=1 m1=1 m2=1
+GPUS_FREE 2026-12-22T10:58:35+00:00 m0=1 m1=1 m2=1
+--- START accel_h6_combo_p8 2026-12-22T10:58:35+00:00 ---
+READY accel_h6_combo_p8 pid=1109767 after 72s vram_sum=70741MB
+ds4: the experts VRAM leaves over (~62.3 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (515.3 GB of RAM free to keep them: the most-routed 62.3 GB read ahead; prompts in chunks of 8192)
+ds4: the experts VRAM leaves over (~62.4 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (513.3 GB of RAM free to keep them: the most-routed 62.4 GB read ahead; prompts in chunks of 8192)
+ds4: --mmap-experts auto: the CPU lane's experts (63.1 GB) fit the RAM this process can get (504.1 GB): copied into RAM (--mmap-experts on keeps them in the files)
+ds4: 8767 of the CPU lane's 8767 experts copied into RAM (62.8 GB, 1 NUMA part) in 26.1 s
+ds4: CUDA0: 547 MiB of VRAM free with everything loaded (the reserve 600 MiB, 96 MiB for drafting)
+ds4: CUDA1: 483 MiB of VRAM free with everything loaded (the reserve 600 MiB, 32 MiB for drafting)
+ds4: CUDA2: 601 MiB of VRAM free with everything loaded (the reserve 600 MiB, 32 MiB for drafting)
+ds4: CUDA0 layers [0, 40] (tensor parallel 3, part 0) + head + blocks 0: weights 2.13 GB, experts 18.18 GB (6849 of 15488 in VRAM), caches 1.00 GB, 547 MiB free
+ds4: CUDA1 layers [0, 41] (tensor parallel 3, part 1) + blocks 1: weights 3.93 GB, experts 16.24 GB (6785 of 15488 in VRAM), caches 1.00 GB, 483 MiB free
+ds4: CUDA2 layers [0, 42] (tensor parallel 3, part 2) + blocks 2: weights 3.92 GB, experts 16.12 GB (6785 of 15488 in VRAM), caches 1.00 GB, 601 MiB free
+SMOKE_OFF_OK accel_h6_combo_p8
+  p8 short_code off: accel_h6_combo_p8_off прогон 1: 119.9 tok/s (600 ток. за 5.3с) accel_h6_combo_p8_off прогон 2: 139.4 tok/s (600 ток. за 4.3с) accel_h6_combo_p8_off прогон 3: 159.7 tok/s (600 ток. за 3.8с) ИТОГ accel_h6_combo_p8_off: средний декод 139.7 tok/s (мин 119.9 / макс 159.7) 
+  p8 realdepth: prompt=102038 tok  out=300 tok  prefill=30.7s (3328 tok/s)  decode=78.7 tok/s  wall=34.5s
+  p8 batch: accel_h6_combo_p8 [1]: 400 ток. за 4.21с | агрегат 94.9 tok/s | по стриму [95.0] | ttft [3.62] | ошибок 0 accel_h6_combo_p8 [4]: 1600 ток. за 11.63с | агрегат 137.6 tok/s | по стриму [35.9, 35.4, 35.0, 34.4] | ttft [8.92, 8.76, 9.89, 10.62] | ошибок 0 accel_h6_combo_p8 [8]: 3200 ток. за 21.22с | агрегат 150.8 tok/s | по стриму [19.5, 18.9, 20.9, 19.7, 19.1, 18.9, 21.4, 18.9] | ttft [16.13, 17.32, 13.97, 15.73, 17.8, 19.15, 13.78, 19.24] | ошибок 0 
+  p8 club: club temp=0.6  narrative  out= 1000.0 wall_tps=   86.4 decode_tps=   86.6 fastest_wall= 11.37s club temp=0.6  code       out=  800.0 wall_tps=  117.6 decode_tps=  118.2 fastest_wall=  6.41s lab greedy T=0 narrative  out= 1000.0 wall_tps=   90.5 decode_tps=   90.8 fastest_wall= 10.68s lab greedy T=0 code       out=  800.0 wall_tps=  128.7 decode_tps=  129.2 fastest_wall=  6.02s 
+GPUS_FREE 2026-12-22T11:06:20+00:00 m0=1 m1=1 m2=1
+--- START accel_h6_combo_p1 2026-12-22T11:06:20+00:00 ---
+READY accel_h6_combo_p1 pid=1112363 after 69s vram_sum=70707MB
+ds4: the experts VRAM leaves over (~59.3 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (517.7 GB of RAM free to keep them: the most-routed 59.3 GB read ahead; prompts in chunks of 8192)
+ds4: the experts VRAM leaves over (~59.4 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (515.6 GB of RAM free to keep them: the most-routed 59.4 GB read ahead; prompts in chunks of 8192)
+ds4: --mmap-experts auto: the CPU lane's experts (60.2 GB) fit the RAM this process can get (508.0 GB): copied into RAM (--mmap-experts on keeps them in the files)
+ds4: 8360 of the CPU lane's 8360 experts copied into RAM (59.9 GB, 1 NUMA part) in 24.8 s
+ds4: CUDA0: 711 MiB of VRAM free with everything loaded (the reserve 600 MiB, 96 MiB for drafting)
+ds4: CUDA1: 469 MiB of VRAM free with everything loaded (the reserve 600 MiB, 32 MiB for drafting)
+ds4: CUDA2: 485 MiB of VRAM free with everything loaded (the reserve 600 MiB, 32 MiB for drafting)
+ds4: CUDA0 layers [0, 40] (tensor parallel 3, part 0) + head + blocks 0: weights 2.13 GB, experts 19.01 GB (7256 of 15488 in VRAM), caches 0.12 GB, 711 MiB free
+ds4: CUDA1 layers [0, 41] (tensor parallel 3, part 1) + blocks 1: weights 3.93 GB, experts 17.22 GB (7192 of 15488 in VRAM), caches 0.12 GB, 469 MiB free
+ds4: CUDA2 layers [0, 42] (tensor parallel 3, part 2) + blocks 2: weights 3.93 GB, experts 17.21 GB (7192 of 15488 in VRAM), caches 0.12 GB, 485 MiB free
+SMOKE_OFF_OK accel_h6_combo_p1
+  p1 short_code off: accel_h6_combo_p1_off прогон 1: 137.0 tok/s (600 ток. за 4.7с) accel_h6_combo_p1_off прогон 2: 161.0 tok/s (600 ток. за 3.7с) accel_h6_combo_p1_off прогон 3: 175.6 tok/s (600 ток. за 3.4с) ИТОГ accel_h6_combo_p1_off: средний декод 157.9 tok/s (мин 137.0 / макс 175.6) 
+  p1 realdepth: prompt=102038 tok  out=300 tok  prefill=29.6s (3445 tok/s)  decode=81.6 tok/s  wall=33.3s
+  p1 club: club temp=0.6  narrative  out= 1000.0 wall_tps=   87.3 decode_tps=   87.5 fastest_wall= 11.26s club temp=0.6  code       out=  800.0 wall_tps=  123.2 decode_tps=  123.6 fastest_wall=  6.33s lab greedy T=0 narrative  out= 1000.0 wall_tps=   88.2 decode_tps=   88.4 fastest_wall= 11.16s lab greedy T=0 code       out=  800.0 wall_tps=  130.0 decode_tps=  130.4 fastest_wall=  6.06s 
+=== MAYA1235_H6_DONE 2026-12-22T11:13:05+00:00 ===
+=== RESTORE_ALL_START 2026-12-22T11:13:05+00:00 ===
+GPUS_FREE 2026-12-22T11:13:17+00:00 m0=1 m1=1 m2=1
+SVC miyori-agent.service=active
+SVC miyori-bg-worker.service=active
+SVC hardpro-media-tela.service=active
+SVC hardpro-media-edserver.service=active
+SVC hardpro-media-upscaler.service=active
+index, memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+0, 1 MiB, 24576 MiB, 0 %
+1, 1 MiB, 24576 MiB, 0 %
+2, 36 MiB, 24576 MiB, 0 %
+=== RESTORE_ALL_DONE 2026-12-22T11:13:18+00:00 ===

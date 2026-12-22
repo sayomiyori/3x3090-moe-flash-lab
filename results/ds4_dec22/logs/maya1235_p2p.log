@@ -1,0 +1,99 @@
+=== MAYA1235_P2P_BENCH_START 2026-12-22T11:53:07+00:00 ===
+Binary: maya-ds4 1.2.35 (build 51748ca0ee99)
+OVERNIGHT_CHECK=hp_loca+   15669       1  0 11:52 ?        00:00:00 bash /srv/models/weights/ds4-dec22/overnight_ds4_pipeline.sh hp_loca+   15675   15669  9 11:52 ?        00:00:01 curl -fSL -C - --retry 10 --retry-d
+GPU 00000000:81:00.0
+    FB Memory Usage
+        Total                                          : 24576 MiB
+        Reserved                                       : 452 MiB
+--
+    BAR1 Memory Usage
+        Total                                          : 32768 MiB
+        Used                                           : 20226 MiB
+        Free                                           : 12542 MiB
+--
+GPU 00000000:82:00.0
+    FB Memory Usage
+        Total                                          : 24576 MiB
+        Reserved                                       : 452 MiB
+--
+    BAR1 Memory Usage
+        Total                                          : 32768 MiB
+        Used                                           : 4 MiB
+        Free                                           : 32764 MiB
+--
+GPU 00000000:C1:00.0
+    FB Memory Usage
+        Total                                          : 24576 MiB
+        Reserved                                       : 452 MiB
+--
+    BAR1 Memory Usage
+        Total                                          : 32768 MiB
+        Used                                           : 17014 MiB
+        Free                                           : 15754 MiB
+=== PAUSING_GPU_SERVICES 2026-12-22T11:53:07+00:00 ===
+GPUS_FREE 2026-12-22T11:53:10+00:00 m0=1 m1=1 m2=1
+GPUS_FREE 2026-12-22T11:53:11+00:00 m0=1 m1=1 m2=1
+--- START accel_p2p_p1 2026-12-22T11:53:11+00:00 ---
+READY accel_p2p_p1 pid=15876 after 69s vram_sum=71037MB
+ds4: the experts VRAM leaves over (~59.3 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (519.0 GB of RAM free to keep them: the most-routed 59.3 GB read ahead; prompts in chunks of 8192)
+ds4: the experts VRAM leaves over (~59.4 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (517.1 GB of RAM free to keep them: the most-routed 59.4 GB read ahead; prompts in chunks of 8192)
+ds4: --mmap-experts auto: the CPU lane's experts (60.2 GB) fit the RAM this process can get (509.8 GB): copied into RAM (--mmap-experts on keeps them in the files)
+ds4: 8358 of the CPU lane's 8358 experts copied into RAM (59.9 GB, 1 NUMA part) in 24.3 s
+ds4: DS4_AR_P2P: 340.9 MB of all-reduce buffers in their group's first GPU, peers reaching them directly (MAYA_DS4_PEER_VMM: granted per allocation, no context-wide peer access), 960 MiB left host-mapped (cuMemCreate failed (CUresult 2) on GPU0)
+ds4: CUDA0: 371 MiB of VRAM free with everything loaded (the reserve 600 MiB, 96 MiB for drafting)
+ds4: CUDA1: 473 MiB of VRAM free with everything loaded (the reserve 600 MiB, 32 MiB for drafting)
+ds4: CUDA2: 491 MiB of VRAM free with everything loaded (the reserve 600 MiB, 32 MiB for drafting)
+ds4: CUDA0 layers [0, 40] (tensor parallel 3, part 0) + head + blocks 0: weights 2.13 GB, experts 19.02 GB (7260 of 15488 in VRAM), caches 0.12 GB, 371 MiB free
+ds4: CUDA1 layers [0, 41] (tensor parallel 3, part 1) + blocks 1: weights 3.93 GB, experts 17.22 GB (7195 of 15488 in VRAM), caches 0.12 GB, 473 MiB free
+ds4: CUDA2 layers [0, 42] (tensor parallel 3, part 2) + blocks 2: weights 3.93 GB, experts 17.21 GB (7195 of 15488 in VRAM), caches 0.12 GB, 491 MiB free
+ds4: 8358 routed experts on the CPU lane (59.9 GB): 8358 copied into RAM (1 NUMA parts), the rest in place in the model's files; 32 threads
+SMOKE_OFF_OK accel_p2p_p1
+P2P_ENGAGED_MODE=PEER_VMM_1
+=== BENCH accel_p2p_p1 2026-12-22T11:54:18+00:00 ===
+  p1 short_code off: accel_p2p_p1_off прогон 1: 140.2 tok/s (600 ток. за 4.7с) accel_p2p_p1_off прогон 2: 159.2 tok/s (600 ток. за 3.8с) accel_p2p_p1_off прогон 3: 171.5 tok/s (600 ток. за 3.5с) ИТОГ accel_p2p_p1_off: средний декод 156.9 tok/s (мин 140.2 / макс 171.5) 
+ERR realdepth p1
+  p1 realdepth: нет .md в /tmp/realtext
+  p1 club: club temp=0.6  narrative  out= 1000.0 wall_tps=   88.9 decode_tps=   89.2 fastest_wall= 10.85s club temp=0.6  code       out=  800.0 wall_tps=  121.9 decode_tps=  122.3 fastest_wall=  6.34s lab greedy T=0 narrative  out= 1000.0 wall_tps=   92.8 decode_tps=   93.0 fastest_wall= 10.51s lab greedy T=0 code       out=  800.0 wall_tps=  130.4 decode_tps=  130.8 fastest_wall=  5.91s 
+GPUS_FREE 2026-12-22T11:59:28+00:00 m0=1 m1=1 m2=1
+--- START accel_p2p_p8 2026-12-22T11:59:28+00:00 ---
+READY accel_p2p_p8 pid=18020 after 72s vram_sum=71095MB
+ds4: the experts VRAM leaves over (~62.3 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (518.3 GB of RAM free to keep them: the most-routed 62.3 GB read ahead; prompts in chunks of 8192)
+ds4: the experts VRAM leaves over (~62.4 GB) are read in place from the model's files (copied into RAM after the GPUs' share when the RAM holds them all; --mmap-experts on keeps them in place) (516.2 GB of RAM free to keep them: the most-routed 62.4 GB read ahead; prompts in chunks of 8192)
+ds4: --mmap-experts auto: the CPU lane's experts (63.1 GB) fit the RAM this process can get (508.3 GB): copied into RAM (--mmap-experts on keeps them in the files)
+ds4: 8764 of the CPU lane's 8764 experts copied into RAM (62.8 GB, 1 NUMA part) in 26.5 s
+ds4: DS4_AR_P2P: 340.9 MB of all-reduce buffers in their group's first GPU, peers reaching them directly (MAYA_DS4_PEER_VMM: granted per allocation, no context-wide peer access), 960 MiB left host-mapped (cuMemCreate failed (CUresult 2) on GPU0)
+ds4: CUDA0: 207 MiB of VRAM free with everything loaded (the reserve 600 MiB, 96 MiB for drafting)
+ds4: CUDA1: 477 MiB of VRAM free with everything loaded (the reserve 600 MiB, 32 MiB for drafting)
+ds4: CUDA2: 593 MiB of VRAM free with everything loaded (the reserve 600 MiB, 32 MiB for drafting)
+ds4: CUDA0 layers [0, 40] (tensor parallel 3, part 0) + head + blocks 0: weights 2.13 GB, experts 18.18 GB (6854 of 15488 in VRAM), caches 1.00 GB, 207 MiB free
+ds4: CUDA1 layers [0, 41] (tensor parallel 3, part 1) + blocks 1: weights 3.93 GB, experts 16.25 GB (6789 of 15488 in VRAM), caches 1.00 GB, 477 MiB free
+ds4: CUDA2 layers [0, 42] (tensor parallel 3, part 2) + blocks 2: weights 3.92 GB, experts 16.12 GB (6789 of 15488 in VRAM), caches 1.00 GB, 593 MiB free
+ds4: 8764 routed experts on the CPU lane (62.8 GB): 8764 copied into RAM (1 NUMA parts), the rest in place in the model's files; 32 threads
+SMOKE_OFF_OK accel_p2p_p8
+=== BENCH accel_p2p_p8 2026-12-22T12:00:37+00:00 ===
+  p8 short_code off: accel_p2p_p8_off прогон 1: 120.3 tok/s (600 ток. за 5.3с) accel_p2p_p8_off прогон 2: 154.0 tok/s (600 ток. за 3.9с) accel_p2p_p8_off прогон 3: 165.8 tok/s (600 ток. за 3.6с) ИТОГ accel_p2p_p8_off: средний декод 146.7 tok/s (мин 120.3 / макс 165.8) 
+ERR realdepth p8
+  p8 realdepth: нет .md в /tmp/realtext
+  p8 batch: accel_p2p_p8 [1]: 400 ток. за 3.92с | агрегат 102.0 tok/s | по стриму [102.0] | ttft [3.37] | ошибок 0 accel_p2p_p8 [4]: 1600 ток. за 11.17с | агрегат 143.3 tok/s | по стриму [35.8, 54.4, 36.8, 36.1] | ttft [10.23, 6.16, 8.91, 9.61] | ошибок 0 accel_p2p_p8 [8]: 3200 ток. за 20.71с | агрегат 154.5 tok/s | по стриму [23.3, 20.9, 19.3, 19.4, 19.5, 20.3, 19.9, 19.6] | ttft [12.84, 14.23, 17.38, 18.13, 17.29, 15.62, 16.76, 17.29] | ошибок 0 
+  p8 club: club temp=0.6  narrative  out= 1000.0 wall_tps=   87.2 decode_tps=   87.4 fastest_wall= 11.19s club temp=0.6  code       out=  800.0 wall_tps=  121.4 decode_tps=  121.8 fastest_wall=  6.33s lab greedy T=0 narrative  out= 1000.0 wall_tps=   93.7 decode_tps=   93.9 fastest_wall= 10.28s lab greedy T=0 code       out=  800.0 wall_tps=  132.8 decode_tps=  133.4 fastest_wall=  5.77s 
+=== DMESG POST-RUN CHECK ===
+[    1.482026] acpi PNP0A08:00: _OSC: platform does not support [AER LTR DPC]
+[    1.487872] acpi PNP0A08:01: _OSC: platform does not support [AER LTR DPC]
+[    1.494653] acpi PNP0A08:02: _OSC: platform does not support [AER LTR DPC]
+[    1.503509] acpi PNP0A08:03: _OSC: platform does not support [AER LTR DPC]
+[    4.236042] nvme nvme0: Shutdown timeout set to 10 seconds
+[    7.845639] NVRM: loading NVIDIA UNIX Open Kernel Module for x86_64  580.196.07  Release Build  (hp_local_llm@hard-pro-llm)  Сб 12 дек 2026 11:22:51 UTC
+=== MAYA1235_P2P_BENCH_DONE 2026-12-22T12:06:15+00:00 ===
+=== RESTORE_ALL_START 2026-12-22T12:06:15+00:00 ===
+GPUS_FREE 2026-12-22T12:06:29+00:00 m0=1 m1=1 m2=1
+SVC hardpro-seppia-brain.service=active
+SVC miyori-agent.service=active
+SVC miyori-bg-worker.service=active
+SVC hardpro-media-tela.service=active
+SVC hardpro-media-edserver.service=active
+SVC hardpro-media-upscaler.service=active
+index, memory.used [MiB], memory.total [MiB], utilization.gpu [%]
+0, 19 MiB, 24576 MiB, 0 %
+1, 4 MiB, 24576 MiB, 0 %
+2, 34 MiB, 24576 MiB, 0 %
+=== RESTORE_ALL_DONE 2026-12-22T12:06:30+00:00 ===

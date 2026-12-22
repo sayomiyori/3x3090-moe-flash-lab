@@ -1,0 +1,4 @@
+accel_p2p_full_p1_off прогон 1: 123.1 tok/s (600 ток. за 5.2с)
+accel_p2p_full_p1_off прогон 2: 155.6 tok/s (600 ток. за 3.9с)
+accel_p2p_full_p1_off прогон 3: 174.8 tok/s (600 ток. за 3.5с)
+ИТОГ accel_p2p_full_p1_off: средний декод 151.2 tok/s (мин 123.1 / макс 174.8)

@@ -1,0 +1,4 @@
+accel_h1_thp_engram_off прогон 1: 122.2 tok/s (600 ток. за 5.2с)
+accel_h1_thp_engram_off прогон 2: 150.6 tok/s (600 ток. за 4.0с)
+accel_h1_thp_engram_off прогон 3: 166.8 tok/s (600 ток. за 3.6с)
+ИТОГ accel_h1_thp_engram_off: средний декод 146.5 tok/s (мин 122.2 / макс 166.8)

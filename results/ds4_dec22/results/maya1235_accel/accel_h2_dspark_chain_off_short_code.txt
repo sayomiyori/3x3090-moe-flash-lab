@@ -1,0 +1,4 @@
+accel_h2_dspark_chain_off прогон 1: 125.7 tok/s (600 ток. за 5.1с)
+accel_h2_dspark_chain_off прогон 2: 152.1 tok/s (600 ток. за 4.0с)
+accel_h2_dspark_chain_off прогон 3: 167.4 tok/s (600 ток. за 3.6с)
+ИТОГ accel_h2_dspark_chain_off: средний декод 148.4 tok/s (мин 125.7 / макс 167.4)

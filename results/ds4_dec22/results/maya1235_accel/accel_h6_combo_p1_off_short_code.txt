@@ -1,0 +1,4 @@
+accel_h6_combo_p1_off прогон 1: 137.0 tok/s (600 ток. за 4.7с)
+accel_h6_combo_p1_off прогон 2: 161.0 tok/s (600 ток. за 3.7с)
+accel_h6_combo_p1_off прогон 3: 175.6 tok/s (600 ток. за 3.4с)
+ИТОГ accel_h6_combo_p1_off: средний декод 157.9 tok/s (мин 137.0 / макс 175.6)
