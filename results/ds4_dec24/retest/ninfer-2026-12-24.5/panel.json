@@ -1,0 +1,58 @@
+{
+  "cases": [
+    {
+      "id": "smoke",
+      "ok": true,
+      "tokens": 54,
+      "ttft_ms": 1408.4,
+      "wall_s": 1.47
+    },
+    {
+      "id": "ru",
+      "ok": true,
+      "tokens": 119,
+      "ttft_ms": 2220.4,
+      "wall_s": 2.48
+    },
+    {
+      "id": "math",
+      "ok": true,
+      "tokens": 14,
+      "ttft_ms": 655.4,
+      "wall_s": 0.66
+    },
+    {
+      "id": "json",
+      "ok": true,
+      "tokens": 104,
+      "ttft_ms": 1811.6,
+      "wall_s": 1.97
+    },
+    {
+      "id": "code",
+      "ok": true,
+      "tokens": 96,
+      "ttft_ms": 1380.6,
+      "wall_s": 1.82
+    },
+    {
+      "id": "tool",
+      "ok": true,
+      "tokens": 110,
+      "ttft_ms": 1533.1,
+      "wall_s": 1.73
+    },
+    {
+      "id": "catalog",
+      "ok": true,
+      "tokens": 88,
+      "ttft_ms": 1460.8,
+      "wall_s": 1.72
+    }
+  ],
+  "summary": {
+    "passed": 7,
+    "total": 7,
+    "wall_s": 11.85
+  }
+}

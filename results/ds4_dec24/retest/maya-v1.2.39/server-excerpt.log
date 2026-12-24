@@ -1,0 +1,5 @@
+12:54:45 [maya] this start came out short of the VRAM reserve: the engine starts once more and keeps 1024 MiB more free beside it (measured on this PC)
+ds4: DS4_AR_P2P: 1347.5 MB of all-reduce buffers in their group's first GPU, peers reaching them directly (MAYA_DS4_PEER_VMM: granted per allocation, no context-wide peer access)
+[maya] this start came out short of the VRAM reserve: the engine starts once more and keeps 1024 MiB more free beside it (measured on this PC)
+ds4: DS4_AR_P2P: 1347.5 MB of all-reduce buffers in their group's first GPU, peers reaching them directly (MAYA_DS4_PEER_VMM: granted per allocation, no context-wide peer access)
+maya ds4 serve: request 17: prompt 83630 tokens = 0 reused + 83630 read in 28278 ms (2957.4 tok/s), 300 generated in 3547 ms (84.57 tok/s, 0 conversations running; drafts 197 of 247 kept, DSpark 191 of 225, lookup 6 of 22)

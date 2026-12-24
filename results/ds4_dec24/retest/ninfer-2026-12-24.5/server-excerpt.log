@@ -1,0 +1,7 @@
+2026-12-24 12:48:45.967  INFO  build 2026-12-24.5+5ee8ce9 (nvcc 12.9.86, 60 61 70 75 80 86 89)
+2026-12-24 12:50:55.841  INFO  engine | DeepSeek-V4.1: Engram table in RAM (105471 MiB), ram reads
+2026-12-24 12:50:55.841  INFO  engine | DeepSeek-V4.1: experts in pinned host memory, cache 5582 MiB (680 slots), 2 layer bank(s) 1893 MiB, metadata 2.7 MiB, pinned delivery 3.3 MiB, pinned expert sources 125955 MiB, expert sources in the files 0 MiB
+2026-12-24 12:50:55.841  INFO  engine | DeepSeek-V4.1: DSpark speculative decoding, up to 5 drafts a round while their confidence is at least 0.50, for up to 2 decoding requests, every expert on the GPU
+2026-12-24 12:50:59.585  INFO  engine ready | DeepSeek-V4.1-Flash-1214-GSQ-RCO-IQ2_XXS | total 2m 13.6s | weights 13.4 GiB | CUDA sync auto | driver native Linux
+2026-12-24 12:50:59.585  INFO  capacity | KV 1,048,576 tokens, bf16, explicit | pages 0/0 | runtime 9.67 GiB | free 155.3 MiB
+2026-12-24 12:52:48.793  INFO  req#17 done | openai-chat | output limit | prompt 83,630 | output 300 | cache 0 (0.0%) | TTFT 51.7s | total 55.5s | prefill 1.62k tok/s | decode 79.4 tok/s | dspark accepted 197/277 (71.1%)

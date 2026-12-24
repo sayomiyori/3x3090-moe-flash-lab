@@ -1,0 +1,1 @@
+prompt=83630 tok  out=300 tok  prefill=28.4s (2940 tok/s)  decode=84.5 tok/s  wall=32.0s

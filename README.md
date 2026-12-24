@@ -151,6 +151,10 @@ Raw artifacts: [`results/ds4_dec22/`](results/ds4_dec22/) (`maya1235/`, `maya123
 - **Note:** `needle100k` failed in the `maya1235` script due to an argument/import error (see `maya1235_3g_tp3_needle100k.txt`).
 - **Overnight results (Dec 22–23):** NInfer-all reached 120.4 tok/s short code and 156.7 tok/s at eight streams. llamAmpere reached 22.7 tok/s short code. llama.cpp failed at CUDA allocation. [Comparison with Maya and probe outputs](results/ds4_dec22/overnight/README.md).
 
+## December 24 retest
+
+The corrected llama.cpp profile reached 58.1 tok/s on b13683, compared with 29.6 on b13598. NInfer-all 2026-12-24.5 led the eight-stream test at 172.0 tok/s, and Maya v1.2.39 completed the ~83.6K request in 32.0 s. [Comparison and probe logs](results/ds4_dec24/retest/README.md)
+
 ## Reproduce
 
 ```bash
