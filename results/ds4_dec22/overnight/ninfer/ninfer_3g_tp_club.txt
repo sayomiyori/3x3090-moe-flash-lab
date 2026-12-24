@@ -1,0 +1,38 @@
+warmups 3  measured 5
+
+club temp=0.6  narrative  out= 1000.0 wall_tps=   73.3 decode_tps=   73.8 fastest_wall= 13.31s
+club temp=0.6  code       out=  800.0 wall_tps=   82.9 decode_tps=   83.6 fastest_wall=  9.09s
+lab greedy T=0 narrative  out= 1000.0 wall_tps=   79.3 decode_tps=   79.6 fastest_wall= 12.61s
+lab greedy T=0 code       out=  800.0 wall_tps=   86.0 decode_tps=   86.6 fastest_wall=  9.30s
+
+json:
+[
+  {
+    "sampler": "club temp=0.6",
+    "prompt": "narrative",
+    "completion_tokens": 1000.0,
+    "wall_tps": 73.35,
+    "decode_tps": 73.78
+  },
+  {
+    "sampler": "club temp=0.6",
+    "prompt": "code",
+    "completion_tokens": 800.0,
+    "wall_tps": 82.9,
+    "decode_tps": 83.56
+  },
+  {
+    "sampler": "lab greedy T=0",
+    "prompt": "narrative",
+    "completion_tokens": 1000.0,
+    "wall_tps": 79.28,
+    "decode_tps": 79.65
+  },
+  {
+    "sampler": "lab greedy T=0",
+    "prompt": "code",
+    "completion_tokens": 800.0,
+    "wall_tps": 86.01,
+    "decode_tps": 86.58
+  }
+]

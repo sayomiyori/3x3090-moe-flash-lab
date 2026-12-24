@@ -1,0 +1,10 @@
+[ninfer_3g_tp_off] 20/164 passed=20 (100.0%)
+[ninfer_3g_tp_off] 40/164 passed=40 (100.0%)
+[ninfer_3g_tp_off] 60/164 passed=59 (98.3%)
+[ninfer_3g_tp_off] 80/164 passed=79 (98.8%)
+[ninfer_3g_tp_off] 100/164 passed=99 (99.0%)
+[ninfer_3g_tp_off] 120/164 passed=117 (97.5%)
+[ninfer_3g_tp_off] 140/164 passed=136 (97.1%)
+[ninfer_3g_tp_off] 160/164 passed=155 (96.9%)
+[ninfer_3g_tp_off] 164/164 passed=159 (97.0%)
+HUMANEVAL ninfer_3g_tp_off: passed=159/164 (97.0%) | total_tok=23262 | wall=369.6s | mean_decode_tps=19.1 | agg_wall_tps=62.9 | avg_ttft=1096.2ms

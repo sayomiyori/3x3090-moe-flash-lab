@@ -1,0 +1,22 @@
+PASS b1-inventory-paging    20.6s tools= 5 repairs=0 tok=286
+PASS a1-merge-intervals    25.4s tools= 4 repairs=0 tok=362
+PASS a2-chunk-compress    47.1s tools= 4 repairs=0 tok=695
+PASS b3-ttl-cache    32.0s tools= 5 repairs=0 tok=496
+PASS a3-parse-duration    76.5s tools= 4 repairs=0 tok=1126
+PASS c2-pagination    55.1s tools= 7 repairs=0 tok=853
+PASS c1-price-rename    76.2s tools= 7 repairs=0 tok=1265
+PASS c3-validators    66.8s tools= 7 repairs=0 tok=1428
+PASS b2-csv-quotes   154.1s tools=10 repairs=1 tok=4456
+{
+ "label": "ninfer_3g_tp-p4",
+ "parallel": 4,
+ "tasks": 9,
+ "passed": 9,
+ "success_rate": 1.0,
+ "wall_s": 174.7,
+ "total_completion_tokens": 10967,
+ "aggregate_tokens_per_s": 62.8,
+ "mean_e2e_s": 61.5,
+ "mean_repairs": 0.11,
+ "tool_calls": 53
+}

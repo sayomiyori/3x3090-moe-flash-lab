@@ -1,0 +1,10 @@
+[ninfer_3g_tp_low] 20/164 passed=20 (100.0%)
+[ninfer_3g_tp_low] 40/164 passed=40 (100.0%)
+[ninfer_3g_tp_low] 60/164 passed=60 (100.0%)
+[ninfer_3g_tp_low] 80/164 passed=80 (100.0%)
+[ninfer_3g_tp_low] 100/164 passed=100 (100.0%)
+[ninfer_3g_tp_low] 120/164 passed=120 (100.0%)
+[ninfer_3g_tp_low] 140/164 passed=140 (100.0%)
+[ninfer_3g_tp_low] 160/164 passed=159 (99.4%)
+[ninfer_3g_tp_low] 164/164 passed=162 (98.8%)
+HUMANEVAL ninfer_3g_tp_low: passed=162/164 (98.8%) | total_tok=103523 | wall=1228.8s | mean_decode_tps=198.5 | agg_wall_tps=84.2 | avg_ttft=20931.2ms

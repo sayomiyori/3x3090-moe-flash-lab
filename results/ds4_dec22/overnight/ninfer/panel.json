@@ -1,0 +1,59 @@
+{
+  "model": "deepseek-v4.1-flash-1214",
+  "cases": [
+    {
+      "id": "smoke",
+      "ok": true,
+      "tokens": 54,
+      "ttft_ms": 1349.6,
+      "wall_s": 1.42
+    },
+    {
+      "id": "ru",
+      "ok": true,
+      "tokens": 119,
+      "ttft_ms": 2290.5,
+      "wall_s": 2.6
+    },
+    {
+      "id": "math",
+      "ok": true,
+      "tokens": 14,
+      "ttft_ms": 644.4,
+      "wall_s": 0.64
+    },
+    {
+      "id": "json",
+      "ok": true,
+      "tokens": 104,
+      "ttft_ms": 1889.5,
+      "wall_s": 2.08
+    },
+    {
+      "id": "code",
+      "ok": true,
+      "tokens": 96,
+      "ttft_ms": 1486.8,
+      "wall_s": 2.06
+    },
+    {
+      "id": "tool",
+      "ok": true,
+      "tokens": 110,
+      "ttft_ms": 1651.3,
+      "wall_s": 1.88
+    },
+    {
+      "id": "catalog",
+      "ok": true,
+      "tokens": 88,
+      "ttft_ms": 1532.4,
+      "wall_s": 1.83
+    }
+  ],
+  "summary": {
+    "passed": 7,
+    "total": 7,
+    "wall_s": 12.5
+  }
+}

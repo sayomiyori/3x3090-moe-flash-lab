@@ -1,0 +1,22 @@
+PASS a1-merge-intervals     9.8s tools= 4 repairs=0 tok=366
+PASS a2-chunk-compress    10.4s tools= 4 repairs=0 tok=611
+PASS a3-parse-duration    26.5s tools= 4 repairs=0 tok=1828
+PASS b1-inventory-paging    11.3s tools= 5 repairs=0 tok=482
+PASS b2-csv-quotes    61.5s tools= 9 repairs=1 tok=4226
+PASS b3-ttl-cache    11.3s tools= 5 repairs=0 tok=496
+PASS c1-price-rename    24.2s tools= 7 repairs=0 tok=1294
+PASS c2-pagination    16.2s tools= 7 repairs=0 tok=853
+PASS c3-validators    24.9s tools= 7 repairs=0 tok=1422
+{
+ "label": "ninfer_3g_tp-serial",
+ "parallel": 1,
+ "tasks": 9,
+ "passed": 9,
+ "success_rate": 1.0,
+ "wall_s": 196.1,
+ "total_completion_tokens": 11578,
+ "aggregate_tokens_per_s": 59.0,
+ "mean_e2e_s": 21.8,
+ "mean_repairs": 0.11,
+ "tool_calls": 52
+}

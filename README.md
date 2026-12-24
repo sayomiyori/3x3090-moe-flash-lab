@@ -148,7 +148,8 @@ Raw artifacts: [`results/ds4_dec22/`](results/ds4_dec22/) (`maya1235/`, `maya123
 | `P2P p8` (`reserve=1700`) | Full BAR1 P2P (`1,347.5 MB` GPU0, `0` host) | 144.2 (164.5) | 2,992 / 73.1 @83.6K | 92.7 / 142.5 / 153.2 | 85.0 / 117.5 | 89.4 / 130.0 |
 
 - **`P2P p8` (`reserve=600`)** beat baseline by **+8.1 %** on `batch @8` (`154.5` vs `142.9`) and **+6.0 % / +5.6 %** on `club` T=0 (`93.7 / 132.8` vs `88.4 / 125.8`). Full-VRAM P2P (`reserve=1700`) reached `174.8 tok/s` warm peak and `84.5 tok/s` decode at `83.6K` context, but traded ~690 experts/GPU from VRAM to RAM (`p1` `6,571` vs `7,260`), making `reserve=600` preferable for `p8`.
-- **Note:** `needle100k` failed in the `maya1235` script due to an argument/import error (see `maya1235_3g_tp3_needle100k.txt`). Overnight runs for **NInfer-all `2026-12-22.2`**, **llama.cpp `b13598`**, and **llamAmpere `v0.9.2.2`** are currently queued (`overnight_ds4_pipeline.sh`; `dunkman/Basalt-Ampere v0.10.0-ampere.1` is installed for follow-up).
+- **Note:** `needle100k` failed in the `maya1235` script due to an argument/import error (see `maya1235_3g_tp3_needle100k.txt`).
+- **Overnight results (Dec 22–23):** NInfer-all reached 120.4 tok/s short code and 156.7 tok/s at eight streams. llamAmpere reached 22.7 tok/s short code. llama.cpp failed at CUDA allocation. [Comparison with Maya and probe outputs](results/ds4_dec22/overnight/README.md).
 
 ## Reproduce
 
