@@ -1,0 +1,23 @@
+0.02.405.472 I common_moe_cache_fit: MoE cache arguments, 110407 MiB of weights in the CPU:
+0.02.405.481 I common_moe_cache_fit:   --load-mode            : none (110407 MiB of host weights in pinned memory, 487994 MiB of RAM available)
+0.02.405.482 I common_moe_cache_fit:   --moe-cache-mib        : 20626 (what 3 devices have free after the model, the context, the compute buffers and the margins)
+0.02.405.487 I common_moe_cache_fit: same as: --moe-cache-mib 20626 --moe-cache-cpu-share 0.00 -lm none -t 32 -tb 32 -ub 4096 -b 4096 --spec-draft-n-ubatch 512
+0.02.405.489 I common_moe_cache_fit: the cache holds 22% of the weights in the CPU: --moe-cache-cpu-share may be faster on this machine, scripts/moe-cache-tune.py measures it (see docs/moe-cache.md)
+1.46.801.951 W resolve_fused_ops: fused DeepSeek V4 HC pre not supported, set to disabled
+1.50.249.934 W resolve_fused_ops: fused DeepSeek V4 HC pre not supported, set to disabled
+1.50.262.831 I srv    load_model: initializing, n_slots = 8, n_ctx_slot = 131072, kv_unified = 'true'
+1.50.294.696 I srv  server_run_i: model loaded
+2.06.428.072 I slot print_timing: id  0 | task 0 | prompt eval time =    3355.45 ms /    46 tokens (   72.94 ms per token,    13.71 tokens per second)
+2.36.500.750 I slot print_timing: id  1 | task 497 | prompt eval time =    1766.36 ms /    72 tokens (   24.53 ms per token,    40.76 tokens per second)
+2.58.274.504 I slot print_timing: id  3 | task 616 | prompt eval time =    2486.41 ms /    72 tokens (   34.53 ms per token,    28.96 tokens per second)
+2.58.673.141 I slot print_timing: id  4 | task 617 | prompt eval time =    2486.80 ms /    72 tokens (   34.54 ms per token,    28.95 tokens per second)
+2.58.725.162 I slot print_timing: id  2 | task 615 | prompt eval time =    2486.01 ms /    72 tokens (   34.53 ms per token,    28.96 tokens per second)
+3.33.687.911 I slot print_timing: id  3 | task 742 | prompt eval time =    4357.86 ms /    72 tokens (   60.53 ms per token,    16.52 tokens per second)
+3.33.977.776 I slot print_timing: id  5 | task 738 | prompt eval time =    4358.74 ms /    72 tokens (   60.54 ms per token,    16.52 tokens per second)
+3.34.937.123 I slot print_timing: id  6 | task 739 | prompt eval time =    4359.12 ms /    72 tokens (   60.54 ms per token,    16.52 tokens per second)
+3.35.119.454 I slot print_timing: id  0 | task 741 | prompt eval time =    4358.07 ms /    72 tokens (   60.53 ms per token,    16.52 tokens per second)
+3.35.120.666 I slot print_timing: id  2 | task 744 | prompt eval time =    4357.46 ms /    72 tokens (   60.52 ms per token,    16.52 tokens per second)
+3.35.121.463 I slot print_timing: id  4 | task 743 | prompt eval time =    4358.33 ms /    72 tokens (   60.53 ms per token,    16.52 tokens per second)
+3.35.211.477 I slot print_timing: id  7 | task 740 | prompt eval time =    4359.59 ms /    72 tokens (   60.55 ms per token,    16.52 tokens per second)
+5.40.512.031 I slot print_timing: id  3 | task 866 | prompt eval time =  116280.65 ms / 83626 tokens (    1.39 ms per token,   719.17 tokens per second)
+5.42.863.222 I slot print_timing: id  5 | task 1000 | prompt eval time =    1043.44 ms /    41 tokens (   25.45 ms per token,    39.29 tokens per second)

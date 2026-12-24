@@ -53,3 +53,5 @@ NInfer-all found both needle codes in a 120,425-token prompt. Its Russian long-g
 - **llama.cpp.** `llama-fit-params` rejected `-kvu`. The server accepted its arguments but automatic fitting aborted because `-ngl 99` was already set. Its allocation of **37,534 MiB on CUDA0** then failed. The log also shows the DSpark context-fit warning. A follow-up should run fitting without `-kvu`, leave `-ngl` at its auto default, and verify host expert placement before enabling the drafter. This follow-up was not benchmarked in the overnight run.
 
 The [probe outputs and server excerpts](./) retain timings and test outcomes. Internal paths and generated answer samples were removed from the export.
+
+The [December 24 retest](../../ds4_dec24/retest/README.md) measured llama.cpp b13598 after correcting the startup configuration.

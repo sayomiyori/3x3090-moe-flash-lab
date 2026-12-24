@@ -1,0 +1,21 @@
+0.01.009.512 E llama_init_from_model: failed to initialize the context: dflash requires ctx_other to be set (this warning is normal during memory fitting)
+0.01.363.556 E llama_init_from_model: failed to initialize the context: dflash requires ctx_other to be set (this warning is normal during memory fitting)
+0.01.380.136 W operator(): failed to measure the memory of the extra model, fitting without it: failed to create llama_context from model
+0.55.551.375 W resolve_fused_ops: fused DeepSeek V4 HC pre not supported, set to disabled
+1.01.678.954 W resolve_fused_ops: fused DeepSeek V4 HC pre not supported, set to disabled
+1.01.692.531 I srv    load_model: initializing, n_slots = 8, n_ctx_slot = 131072, kv_unified = 'true'
+1.01.730.433 I srv  server_run_i: model loaded
+1.25.433.564 I slot print_timing: id  0 | task 0 | prompt eval time =    2180.48 ms /    46 tokens (   47.40 ms per token,    21.10 tokens per second)
+2.22.050.533 I slot print_timing: id  1 | task 488 | prompt eval time =    2052.92 ms /    72 tokens (   28.51 ms per token,    35.07 tokens per second)
+3.18.312.324 I slot print_timing: id  3 | task 608 | prompt eval time =    3642.72 ms /    72 tokens (   50.59 ms per token,    19.77 tokens per second)
+3.18.761.698 I slot print_timing: id  2 | task 607 | prompt eval time =    3642.24 ms /    72 tokens (   50.59 ms per token,    19.77 tokens per second)
+3.19.038.349 I slot print_timing: id  4 | task 609 | prompt eval time =    3643.12 ms /    72 tokens (   50.60 ms per token,    19.76 tokens per second)
+5.22.916.939 I slot print_timing: id  3 | task 735 | prompt eval time =    6983.58 ms /    72 tokens (   96.99 ms per token,    10.31 tokens per second)
+5.25.267.055 I slot print_timing: id  2 | task 736 | prompt eval time =    6983.11 ms /    72 tokens (   96.99 ms per token,    10.31 tokens per second)
+5.26.550.275 I slot print_timing: id  4 | task 737 | prompt eval time =    6983.96 ms /    72 tokens (   97.00 ms per token,    10.31 tokens per second)
+5.27.037.460 I slot print_timing: id  5 | task 732 | prompt eval time =    6984.40 ms /    72 tokens (   97.01 ms per token,    10.31 tokens per second)
+5.27.378.185 I slot print_timing: id  0 | task 734 | prompt eval time =    6983.76 ms /    72 tokens (   97.00 ms per token,    10.31 tokens per second)
+5.27.378.791 I slot print_timing: id  6 | task 731 | prompt eval time =    6984.86 ms /    72 tokens (   97.01 ms per token,    10.31 tokens per second)
+5.27.679.480 I slot print_timing: id  7 | task 733 | prompt eval time =    6985.27 ms /    72 tokens (   97.02 ms per token,    10.31 tokens per second)
+13.19.112.633 I slot print_timing: id  3 | task 859 | prompt eval time =  458346.65 ms / 83626 tokens (    5.48 ms per token,   182.45 tokens per second)
+13.22.122.744 I slot print_timing: id  2 | task 1008 | prompt eval time =     983.07 ms /    41 tokens (   23.98 ms per token,    41.71 tokens per second)
