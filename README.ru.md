@@ -1,17 +1,18 @@
 # 3x3090-moe-flash-lab
 
-Практические бенчмарки и оптимизация **GLM-5.3-Flash** (321B-A18B) и **DeepSeek-V4.1-Flash-1214** (748B) на движке **Project Maya v1.2.32** на 1×, 2× и 3× **RTX 3090 (24 GiB)** с **AMD EPYC 7543** и **503 GiB RAM**. Соседний репозиторий к [`qwen4-35b-a3b-lab`](https://github.com/sayomiyori/qwen4-35b-a3b-lab) и [`glimmer15-lab`](https://github.com/sayomiyori/glimmer15-lab).
+Практические бенчмарки и оптимизация **GLM-5.3-Flash** (321B-A18B) и **DeepSeek-V4.1-Flash-1214** (748B) на движках **Project Maya v1.2.32–1.2.39**, **NInfer-all**, **llama.cpp b13683** и **llamAmpere v0.9.2.2** на 1×, 2× и 3× **RTX 3090 (24 GiB, 3×32 GiB BAR1 P2P)** с **AMD EPYC 7543** и **503 GiB RAM**. Соседний репозиторий к [`qwen4-35b-a3b-lab`](https://github.com/sayomiyori/qwen4-35b-a3b-lab) и [`glimmer15-lab`](https://github.com/sayomiyori/glimmer15-lab).
 
 [English version](README.md)
 
 > **Общее сравнение 4 моделей:** см. флагманский хаб [`rtx3090-llm-benchmarks`](https://github.com/sayomiyori/rtx3090-llm-benchmarks) ([интерактивный дашборд](https://sayomiyori.github.io/rtx3090-llm-benchmarks/)) с SVG-графиками по **Qwen4-35B-A3B**, **Glimmer 1.5 30B**, **GLM-5.3-Flash** и **DeepSeek-V4.1-Flash-1214**.
 
-> **Статус: 20.12.2026.** Полный цикл оптимизации **GLM-5.3-Flash** (`Maya-M` 1/2/3 GPU, MTP против DFlash2, калибровка PCIe share, плюс `Maya-S24` на 2×3090) и **DeepSeek-V4.1-Flash-1214** (`Maya-XS` чистая база на 3×3090, свип 1/2 GPU `[1,2]`, победитель `MAYA_DS4_TP_GGUF_UNEVEN=1` TP2, трейд-офф DSpark on/off и полный набор проб на `off`/`low`/`high`).
+> **Статус: 24.12.2026.** Полный цикл оптимизации **GLM-5.3-Flash** (`Maya-M` 1/2/3 GPU, MTP против DFlash2, калибровка PCIe share, плюс `Maya-S24` на 2×3090) и **DeepSeek-V4.1-Flash-1214** (`Maya-XS` 1/2/3 GPU `[1,2]` TP2 uneven + **3×3090 TP3 BAR1 P2P** на `Maya v1.2.35–1.2.39`, плюс **`NInfer-all 2026-12-24.5`**, **`llama.cpp b13683`** и **`llamAmpere v0.9.2.2`**).
 
 ## Коротко
 
-- **Рекорд HumanEval среди всех 4 моделей стенда:** **DeepSeek-V4.1-Flash-1214 `Maya-XS`** (2× RTX 3090 `[1,2]`, `tp2 uneven`, DSpark on, **`enable_thinking=false`**) набрала **162/164 (98,8 %)** за **423,8 с** (27 071 токен, `short_code` **97,0 ток/с**, разогретые прогоны **106,9–115,9 ток/с**) — на **+3,7 п.п.** выше `low` (**156/164 = 95,1 %**, 220K токенов, 2 388 с) и в **5,6× быстрее**.
-- **Лучший конфиг DeepSeek на 2×3090:** `--tp 2` с **`MAYA_DS4_TP_GGUF_UNEVEN=1`** поднял `batch` 1/4/8 с `83,2 / 85,1 / 90,5` (`tp1`) до **`91,5 / 99,7 / 109,0 ток/с`** (+10–20 %). Выключение DSpark (`--dspark none`) роняет одиночный поток (`83,2 → 51,0 ток/с`), но выигрывает на высокой конкурентности (**`117,8 ток/с` @8**, +30 %).
+- **Лучший режим DeepSeek-V4.1-Flash-1214 на 3×3090 (`TP3` + 3×32 GiB BAR1 P2P, 22–24 декабря):** `Maya v1.2.35–1.2.39` (`DS4_TP_UNEVEN_HEADS=1`, `DS4_AR_P2P=1`) вышла на **`157,9 ток/с`** соло (`175,6` пик), **`3 452 / 81,6`** @102K, **`154,5 @8`** (с DSpark) / **`182,2 @8`** (без DSpark), **`161/164 (98,2 %)` HE `off` за `291,9 с`** и **`32,0 с` @83,6K** (`v1.2.39`). **`NInfer-all 2026-12-24.5`** показал **`172,0 @8`** и повторил рекорд HumanEval **`162/164 (98,8 %)`** (`low`). Исправленный **`llama.cpp b13683`** выдал `58,1 ток/с`.
+- **Рекорд HumanEval на 2×3090:** **DeepSeek-V4.1-Flash-1214 `Maya-XS`** (2× RTX 3090 `[1,2]`, `tp2 uneven`, DSpark on, **`enable_thinking=false`**) набрала **162/164 (98,8 %)** за **423,8 с** (27 071 токен, `short_code` **97,0 ток/с**, разогретые прогоны **106,9–115,9 ток/с**) — на **+3,7 п.п.** выше `low` (**156/164 = 95,1 %**, 220K токенов, 2 388 с) и в **5,6× быстрее**.
+- **Лучший конфиг DeepSeek на 2×3090:** `--tp 2` с **`MAYA_DS4_TP_GGUF_UNEVEN=1`** поднял `batch` 1/4/8 с `83,2 / 85,1 / 90,5` (`tp1`) до **`91,5 / 99,7 / 109,0 ток/с`** (+10–20 %). Выключение DSpark (`--dspark none`) роняет одиночный поток (`83,2` до `51,0 ток/с`), но выигрывает на высокой конкурентности (**`117,8 ток/с` @8**, +30 %).
 - **Лучшие конфиги GLM-5.3-Flash:**
   - `Maya-M` (3×3090): **MTP + `--prefill 32768` + `MAYA_GLM_PCIE_SHARE=0.25`** (`short_code` **66,6 ток/с**, `realdepth` **2 378 / 64,5** @97,8K, `batch` **56,8 / 89,5 / 95,5**). DFlash2 выиграл `btree` (67,8 против 56,4) и `batch[1]` (62,6 против 56,8) при равном `HE low` (**157/164 = 95,7 %**).
   - `Maya-S24` (2×3090 `[1,2]`, MTP, `--prefill 32768`): **`short_code` 69,3 ток/с** (+41 % к `Maya-M` на 2×3090 `49,2`, даже быстрее `Maya-M` на 3×3090 `66,6`!), `batch` **56,5 / 63,4 / 70,8**, `realdepth` **2 088 / 60,1** @97,8K, `HE low` **153/164 (93,3 %)** (-2,4 п.п. к `Maya-M`).
@@ -35,7 +36,7 @@
 | HumanEval `low` (`max=16384`) | 154/164 (93,9 %) | 161/164 (98,2 %) | 157/164 (95,7 %, `M`) / 153 (`S24`) | 156/164 (95,1 %) |
 | HumanEval **лучший по всем уровням** | 160/164 (`xhigh`, 97,6 %) | 161/164 (`low`, 98,2 %) | 158/164 (`high`, 96,3 %) | **162/164 (`off`, 98,8 %)** |
 
-*Данные Qwen4 и Glimmer взяты из [`glimmer15-lab`](https://github.com/sayomiyori/glimmer15-lab) (тот же стенд и пробы).*
+*Данные Qwen4 и Glimmer выше — сопоставимые прогоны на `128K` в режиме `low` из [`glimmer15-lab`](https://github.com/sayomiyori/glimmer15-lab) (тот же стенд и пробы). Пиковые показатели Qwen4 по всем 8 движкам и 35 этапам (`691,2` соло 1×, `1 330,4 @8` на `seppia v0.8.5`, `10 407` префилл @104K, `915,9` TP3, `4 729,0 @48` сток) собраны в [`qwen4-35b-a3b-lab`](https://github.com/sayomiyori/qwen4-35b-a3b-lab).*
 
 ## Свип оптимизации GLM-5.3-Flash (`low`, 128K)
 
@@ -61,7 +62,11 @@
 
 | Конфиг | `short_code` (reported\*) | `short_code` (wall est) | `batch` 1/4/8 (агрегат ток/с) | `realdepth` префилл / декод |
 |---|---:|---:|---:|---|
-| 3×3090, `tp1`, DSpark, `mmap=auto` (чистый) | 311,9 | 77,8 | 77,5 / 85,8 / 88,6 | 2 032 / **68,9** @102 064 |
+| **3×3090, `tp3`, BAR1 P2P (`Maya v1.2.35`, `off`)** | **157,9** (`175,6` макс.) | **157,9** (`off`) | 102,0 / **143,3 / 154,5** | **3 452 / 81,6** @102K (`p1`) |
+| **3×3090, `tp3`, DSpark OFF (`Maya v1.2.35`)** | — | — | 60,0 / 149,1 / **182,2** | — |
+| **3×3090, `tp3`, `NInfer-all 2026-12-24.5` (`IQ2_XXS`)** | 120,4 (`off`) | 120,4 (`off`) | 97,7 / 123,9 / **172,0** | 1 492 / 66,6 @83,6K (`low`) |
+| 3×3090, `llama.cpp b13683` (`UD-IQ1_S`, испр. профиль) | 58,1 (`off`) | 58,1 | — | — |
+| 3×3090, `tp1`, DSpark, `mmap=auto` (20 дек., чистый) | 311,9 | 77,8 | 77,5 / 85,8 / 88,6 | 2 032 / 68,9 @102 064 |
 | 3×3090, `tp1`, DSpark, `mmap=off` (чистый) | 304,2 | 75,0 | - / - / - | **2 102** / 68,0 @102 064 |
 | 2×3090 `[1,2]`, `tp1`, DSpark | 311,2 | 79,1 | 83,2 / 85,1 / 90,5 | 1 886 / 62,8 @102 064 |
 | 2×3090 `[1,2]`, `tp1`, **DSpark OFF** (`--dspark none`) | 154,0 | 47,5 | 51,0 / 95,5 / **117,8** | - |
@@ -108,7 +113,7 @@
 
 1. **Буферизация `content` в `maya-ds4`:** при `reasoning_effort=low|high` движок отдаёт `content` пачкой после `reasoning_content`, из-за чего `t_end - t_first_content ≈ 0`. Это завышает цифры в `short_code.py` (~303–312 ток/с), `panel.err` (~80K–619K), `needle100k.txt` (~79K) и `mean_decode_tps` в `humaneval_probe.py`. Ориентируйтесь на `batch[1]`, `club_probe` (`wall_tps`), `realdepth`, `short_code_wall`, `HumanEval agg_wall_tps` или `enable_thinking=false` (честные **97,0 ток/с**!).
 2. **Конфликт на GPU 0:** в ходе сессии отдельный агентский сервис занял GPU 0 (~20,4 GiB). Загрязнённые 3-GPU строки DS4 (`dspark_off`, `fastprefill`) отброшены и **в репозиторий не включены**. Все последующие прогоны DS4 и `Maya-S24` шли чисто на GPU `[1,2]`.
-3. **TP-режимы на 3×3090 не измерены:** `ds4_xs_3gpu_tp2_uneven` не стартует (3 GPU не делятся на `tp=2`). В `ds4_calibrate.log` также указан `DS4_TP_UNEVEN_HEADS=1` для `--tp 3` (`64` головы / `8` групп вывода не делятся на 3) — не тестировался из-за занятой GPU 0.
+3. **3×3090 `tp2` не стартует (`tp3` измерен 22–24 декабря):** `ds4_xs_3gpu_tp2_uneven` падает на старте (3 GPU не делятся на `tp=2`). Для `--tp 3` обязателен флаг `DS4_TP_UNEVEN_HEADS=1` (`64` головы / `8` групп вывода не делятся на 3); на первом прогоне 20 декабря он был пропущен из-за занятой GPU 0, а **22–24 декабря чисто измерен** после включения 3×32 GiB BAR1 P2P (см. таблицы ниже: `Maya v1.2.35–1.2.39` `157,9` соло / `154,5–182,2 @8`, `NInfer-all 172,0 @8`, `llama.cpp b13683 58,1`).
 4. **GLM `btree` `compiles=False`:** и MTP, и DFlash2 выдали по 10 классов (~5,7K ток.) с синтаксической ошибкой в конце.
 5. **DS4 `btree` `0 cls`:** модель дошла до лимита `16 384` токенов без объявления классов (`compiles=True` здесь не означает готовое дерево).
 6. **Порт 8091:** порт `8080` был занят веб-сервером, поэтому все запуски Maya шли на `--port 8091`.
@@ -178,9 +183,9 @@ python scripts/summarize.py results
 
 | Компонент | Детали |
 |---|---|
-| GPU | 3× RTX 3090 24 GiB (`sm_86`, BAR1 P2P OK по всем 6 парам) |
+| GPU | 3× RTX 3090 24 GiB (`sm_86`, постоянный 3×32 GiB BAR1 P2P OK по всем 6 парам: `26,30–26,40 GB/s` uni, `51,96–52,14 GB/s` bi, `1,03–1,06 us`) |
 | CPU / RAM | AMD EPYC 7543 / 503 GiB DDR4 |
-| Движок | **Project Maya v1.2.32** (`mw00/project-maya`): `build/maya`, `build/maya-ds4` (`sm_86`, `DS4_CUDA_PEER_AR=1`), `build-vision/bin/maya-vision` |
+| Движки | **Project Maya v1.2.32 / v1.2.35 / v1.2.39** (`mw00/project-maya`: `build/maya`, `build/maya-ds4` `DS4_CUDA_PEER_AR=1`), **NInfer-all `2026-12-22.2` / `2026-12-24.5`**, **llama.cpp `b13598` / `b13683`**, **llamAmpere `v0.9.2.2`** |
 | Сборка CUDA | CUDA 12.8 `nvcc`; заголовки `nvtx3/nvToolsExt.h` подключены через `CPATH`/`CPLUS_INCLUDE_PATH` |
 | Веса | GLM-5.3-Flash `Maya-M` (110 GiB), `Maya-S24` (92 GiB), DFlash2 Q4_K_M (665 MiB, SHA-256 проверен); DeepSeek-V4.1-Flash-1214 `Maya-XS` (264 GiB включая проверенные `dspark-xs2` + `vision`) |
 
