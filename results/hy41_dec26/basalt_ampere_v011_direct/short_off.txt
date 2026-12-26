@@ -1,0 +1,4 @@
+basalt_direct_off прогон 1: 65.3 tok/s (600 ток. за 9.6с)
+basalt_direct_off прогон 2: 64.6 tok/s (600 ток. за 9.6с)
+basalt_direct_off прогон 3: 68.1 tok/s (600 ток. за 9.1с)
+ИТОГ basalt_direct_off: средний декод 66.0 tok/s (мин 64.6 / макс 68.1)

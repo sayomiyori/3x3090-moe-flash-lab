@@ -1,0 +1,22 @@
+FAIL a2-chunk-compress   126.6s tools= 1 repairs=0 tok=14
+FAIL a3-parse-duration   128.7s tools= 1 repairs=0 tok=87
+FAIL b1-inventory-paging   142.6s tools= 1 repairs=0 tok=14
+FAIL a1-merge-intervals   159.2s tools= 1 repairs=0 tok=88
+FAIL b2-csv-quotes    95.5s tools= 1 repairs=0 tok=14
+FAIL b3-ttl-cache   100.5s tools= 1 repairs=0 tok=14
+FAIL c1-price-rename    91.0s tools= 1 repairs=0 tok=14
+FAIL c2-pagination   106.0s tools= 1 repairs=0 tok=14
+FAIL c3-validators    52.1s tools= 4 repairs=0 tok=204
+{
+ "label": "maya_m_ls3_p8_rq4-p4",
+ "parallel": 4,
+ "tasks": 9,
+ "passed": 0,
+ "success_rate": 0.0,
+ "wall_s": 274.2,
+ "total_completion_tokens": 463,
+ "aggregate_tokens_per_s": 1.7,
+ "mean_e2e_s": 111.4,
+ "mean_repairs": 0.0,
+ "tool_calls": 12
+}

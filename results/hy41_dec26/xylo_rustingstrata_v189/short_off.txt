@@ -1,0 +1,1 @@
+rustingstrata_off прогон 1: 3.8 tok/s (600 ток. за 207.8с)

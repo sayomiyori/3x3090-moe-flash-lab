@@ -1,0 +1,96 @@
+smoke    PASS     85.9 tok/s  ttft  190.8 ms  
+ru       PASS     44.8 tok/s  ttft  207.2 ms  
+math     PASS     82.0 tok/s  ttft  201.3 ms  
+json     PASS     46.4 tok/s  ttft  207.3 ms  
+code     PASS     48.6 tok/s  ttft  201.1 ms  
+tool     PASS     48.0 tok/s  ttft  206.3 ms  
+catalog  PASS     42.8 tok/s  ttft  244.6 ms  
+{
+ "label": "<models>/weights/hy41-dec25/results/maya_m_FULL_ls3_p8_rq4/panel_off.json",
+ "model": "hy4.1-flash",
+ "base": "http://127.0.0.1:18092",
+ "results": [
+  {
+   "id": "smoke",
+   "title": "Отклик",
+   "ok": true,
+   "detail": "",
+   "answer": "Да",
+   "tokens": 2,
+   "ttft_ms": 190.8,
+   "wall_s": 0.21,
+   "gen_tps": 85.9
+  },
+  {
+   "id": "ru",
+   "title": "Русский список",
+   "ok": true,
+   "detail": "",
+   "answer": "Париж\nБерлин\nМадрид",
+   "tokens": 13,
+   "ttft_ms": 207.2,
+   "wall_s": 0.5,
+   "gen_tps": 44.75
+  },
+  {
+   "id": "math",
+   "title": "Арифметика",
+   "ok": true,
+   "detail": "",
+   "answer": "391",
+   "tokens": 2,
+   "ttft_ms": 201.3,
+   "wall_s": 0.23,
+   "gen_tps": 82.02
+  },
+  {
+   "id": "json",
+   "title": "Строгий JSON",
+   "ok": true,
+   "detail": "",
+   "answer": "{\"city\":\"Москва\",\"population_million\":13.1}",
+   "tokens": 16,
+   "ttft_ms": 207.3,
+   "wall_s": 0.55,
+   "gen_tps": 46.37
+  },
+  {
+   "id": "code",
+   "title": "Код",
+   "ok": true,
+   "detail": "",
+   "answer": "def fib(n):\n    if n < 0:\n        raise ValueError(\"n must be non-negative\")\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a",
+   "tokens": 56,
+   "ttft_ms": 201.1,
+   "wall_s": 1.35,
+   "gen_tps": 48.61
+  },
+  {
+   "id": "tool",
+   "title": "Tool-call",
+   "ok": true,
+   "detail": "",
+   "answer": "{\"name\": \"get_weather\", \"arguments\": {\"city\": \"Казань\"}}",
+   "tokens": 21,
+   "ttft_ms": 206.3,
+   "wall_s": 0.64,
+   "gen_tps": 47.95
+  },
+  {
+   "id": "catalog",
+   "title": "Неизвестный остаток",
+   "ok": true,
+   "detail": "",
+   "answer": "Не могу ответить: в запросе нет данных каталога. Пришлите строку по перчаткам (или фрагмент таблицы), и посчитаю.",
+   "tokens": 37,
+   "ttft_ms": 244.6,
+   "wall_s": 1.11,
+   "gen_tps": 42.84
+  }
+ ],
+ "summary": {
+  "passed": 7,
+  "total": 7,
+  "wall_s": 4.6
+ }
+}

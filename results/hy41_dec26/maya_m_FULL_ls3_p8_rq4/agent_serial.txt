@@ -1,0 +1,4 @@
+PASS a1-merge-intervals    29.2s tools= 4 repairs=0 tok=1075
+PASS a2-chunk-compress    40.1s tools= 4 repairs=0 tok=1515
+FAIL a3-parse-duration   439.6s tools= 2 repairs=0 tok=17791
+PASS b1-inventory-paging    27.0s tools= 6 repairs=1 tok=764

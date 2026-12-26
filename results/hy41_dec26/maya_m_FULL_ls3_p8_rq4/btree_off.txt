@@ -1,0 +1,1 @@
+maya_m_ls3_p8_rq4_off: prompt=201 out=9839 | ttft=0.45с | декод 44.7 tok/s | компилируется=True | классов 10

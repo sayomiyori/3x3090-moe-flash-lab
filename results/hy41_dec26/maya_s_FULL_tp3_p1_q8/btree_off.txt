@@ -1,0 +1,1 @@
+maya_s_tp3_p1_q8_off: prompt=201 out=9031 | ttft=0.24с | декод 109.1 tok/s | компилируется=True | классов 10

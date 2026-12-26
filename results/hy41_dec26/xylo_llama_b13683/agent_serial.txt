@@ -1,0 +1,22 @@
+FAIL a1-merge-intervals     0.1s tools= 0 repairs=0 tok=0
+FAIL a2-chunk-compress     0.0s tools= 0 repairs=0 tok=0
+FAIL a3-parse-duration     0.0s tools= 0 repairs=0 tok=0
+FAIL b1-inventory-paging     0.1s tools= 0 repairs=0 tok=0
+FAIL b2-csv-quotes     0.1s tools= 0 repairs=0 tok=0
+FAIL b3-ttl-cache     0.1s tools= 0 repairs=0 tok=0
+FAIL c1-price-rename     0.1s tools= 0 repairs=0 tok=0
+FAIL c2-pagination     0.1s tools= 0 repairs=0 tok=0
+FAIL c3-validators     0.1s tools= 0 repairs=0 tok=0
+{
+ "label": "llama_b13683-serial",
+ "parallel": 1,
+ "tasks": 9,
+ "passed": 0,
+ "success_rate": 0.0,
+ "wall_s": 0.8,
+ "total_completion_tokens": 0,
+ "aggregate_tokens_per_s": 0.0,
+ "mean_e2e_s": 0.1,
+ "mean_repairs": 0.0,
+ "tool_calls": 0
+}

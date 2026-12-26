@@ -1,0 +1,96 @@
+smoke    PASS  264439.5 tok/s  ttft 6403.0 ms  
+ru       PASS   1547.0 tok/s  ttft 6025.6 ms  
+math     PASS  135899.6 tok/s  ttft 3026.7 ms  
+json     PASS  11636.6 tok/s  ttft 6245.1 ms  
+code     PASS   1342.8 tok/s  ttft 6346.8 ms  
+tool     PASS   2328.6 tok/s  ttft 6319.0 ms  
+catalog  PASS    513.1 tok/s  ttft 5523.5 ms  
+{
+ "label": "<models>/weights/hy41-dec25/results/maya_m_FULL_ls3_p8_rq4/panel_low.json",
+ "model": "hy4.1-flash",
+ "base": "http://127.0.0.1:18092",
+ "results": [
+  {
+   "id": "smoke",
+   "title": "Отклик",
+   "ok": true,
+   "detail": "",
+   "answer": "Да",
+   "tokens": 252,
+   "ttft_ms": 6403.0,
+   "wall_s": 6.4,
+   "gen_tps": 264439.48
+  },
+  {
+   "id": "ru",
+   "title": "Русский список",
+   "ok": true,
+   "detail": "",
+   "answer": "Париж\nБерлин\nРим",
+   "tokens": 261,
+   "ttft_ms": 6025.6,
+   "wall_s": 6.19,
+   "gen_tps": 1547.02
+  },
+  {
+   "id": "math",
+   "title": "Арифметика",
+   "ok": true,
+   "detail": "",
+   "answer": "391",
+   "tokens": 117,
+   "ttft_ms": 3026.7,
+   "wall_s": 3.03,
+   "gen_tps": 135899.63
+  },
+  {
+   "id": "json",
+   "title": "Строгий JSON",
+   "ok": true,
+   "detail": "",
+   "answer": "{\"city\": \"Москва\", \"population_million\": 13.1}",
+   "tokens": 264,
+   "ttft_ms": 6245.1,
+   "wall_s": 6.27,
+   "gen_tps": 11636.64
+  },
+  {
+   "id": "code",
+   "title": "Код",
+   "ok": true,
+   "detail": "",
+   "answer": "def fib(n):\n    if n < 0:\n        raise ValueError(\"n must be non-negative\")\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a",
+   "tokens": 306,
+   "ttft_ms": 6346.8,
+   "wall_s": 6.57,
+   "gen_tps": 1342.78
+  },
+  {
+   "id": "tool",
+   "title": "Tool-call",
+   "ok": true,
+   "detail": "",
+   "answer": "{\"name\": \"get_weather\", \"arguments\": {\"city\": \"Казань\"}}",
+   "tokens": 271,
+   "ttft_ms": 6319.0,
+   "wall_s": 6.44,
+   "gen_tps": 2328.57
+  },
+  {
+   "id": "catalog",
+   "title": "Неизвестный остаток",
+   "ok": true,
+   "detail": "",
+   "answer": "Нет данных по складу «Восток» — пришлите строку из каталога.",
+   "tokens": 273,
+   "ttft_ms": 5523.5,
+   "wall_s": 6.06,
+   "gen_tps": 513.12
+  }
+ ],
+ "summary": {
+  "passed": 7,
+  "total": 7,
+  "wall_s": 40.96
+ }
+}

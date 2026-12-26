@@ -1,0 +1,121 @@
+[01:04:56] listening on http://127.0.0.1:18092/ (models folder: <home>/.local/share/rusting_strata/models)
+[01:04:56] loading <models>/weights/hy41-dec25/model/xylo-iq3xxs/Hy4.1-flash-IQ3_XXS-00001-of-00002.gguf
+[01:04:57] cuda device 0: NVIDIA GeForce RTX 3090, sm_86
+[01:04:57] vulkan device 0: NVIDIA GeForce RTX 3090
+[01:04:57] CUDA unavailable (CUDA init: the CUDA NVRTC library is not installed or not on the library path (tried: libnvrtc.so, libnvrtc64.so, libnvrtc64_13.so, libnvrtc64_131.so, libnvrtc64_131_0.so, libnvrtc64_130_1.so, libnvrtc64_10.so, libnvrtc64_11.so, libnvrtc64_12.so, libnvrtc64_130_0.so, libnvrtc64_9.so, libnvrtc.so.13, libnvrtc.so.12, libnvrtc.so.11, libnvrtc.so.10, libnvrtc.so.9, libnvrtc.so.1, libnvrtc.so.13, libnvrtc.so.12, libnvrtc.alt.so.13, libnvrtc.alt.so.12, libnvrtc.alt.so); install the CUDA toolkit or its NVRTC package (12.x for sm_70: 13.x dropped Volta support), or set STRATA_NVRTC to the library file), using Vulkan
+[01:04:58] cuda device 0: NVIDIA GeForce RTX 3090, sm_86
+[01:04:58] vulkan device 0: NVIDIA GeForce RTX 3090
+[01:04:58] CUDA unavailable (CUDA init: the CUDA NVRTC library is not installed or not on the library path (tried: libnvrtc.so, libnvrtc64.so, libnvrtc64_13.so, libnvrtc64_131.so, libnvrtc64_131_0.so, libnvrtc64_130_1.so, libnvrtc64_10.so, libnvrtc64_11.so, libnvrtc64_12.so, libnvrtc64_130_0.so, libnvrtc64_9.so, libnvrtc.so.13, libnvrtc.so.12, libnvrtc.so.11, libnvrtc.so.10, libnvrtc.so.9, libnvrtc.so.1, libnvrtc.so.13, libnvrtc.so.12, libnvrtc.alt.so.13, libnvrtc.alt.so.12, libnvrtc.alt.so); install the CUDA toolkit or its NVRTC package (12.x for sm_70: 13.x dropped Volta support), or set STRATA_NVRTC to the library file), using Vulkan
+[01:04:58] cuda device 1: NVIDIA GeForce RTX 3090, sm_86
+[01:04:58] vulkan device 1: NVIDIA GeForce RTX 3090
+[01:04:58] CUDA unavailable (CUDA init: the CUDA NVRTC library is not installed or not on the library path (tried: libnvrtc.so, libnvrtc64.so, libnvrtc64_13.so, libnvrtc64_131.so, libnvrtc64_131_0.so, libnvrtc64_130_1.so, libnvrtc64_10.so, libnvrtc64_11.so, libnvrtc64_12.so, libnvrtc64_130_0.so, libnvrtc64_9.so, libnvrtc.so.13, libnvrtc.so.12, libnvrtc.so.11, libnvrtc.so.10, libnvrtc.so.9, libnvrtc.so.1, libnvrtc.so.13, libnvrtc.so.12, libnvrtc.alt.so.13, libnvrtc.alt.so.12, libnvrtc.alt.so); install the CUDA toolkit or its NVRTC package (12.x for sm_70: 13.x dropped Volta support), or set STRATA_NVRTC to the library file), using Vulkan
+[01:04:58] cuda device 2: NVIDIA GeForce RTX 3090, sm_86
+[01:04:59] vulkan device 2: NVIDIA GeForce RTX 3090
+[01:04:59] CUDA unavailable (CUDA init: the CUDA NVRTC library is not installed or not on the library path (tried: libnvrtc.so, libnvrtc64.so, libnvrtc64_13.so, libnvrtc64_131.so, libnvrtc64_131_0.so, libnvrtc64_130_1.so, libnvrtc64_10.so, libnvrtc64_11.so, libnvrtc64_12.so, libnvrtc64_130_0.so, libnvrtc64_9.so, libnvrtc.so.13, libnvrtc.so.12, libnvrtc.so.11, libnvrtc.so.10, libnvrtc.so.9, libnvrtc.so.1, libnvrtc.so.13, libnvrtc.so.12, libnvrtc.alt.so.13, libnvrtc.alt.so.12, libnvrtc.alt.so); install the CUDA toolkit or its NVRTC package (12.x for sm_70: 13.x dropped Volta support), or set STRATA_NVRTC to the library file), using Vulkan
+[01:04:59] GPU 0: 24091 MiB free, weight budget 19228 MiB (margin 0, reserve 0)
+[01:04:59] GPU 1: 24091 MiB free, weight budget 19228 MiB (margin 0, reserve 0)
+[01:04:59] GPU 2: 24078 MiB free, weight budget 19217 MiB (margin 0, reserve 0)
+[01:05:41] warm-up: 512 tokens in 40.0 s
+[01:05:41] reading 61880 MB of Hy4.1-flash-IQ3_XXS-00001-of-00002.gguf into the page cache in the background (deferred)
+[01:05:41] loaded Hy4.1-flash-IQ3_XXS
+[01:05:41] request 1: POST /v1/chat/completions key=open model=Hy4.1-flash-IQ3_XXS messages=1 stream=true tools=0
+[01:05:49] decode: 2.5 tok/s, 5 tok
+[01:05:51] decode: 2.5 tok/s, 10 tok
+[01:05:53] decode: 2.0 tok/s, 14 tok
+[01:05:55] decode: 2.5 tok/s, 19 tok
+[01:05:57] decode: 2.5 tok/s, 24 tok
+[01:05:59] decode: 3.0 tok/s, 30 tok
+[01:06:01] decode: 2.5 tok/s, 35 tok
+[01:06:03] decode: 2.5 tok/s, 40 tok
+[01:06:05] decode: 2.5 tok/s, 45 tok
+[01:06:07] decode: 3.0 tok/s, 51 tok
+[01:06:09] decode: 3.0 tok/s, 57 tok
+[01:06:11] decode: 2.5 tok/s, 62 tok
+[01:06:13] decode: 2.5 tok/s, 67 tok
+[01:06:15] decode: 2.5 tok/s, 72 tok
+[01:06:17] decode: 3.0 tok/s, 78 tok
+[01:06:19] decode: 2.5 tok/s, 83 tok
+[01:06:21] decode: 3.0 tok/s, 89 tok
+[01:06:23] decode: 2.0 tok/s, 93 tok
+[01:06:25] decode: 3.0 tok/s, 99 tok
+[01:06:27] decode: 3.0 tok/s, 105 tok
+[01:06:29] decode: 2.5 tok/s, 110 tok
+[01:06:31] decode: 2.5 tok/s, 115 tok
+[01:06:33] decode: 3.0 tok/s, 121 tok
+[01:06:35] decode: 3.0 tok/s, 127 tok
+[01:06:37] decode: 2.5 tok/s, 132 tok
+[01:06:39] decode: 3.0 tok/s, 138 tok
+[01:06:41] decode: 2.5 tok/s, 143 tok
+[01:06:43] decode: 3.0 tok/s, 149 tok
+[01:06:45] decode: 2.5 tok/s, 154 tok
+[01:06:47] decode: 3.0 tok/s, 160 tok
+[01:06:49] decode: 3.0 tok/s, 166 tok
+[01:06:51] decode: 2.5 tok/s, 171 tok
+[01:06:53] decode: 3.5 tok/s, 178 tok
+[01:06:55] decode: 2.5 tok/s, 183 tok
+[01:06:57] decode: 2.5 tok/s, 188 tok
+[01:06:59] decode: 3.0 tok/s, 194 tok
+[01:07:01] decode: 3.5 tok/s, 201 tok
+[01:07:03] decode: 3.5 tok/s, 208 tok
+[01:07:05] decode: 3.0 tok/s, 214 tok
+[01:07:07] decode: 4.5 tok/s, 223 tok
+[01:07:09] decode: 4.5 tok/s, 232 tok
+[01:07:11] decode: 4.0 tok/s, 240 tok
+[01:07:13] decode: 3.5 tok/s, 247 tok
+[01:07:15] decode: 3.5 tok/s, 254 tok
+[01:07:17] decode: 5.0 tok/s, 264 tok
+[01:07:19] decode: 4.0 tok/s, 272 tok
+[01:07:21] decode: 3.5 tok/s, 279 tok
+[01:07:23] decode: 4.0 tok/s, 287 tok
+[01:07:25] decode: 5.5 tok/s, 298 tok
+[01:07:27] decode: 6.0 tok/s, 310 tok
+[01:07:29] decode: 4.5 tok/s, 319 tok
+[01:07:31] decode: 4.0 tok/s, 327 tok
+[01:07:33] decode: 3.5 tok/s, 334 tok
+[01:07:35] decode: 4.5 tok/s, 343 tok
+[01:07:37] decode: 3.5 tok/s, 350 tok
+[01:07:39] decode: 3.5 tok/s, 357 tok
+[01:07:41] decode: 3.5 tok/s, 364 tok
+[01:07:43] decode: 4.5 tok/s, 373 tok
+[01:07:45] decode: 5.0 tok/s, 383 tok
+... [truncated middle] ...
+[01:20:06] request 13: POST /v1/chat/completions key=open model=Hy4.1-flash-IQ3_XXS messages=1 stream=true tools=0
+[01:20:08] prefill: 37.6 tok/s, 64 tok
+[01:20:08] done: key=open model=Hy4.1-flash-IQ3_XXS prompt=65 tok (0 cached) -> 1 tok in 0.00 s, decode 3306.5 tok/s, prefill 35.4 tok/s, finish=length
+[01:20:08] request 14: POST /v1/chat/completions key=open model=Hy4.1-flash-IQ3_XXS messages=1 stream=true tools=0
+[01:20:10] done: key=open model=Hy4.1-flash-IQ3_XXS prompt=65 tok (0 cached) -> 1 tok in 0.00 s, decode 3293.5 tok/s, prefill 35.2 tok/s, finish=length
+[01:20:10] request 15: POST /v1/chat/completions key=open model=Hy4.1-flash-IQ3_XXS messages=1 stream=true tools=0
+[01:20:12] done: key=open model=Hy4.1-flash-IQ3_XXS prompt=65 tok (0 cached) -> 1 tok in 0.00 s, decode 2722.1 tok/s, prefill 31.1 tok/s, finish=length
+[01:20:12] request 16: POST /v1/chat/completions key=open model=Hy4.1-flash-IQ3_XXS messages=1 stream=true tools=0
+[01:20:14] done: key=open model=Hy4.1-flash-IQ3_XXS prompt=65 tok (0 cached) -> 1 tok in 0.00 s, decode 2577.4 tok/s, prefill 31.5 tok/s, finish=length
+[01:20:14] request 17: POST /v1/chat/completions key=open model=Hy4.1-flash-IQ3_XXS messages=1 stream=true tools=0
+[01:21:02] prefill: 21.3 tok/s, 1024 tok
+[01:21:48] prefill: 21.7 tok/s, 2048 tok
+[01:22:35] prefill: 21.9 tok/s, 3072 tok
+[01:23:23] prefill: 21.8 tok/s, 4096 tok
+[01:24:07] prefill: 22.0 tok/s, 5120 tok
+[01:24:53] prefill: 22.1 tok/s, 6144 tok
+[01:25:39] prefill: 22.1 tok/s, 7168 tok
+[01:26:25] prefill: 22.1 tok/s, 8192 tok
+[01:27:09] prefill: 22.2 tok/s, 9216 tok
+[01:27:53] prefill: 22.3 tok/s, 10240 tok
+[01:28:39] prefill: 22.3 tok/s, 11264 tok
+[01:29:23] prefill: 22.4 tok/s, 12288 tok
+[01:30:09] prefill: 22.4 tok/s, 13312 tok
+[01:30:55] prefill: 22.4 tok/s, 14336 tok
+[01:31:41] prefill: 22.4 tok/s, 15360 tok
+[01:32:27] prefill: 22.4 tok/s, 16384 tok
+[01:33:09] prefill: 22.5 tok/s, 17408 tok
+[01:33:55] prefill: 22.5 tok/s, 18432 tok
+[01:34:43] prefill: 22.4 tok/s, 19456 tok
+[01:35:29] prefill: 22.4 tok/s, 20480 tok
+[01:36:15] prefill: 22.4 tok/s, 21504 tok
+[01:37:03] prefill: 22.3 tok/s, 22528 tok
+[01:37:49] prefill: 22.3 tok/s, 23552 tok
+[01:38:37] prefill: 22.3 tok/s, 24576 tok
+[01:39:23] prefill: 22.3 tok/s, 25600 tok
+[01:40:00] stopping: 2 requests to finish
+[01:40:05] stopping: 2 requests to finish
+[01:40:10] stopping: 2 requests to finish
+[01:40:11] prefill: 22.2 tok/s, 26624 tok
+[01:40:15] stopping: 2 requests to finish

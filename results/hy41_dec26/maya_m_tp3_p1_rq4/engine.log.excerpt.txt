@@ -1,0 +1,121 @@
+[maya] sampling defaults from the config: temperature=0.6, top_p=0.95, top_k=20, min_p=0.0
+loading the model (the first start takes a minute or two) ...
+[maya] layer split across GPUs [0, 1, 2] (auto)
+[maya] starting the engine: reading the model's weights ...
+[maya] still starting (20 s) - please wait ...
+maya-hy4 kv: rq4 rows (400 B), attn tile 16, tc smem 74816 B, 4bit fast=0
+maya-hy4: measuring this PC once, before the first answer: the prompt route (up to 40 chunks of 255 tokens) - on 56686 tokens of text, 300 s at most; remembered, the next starts skip it
+[maya] the first start on this PC measures it once before it is ready: the CPU lane's 4-bit copies and the prompt route, roughly one minute; the next starts skip this
+[maya] still starting (57 s) - please wait ...
+maya-hy4: measured this PC once in 27 s, before the first answer (the copies 0 s, the route 27 s; 0 s of it waiting for the lane's builder / placer): the prompt route not settled (the prompts go on timing it)
+INFO tensor parallel with the CPU lane: the group holds 75% of the routed experts beside its own parts and caches (--tp 3: a member needs 24.91 GB of VRAM, GPU 0 has 17.92 GB free beyond the reserve (a smaller --max-context, or the layer split: --tp 0)); the others are computed on the CPU for a token and sent to the GPUs for a prompt chunk, a share to each
+INFO prompt chunk: 4096 tokens (auto: the largest of 4096 / 2048 / 1024 this VRAM holds beside the model, its cache and the pictures; --chunk N sets one)
+INFO the latent cache in rq4 rows (400 B) (--kv rq4)
+INFO Engram: 4 layers, the table read from the disk a row at a time; row LRU 4096.0 MB (40139880 rows); norm eps 1.1920929e-07; row scales on
+INFO tensor parallel: 41 layers' routed experts unsplit, each on one of the 3 GPUs (as many of a layer's on each as its VRAM takes, the most routed first)
+INFO tensor parallel: the partials' pinned memory on NUMA node 0 (not bound)
+INFO tensor parallel: every layer over GPUs 0,1,2 (each its share of the heads and the FFNs), the head and the drafts on GPU 0; the sums on 16 host threads
+INFO tensor parallel: direct P2P RS+AG active across 3 members (attn T <= 3, ffn T <= 3)
+INFO the DFly2.1 drafter (drafts): 5 layers over the caches of the trunk's layers 25,29,33,37,41, 1.11 GB on GPU 0 (up to 7 tokens a pass, GPU-emb/graph)
+INFO CPU lane: 15662 of 20992 routed experts in VRAM (75%), the rest on 32 CPU threads from the model's file
+INFO prompt route: measured on this PC while prompts are read (a chunk's experts outside VRAM streamed to the GPU or on the CPU lane, in turns, until the times settle), then remembered in <models>/maya-v1.2.40/data/hy4-prompt-route.txt
+INFO maya-hy4: Hy4-flash, 42 layers, 512 experts (16 a token), context 131072, 71.5 GB of VRAM over 3 GPUs, loaded in 32.5 s
+INFO tensor parallel: no weights read ahead (the GPUs' caches held under 8 MB of a range read twice)
+INFO warmed up in 3.8 s (a prompt chunk, a token window, a draft)
+INFO measured this PC once in 27 s, before the first answer (the copies 0 s, the route 27 s; 0 s of it waiting for the lane's builder / placer): the prompt route not settled (the prompts go on timing it)
+INFO lend: off (the DFly2 drafter is loaded)
+hy4: CUDA0: 293 MiB of VRAM free with everything loaded (the reserve 715 MiB)
+hy4: CUDA1: 191 MiB of VRAM free with everything loaded (the reserve 715 MiB)
+hy4: CUDA2: 191 MiB of VRAM free with everything loaded (the reserve 715 MiB)
+maya hy4 serve: GEN <max_new> [keys] <ids>; GENI <max_new> [keys] <file> <ids>; STOP, WRAP, QUIT
+[maya] INFO tensor parallel with the CPU lane: the group holds 75% of the routed experts beside its own parts and caches (--tp 3: a member needs 24.91 GB of VRAM, GPU 0 has 17.92 GB free beyond the reserve (a smaller --max-context, or the layer split: --tp 0)); the others are computed on the CPU for a token and sent to the GPUs for a prompt chunk, a share to each
+[maya] INFO prompt chunk: 4096 tokens (auto: the largest of 4096 / 2048 / 1024 this VRAM holds beside the model, its cache and the pictures; --chunk N sets one)
+[maya] INFO the latent cache in rq4 rows (400 B) (--kv rq4)
+[maya] INFO Engram: 4 layers, the table read from the disk a row at a time; row LRU 4096.0 MB (40139880 rows); norm eps 1.1920929e-07; row scales on
+[maya] INFO tensor parallel: 41 layers' routed experts unsplit, each on one of the 3 GPUs (as many of a layer's on each as its VRAM takes, the most routed first)
+[maya] INFO tensor parallel: the partials' pinned memory on NUMA node 0 (not bound)
+[maya] INFO tensor parallel: every layer over GPUs 0,1,2 (each its share of the heads and the FFNs), the head and the drafts on GPU 0; the sums on 16 host threads
+[maya] INFO tensor parallel: direct P2P RS+AG active across 3 members (attn T <= 3, ffn T <= 3)
+[maya] INFO the DFly2.1 drafter (drafts): 5 layers over the caches of the trunk's layers 25,29,33,37,41, 1.11 GB on GPU 0 (up to 7 tokens a pass, GPU-emb/graph)
+[maya] INFO CPU lane: 15662 of 20992 routed experts in VRAM (75%), the rest on 32 CPU threads from the model's file
+[maya] INFO prompt route: measured on this PC while prompts are read (a chunk's experts outside VRAM streamed to the GPU or on the CPU lane, in turns, until the times settle), then remembered in <models>/maya-v1.2.40/data/hy4-prompt-route.txt
+[maya] INFO maya-hy4: Hy4-flash, 42 layers, 512 experts (16 a token), context 131072, 71.5 GB of VRAM over 3 GPUs, loaded in 32.5 s
+[maya] INFO tensor parallel: no weights read ahead (the GPUs' caches held under 8 MB of a range read twice)
+[maya] INFO warmed up in 3.8 s (a prompt chunk, a token window, a draft)
+[maya] INFO measured this PC once in 27 s, before the first answer (the copies 0 s, the route 27 s; 0 s of it waiting for the lane's builder / placer): the prompt route not settled (the prompts go on timing it)
+[maya] INFO lend: off (the DFly2 drafter is loaded)
+[maya] thinking level when a request names none: high
+[maya] thinking budget: 32768 tokens (then the answer)
+[maya] model management: on (/models/load, /models/unload, /models/sse)
+ready: http://127.0.0.1:18092/v1  (OpenAI: /v1/chat/completions, /v1/responses, Anthropic: /v1/messages, context 131072 tokens)
+       open http://127.0.0.1:18092/ in a browser to chat; close this window to stop the model
+[maya] answering: 7 of max 600 tokens, 9.8 tok/s, 1 s
+[maya] answering: 21 of max 600 tokens, 12.0 tok/s, 2 s
+[maya] answering: 49 of max 600 tokens, 17.6 tok/s, 3 s
+[maya] answering: 73 of max 600 tokens, 18.9 tok/s, 4 s
+maya hy4 serve: DFly2 kept 5 of 352 drafts
+maya hy4 serve: prompt 65 tokens = 0 reused + 65 read in 319 ms (203.5 tok/s), 87 generated in 4278 ms (20.34 tok/s)
+[maya] done: 87 tokens in 5 s (20.3 tok/s) (stop, cancel=False), expert cache 75.6% hit
+hy4: WARNING - CUDA1: 33 MiB free, short of the 715 MiB reserve - the next start keeps 704 MiB free beside it for what the start and the requests allocate after the memory plan
+hy4: WARNING - CUDA2: 33 MiB free, short of the 715 MiB reserve - the next start keeps 704 MiB free beside it for what the start and the requests allocate after the memory plan
+[maya] answering: 27 of max 600 tokens, 27.3 tok/s, 1 s
+[maya] answering: 58 of max 600 tokens, 28.8 tok/s, 2 s
+maya hy4 serve: DFly2 kept 4 of 276 drafts
+maya hy4 serve: the copy kept 0 of 7 drafts in 1 windows
+maya hy4 serve: prompt 65 tokens = 64 reused + 1 read in 20 ms (50.4 tok/s), 73 generated in 2489 ms (29.33 tok/s)
+[maya] done: 73 tokens in 3 s (29.3 tok/s) (stop, cancel=False), expert cache 75.6% hit
+[maya] answering: 29 of max 600 tokens, 29.3 tok/s, 1 s
+[maya] answering: 63 of max 600 tokens, 31.1 tok/s, 2 s
+maya hy4 serve: DFly2 kept 4 of 276 drafts
+maya hy4 serve: the copy kept 0 of 7 drafts in 1 windows
+maya hy4 serve: prompt 65 tokens = 64 reused + 1 read in 18 ms (54.1 tok/s), 73 generated in 2338 ms (31.23 tok/s)
+[maya] done: 73 tokens in 2 s (31.2 tok/s) (stop, cancel=False), expert cache 75.6% hit
+[maya] answering: 29 of max 400 tokens, 29.3 tok/s, 1 s
+[maya] answering: 62 of max 400 tokens, 31.2 tok/s, 2 s
+maya hy4 serve: DFly2 kept 4 of 276 drafts
+maya hy4 serve: the copy kept 0 of 7 drafts in 1 windows
+maya hy4 serve: prompt 65 tokens = 64 reused + 1 read in 18 ms (54.2 tok/s), 73 generated in 2337 ms (31.24 tok/s)
+[maya] done: 73 tokens in 2 s (31.2 tok/s) (stop, cancel=False), expert cache 75.6% hit
+[maya] answering: 29 of max 400 tokens, 29.2 tok/s, 1 s
+[maya] answering: 61 of max 400 tokens, 30.6 tok/s, 2 s
+... [truncated middle] ...
+maya hy4 serve: the copy kept 0 of 7 drafts in 1 windows
+maya hy4 serve: prompt 65 tokens = 64 reused + 1 read in 18 ms (54.6 tok/s), 73 generated in 2348 ms (31.09 tok/s)
+[maya] done: 73 tokens in 2 s (31.1 tok/s) (stop, cancel=False), expert cache 75.6% hit
+[maya] this request waited 7 s for the engine (4 request(s) behind it)
+[maya] answering: 29 of max 400 tokens, 29.2 tok/s, 1 s
+[maya] answering: 63 of max 400 tokens, 31.1 tok/s, 2 s
+maya hy4 serve: DFly2 kept 4 of 276 drafts
+maya hy4 serve: the copy kept 0 of 7 drafts in 1 windows
+maya hy4 serve: prompt 65 tokens = 64 reused + 1 read in 18 ms (54.4 tok/s), 73 generated in 2339 ms (31.21 tok/s)
+[maya] done: 73 tokens in 2 s (31.2 tok/s) (stop, cancel=False), expert cache 75.6% hit
+[maya] this request waited 9 s for the engine (3 request(s) behind it)
+[maya] answering: 29 of max 400 tokens, 29.2 tok/s, 1 s
+[maya] answering: 61 of max 400 tokens, 30.6 tok/s, 2 s
+maya hy4 serve: DFly2 kept 4 of 276 drafts
+maya hy4 serve: the copy kept 0 of 7 drafts in 1 windows
+maya hy4 serve: prompt 65 tokens = 64 reused + 1 read in 18 ms (54.3 tok/s), 73 generated in 2347 ms (31.11 tok/s)
+[maya] done: 73 tokens in 2 s (31.1 tok/s) (stop, cancel=False), expert cache 75.6% hit
+[maya] this request waited 12 s for the engine (2 request(s) behind it)
+[maya] answering: 29 of max 400 tokens, 29.2 tok/s, 1 s
+[maya] answering: 63 of max 400 tokens, 31.0 tok/s, 2 s
+maya hy4 serve: DFly2 kept 4 of 276 drafts
+maya hy4 serve: the copy kept 0 of 7 drafts in 1 windows
+maya hy4 serve: prompt 65 tokens = 64 reused + 1 read in 18 ms (54.4 tok/s), 73 generated in 2342 ms (31.18 tok/s)
+[maya] done: 73 tokens in 2 s (31.2 tok/s) (stop, cancel=False), expert cache 75.6% hit
+[maya] this request waited 14 s for the engine (1 request(s) behind it)
+[maya] answering: 29 of max 400 tokens, 29.2 tok/s, 1 s
+[maya] answering: 62 of max 400 tokens, 31.1 tok/s, 2 s
+maya hy4 serve: DFly2 kept 4 of 276 drafts
+maya hy4 serve: the copy kept 0 of 7 drafts in 1 windows
+maya hy4 serve: prompt 65 tokens = 64 reused + 1 read in 18 ms (54.4 tok/s), 73 generated in 2340 ms (31.19 tok/s)
+[maya] done: 73 tokens in 2 s (31.2 tok/s) (stop, cancel=False), expert cache 75.6% hit
+[maya] this request waited 17 s for the engine (0 request(s) behind it)
+[maya] answering: 29 of max 400 tokens, 29.2 tok/s, 1 s
+[maya] answering: 63 of max 400 tokens, 31.0 tok/s, 2 s
+maya hy4 serve: DFly2 kept 4 of 276 drafts
+maya hy4 serve: the copy kept 0 of 7 drafts in 1 windows
+maya hy4 serve: prompt 65 tokens = 64 reused + 1 read in 18 ms (54.5 tok/s), 73 generated in 2340 ms (31.20 tok/s)
+[maya] done: 73 tokens in 2 s (31.2 tok/s) (stop, cancel=False), expert cache 75.6% hit
+[maya] stopping (SIGTERM): the engine ends
+[maya] the GPU readings' NVML reader stopped (its pipe broke ([Errno 32] Broken pipe): it had ended, killed by SIGTERM); starting it again

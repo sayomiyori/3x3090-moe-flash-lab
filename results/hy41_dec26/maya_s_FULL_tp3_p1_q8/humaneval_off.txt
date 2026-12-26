@@ -1,0 +1,10 @@
+[maya_s_tp3_p1_q8_off] 20/164 passed=20 (100.0%) | last=HumanEval/19 138.5 tok/s
+[maya_s_tp3_p1_q8_off] 40/164 passed=40 (100.0%) | last=HumanEval/39 133.3 tok/s
+[maya_s_tp3_p1_q8_off] 60/164 passed=60 (100.0%) | last=HumanEval/59 140.6 tok/s
+[maya_s_tp3_p1_q8_off] 80/164 passed=80 (100.0%) | last=HumanEval/79 116.9 tok/s
+[maya_s_tp3_p1_q8_off] 100/164 passed=98 (98.0%) | last=HumanEval/99 109.8 tok/s
+[maya_s_tp3_p1_q8_off] 120/164 passed=115 (95.8%) | last=HumanEval/119 111.6 tok/s
+[maya_s_tp3_p1_q8_off] 140/164 passed=133 (95.0%) | last=HumanEval/139 112.3 tok/s
+[maya_s_tp3_p1_q8_off] 160/164 passed=151 (94.4%) | last=HumanEval/159 119.1 tok/s
+[maya_s_tp3_p1_q8_off] 164/164 passed=153 (93.3%) | last=HumanEval/163 161.8 tok/s
+HUMANEVAL maya_s_tp3_p1_q8_off: passed=153/164 (93.3%) | total_tok=21470 | wall=176.0s | mean_decode_tps=153.4 | agg_wall_tps=122.0 | avg_ttft=186.2ms

@@ -1,0 +1,38 @@
+{
+ "since": 1798279256.4832478,
+ "models": {
+  "config.json": {
+   "since": 1798279256.4832888,
+   "bands": {
+    "base": {
+     "input": 1040,
+     "cached": 0,
+     "output": 7000,
+     "requests": 16
+    },
+    "peak": {
+     "input": 0,
+     "cached": 0,
+     "output": 0,
+     "requests": 0
+    }
+   },
+   "model": "hy4.1-flash",
+   "quant": "config"
+  }
+ },
+ "prices": {},
+ "usage": {
+  "since": 1798279256.4832838,
+  "days": {
+   "2026-12-26": {
+    "api\thy4.1-flash\tPython-urllib": [
+     1040,
+     0,
+     7000,
+     16
+    ]
+   }
+  }
+ }
+}

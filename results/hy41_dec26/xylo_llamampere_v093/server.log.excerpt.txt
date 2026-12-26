@@ -1,0 +1,39 @@
+0.00.533.391 I srv  llama_server: initializing ...
+0.00.533.418 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.728.436 E llama_model_load: error loading model: unsupported model architecture: 'hy_v4_flash'
+0.00.728.446 E llama_model_load_from_file_impl: failed to load model
+0.00.728.504 E common_fit_params: encountered an error while trying to fit params to free device memory: unsupported model architecture: 'hy_v4_flash'
+0.00.728.551 I srv         build: multi-replica auto skipped: replica 0 (CUDA0) cannot keep full model+KV in single-GPU VRAM at ctx 49152; using standard multi-GPU split
+0.00.754.518 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.789.999 I copy mode: off (tail = 0)
+0.00.790.005 I copy-first: off (max span = 0)
+0.00.790.079 I srv    load_model: loading model '<models>/weights/hy41-dec25/model/xylo-iq3xxs/Hy4.1-flash-IQ3_XXS-00001-of-00002.gguf'
+0.00.790.157 I common_init_result: dynamic ub ceiling 4096 (-b 4096) for the smallest GPU total 24124 MiB (auto: no -ub/-b given; 24 GB-class >= 23552 MiB -> per-arch table (common/arch-defaults.cpp), LLAMA_UB_CEILING, LLAMA_UBDEFAULT=0 off)
+0.00.902.547 E llama_model_load: error loading model: unsupported model architecture: 'hy_v4_flash'
+0.00.902.552 E llama_model_load_from_file_impl: failed to load model
+0.00.902.568 E common_fit_params: encountered an error while trying to fit params to free device memory: unsupported model architecture: 'hy_v4_flash'
+0.00.902.622 E common_init_result: failed to fit parameters to device memory (hard error); retry with -fit off
+0.00.902.627 E cmn  common_init_: failed to load model '<models>/weights/hy41-dec25/model/xylo-iq3xxs/Hy4.1-flash-IQ3_XXS-00001-of-00002.gguf'
+0.00.902.634 E srv    load_model: failed to load model, '<models>/weights/hy41-dec25/model/xylo-iq3xxs/Hy4.1-flash-IQ3_XXS-00001-of-00002.gguf'
+0.00.902.636 I srv    operator(): operator(): cleaning up before exit...
+0.00.906.412 E srv  server_run_i: exiting due to model loading error
+... [truncated middle] ...
+0.00.533.391 I srv  llama_server: initializing ...
+0.00.533.418 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.728.436 E llama_model_load: error loading model: unsupported model architecture: 'hy_v4_flash'
+0.00.728.446 E llama_model_load_from_file_impl: failed to load model
+0.00.728.504 E common_fit_params: encountered an error while trying to fit params to free device memory: unsupported model architecture: 'hy_v4_flash'
+0.00.728.551 I srv         build: multi-replica auto skipped: replica 0 (CUDA0) cannot keep full model+KV in single-GPU VRAM at ctx 49152; using standard multi-GPU split
+0.00.754.518 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.789.999 I copy mode: off (tail = 0)
+0.00.790.005 I copy-first: off (max span = 0)
+0.00.790.079 I srv    load_model: loading model '<models>/weights/hy41-dec25/model/xylo-iq3xxs/Hy4.1-flash-IQ3_XXS-00001-of-00002.gguf'
+0.00.790.157 I common_init_result: dynamic ub ceiling 4096 (-b 4096) for the smallest GPU total 24124 MiB (auto: no -ub/-b given; 24 GB-class >= 23552 MiB -> per-arch table (common/arch-defaults.cpp), LLAMA_UB_CEILING, LLAMA_UBDEFAULT=0 off)
+0.00.902.547 E llama_model_load: error loading model: unsupported model architecture: 'hy_v4_flash'
+0.00.902.552 E llama_model_load_from_file_impl: failed to load model
+0.00.902.568 E common_fit_params: encountered an error while trying to fit params to free device memory: unsupported model architecture: 'hy_v4_flash'
+0.00.902.622 E common_init_result: failed to fit parameters to device memory (hard error); retry with -fit off
+0.00.902.627 E cmn  common_init_: failed to load model '<models>/weights/hy41-dec25/model/xylo-iq3xxs/Hy4.1-flash-IQ3_XXS-00001-of-00002.gguf'
+0.00.902.634 E srv    load_model: failed to load model, '<models>/weights/hy41-dec25/model/xylo-iq3xxs/Hy4.1-flash-IQ3_XXS-00001-of-00002.gguf'
+0.00.902.636 I srv    operator(): operator(): cleaning up before exit...
+0.00.906.412 E srv  server_run_i: exiting due to model loading error

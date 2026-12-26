@@ -1,0 +1,39 @@
+endpoint http://127.0.0.1:18092  model hy4.1-flash
+warmups 3  measured 5
+
+club temp=0.6  narrative  out=  980.6 wall_tps=  110.8 decode_tps=  110.9 fastest_wall=  8.15s
+club temp=0.6  code       out=  800.0 wall_tps=  110.5 decode_tps=  110.6 fastest_wall=  7.23s
+lab greedy T=0 narrative  out= 1000.0 wall_tps=  110.5 decode_tps=  110.6 fastest_wall=  9.05s
+lab greedy T=0 code       out=  800.0 wall_tps=  110.5 decode_tps=  110.6 fastest_wall=  7.24s
+
+json:
+[
+  {
+    "sampler": "club temp=0.6",
+    "prompt": "narrative",
+    "completion_tokens": 980.6,
+    "wall_tps": 110.82,
+    "decode_tps": 110.93
+  },
+  {
+    "sampler": "club temp=0.6",
+    "prompt": "code",
+    "completion_tokens": 800.0,
+    "wall_tps": 110.51,
+    "decode_tps": 110.65
+  },
+  {
+    "sampler": "lab greedy T=0",
+    "prompt": "narrative",
+    "completion_tokens": 1000.0,
+    "wall_tps": 110.47,
+    "decode_tps": 110.58
+  },
+  {
+    "sampler": "lab greedy T=0",
+    "prompt": "code",
+    "completion_tokens": 800.0,
+    "wall_tps": 110.46,
+    "decode_tps": 110.6
+  }
+]

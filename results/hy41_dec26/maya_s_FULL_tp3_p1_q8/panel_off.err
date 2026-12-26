@@ -1,0 +1,96 @@
+smoke    PASS    209.5 tok/s  ttft   90.9 ms  
+ru       PASS    121.9 tok/s  ttft   79.5 ms  
+math     PASS    211.8 tok/s  ttft   77.8 ms  
+json     PASS    118.4 tok/s  ttft   86.1 ms  
+code     PASS    113.0 tok/s  ttft   85.1 ms  
+tool     PASS    116.7 tok/s  ttft   84.2 ms  
+catalog  FAIL    115.5 tok/s  ttft   93.6 ms  ответ: Не хватает данных: в сообщении нет самой строки из каталога. Пришлите её — посчи
+{
+ "label": "<models>/weights/hy41-dec25/results/maya_s_FULL_tp3_p1_q8/panel_off.json",
+ "model": "hy4.1-flash",
+ "base": "http://127.0.0.1:18092",
+ "results": [
+  {
+   "id": "smoke",
+   "title": "Отклик",
+   "ok": true,
+   "detail": "",
+   "answer": "Да",
+   "tokens": 2,
+   "ttft_ms": 90.9,
+   "wall_s": 0.1,
+   "gen_tps": 209.53
+  },
+  {
+   "id": "ru",
+   "title": "Русский список",
+   "ok": true,
+   "detail": "",
+   "answer": "Париж\nБерлин\nРим",
+   "tokens": 11,
+   "ttft_ms": 79.5,
+   "wall_s": 0.17,
+   "gen_tps": 121.86
+  },
+  {
+   "id": "math",
+   "title": "Арифметика",
+   "ok": true,
+   "detail": "",
+   "answer": "391",
+   "tokens": 2,
+   "ttft_ms": 77.8,
+   "wall_s": 0.09,
+   "gen_tps": 211.85
+  },
+  {
+   "id": "json",
+   "title": "Строгий JSON",
+   "ok": true,
+   "detail": "",
+   "answer": "{\"city\":\"Москва\",\"population_million\":13.1}",
+   "tokens": 16,
+   "ttft_ms": 86.1,
+   "wall_s": 0.22,
+   "gen_tps": 118.42
+  },
+  {
+   "id": "code",
+   "title": "Код",
+   "ok": true,
+   "detail": "",
+   "answer": "def fib(n):\n    if n < 0:\n        raise ValueError(\"n must be non-negative\")\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a",
+   "tokens": 56,
+   "ttft_ms": 85.1,
+   "wall_s": 0.58,
+   "gen_tps": 113.01
+  },
+  {
+   "id": "tool",
+   "title": "Tool-call",
+   "ok": true,
+   "detail": "",
+   "answer": "{\"name\": \"get_weather\", \"arguments\": {\"city\": \"Казань\"}}",
+   "tokens": 21,
+   "ttft_ms": 84.2,
+   "wall_s": 0.26,
+   "gen_tps": 116.74
+  },
+  {
+   "id": "catalog",
+   "title": "Неизвестный остаток",
+   "ok": false,
+   "detail": "ответ: Не хватает данных: в сообщении нет самой строки из каталога. Пришлите её — посчи",
+   "answer": "Не хватает данных: в сообщении нет самой строки из каталога. Пришлите её — посчитаю.",
+   "tokens": 27,
+   "ttft_ms": 93.6,
+   "wall_s": 0.33,
+   "gen_tps": 115.45
+  }
+ ],
+ "summary": {
+  "passed": 6,
+  "total": 7,
+  "wall_s": 1.75
+ }
+}

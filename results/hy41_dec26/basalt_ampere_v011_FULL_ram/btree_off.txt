@@ -1,0 +1,1 @@
+basalt_ram_off: prompt=201 out=9354 | ttft=0.54с | декод 67.2 tok/s | компилируется=True | классов 10

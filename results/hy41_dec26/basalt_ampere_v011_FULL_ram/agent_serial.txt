@@ -1,0 +1,22 @@
+PASS a1-merge-intervals    18.8s tools= 4 repairs=0 tok=1030
+PASS a2-chunk-compress    35.9s tools= 5 repairs=0 tok=2057
+PASS a3-parse-duration    63.6s tools= 6 repairs=0 tok=4154
+PASS b1-inventory-paging    11.7s tools= 5 repairs=0 tok=564
+PASS b2-csv-quotes   111.4s tools=12 repairs=1 tok=6922
+PASS b3-ttl-cache    11.9s tools= 5 repairs=0 tok=599
+PASS c1-price-rename    74.9s tools=11 repairs=0 tok=5101
+PASS c2-pagination    62.5s tools=12 repairs=1 tok=4149
+PASS c3-validators    40.7s tools= 8 repairs=0 tok=2500
+{
+ "label": "basalt_ram-serial",
+ "parallel": 1,
+ "tasks": 9,
+ "passed": 9,
+ "success_rate": 1.0,
+ "wall_s": 431.4,
+ "total_completion_tokens": 27076,
+ "aggregate_tokens_per_s": 62.8,
+ "mean_e2e_s": 47.9,
+ "mean_repairs": 0.22,
+ "tool_calls": 68
+}

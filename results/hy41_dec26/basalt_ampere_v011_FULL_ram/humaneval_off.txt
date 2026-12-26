@@ -1,0 +1,10 @@
+[basalt_ram_off] 20/164 passed=20 (100.0%)
+[basalt_ram_off] 40/164 passed=40 (100.0%)
+[basalt_ram_off] 60/164 passed=60 (100.0%)
+[basalt_ram_off] 80/164 passed=80 (100.0%)
+[basalt_ram_off] 100/164 passed=98 (98.0%)
+[basalt_ram_off] 120/164 passed=117 (97.5%)
+[basalt_ram_off] 140/164 passed=133 (95.0%)
+[basalt_ram_off] 160/164 passed=152 (95.0%)
+[basalt_ram_off] 164/164 passed=154 (93.9%)
+HUMANEVAL basalt_ram_off: passed=154/164 (93.9%) | total_tok=20100 | wall=237.4s | mean_decode_tps=24.5 | agg_wall_tps=84.7 | avg_ttft=594.1ms

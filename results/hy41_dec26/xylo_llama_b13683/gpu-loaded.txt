@@ -1,0 +1,4 @@
+index, memory.used [MiB], power.limit [W]
+0, 21915 MiB, 320.00 W
+1, 21721 MiB, 350.00 W
+2, 21735 MiB, 350.00 W

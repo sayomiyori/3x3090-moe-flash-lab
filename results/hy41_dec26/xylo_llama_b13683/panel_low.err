@@ -1,0 +1,96 @@
+smoke    FAIL      0.0 tok/s  ttft    0.0 ms  HTTPError: HTTP Error 400: Bad Request
+ru       FAIL      0.0 tok/s  ttft    0.0 ms  HTTPError: HTTP Error 400: Bad Request
+math     FAIL      0.0 tok/s  ttft    0.0 ms  HTTPError: HTTP Error 400: Bad Request
+json     FAIL      0.0 tok/s  ttft    0.0 ms  HTTPError: HTTP Error 400: Bad Request
+code     FAIL      0.0 tok/s  ttft    0.0 ms  HTTPError: HTTP Error 400: Bad Request
+tool     FAIL      0.0 tok/s  ttft    0.0 ms  HTTPError: HTTP Error 400: Bad Request
+catalog  FAIL      0.0 tok/s  ttft    0.0 ms  HTTPError: HTTP Error 400: Bad Request
+{
+ "label": "<models>/weights/hy41-dec25/results/xylo_llama_b13683/panel_low.json",
+ "model": "hy4.1-flash",
+ "base": "http://127.0.0.1:18092",
+ "results": [
+  {
+   "id": "smoke",
+   "title": "Отклик",
+   "ok": false,
+   "detail": "HTTPError: HTTP Error 400: Bad Request",
+   "answer": "",
+   "tokens": 0,
+   "ttft_ms": 0,
+   "wall_s": 0,
+   "gen_tps": 0
+  },
+  {
+   "id": "ru",
+   "title": "Русский список",
+   "ok": false,
+   "detail": "HTTPError: HTTP Error 400: Bad Request",
+   "answer": "",
+   "tokens": 0,
+   "ttft_ms": 0,
+   "wall_s": 0,
+   "gen_tps": 0
+  },
+  {
+   "id": "math",
+   "title": "Арифметика",
+   "ok": false,
+   "detail": "HTTPError: HTTP Error 400: Bad Request",
+   "answer": "",
+   "tokens": 0,
+   "ttft_ms": 0,
+   "wall_s": 0,
+   "gen_tps": 0
+  },
+  {
+   "id": "json",
+   "title": "Строгий JSON",
+   "ok": false,
+   "detail": "HTTPError: HTTP Error 400: Bad Request",
+   "answer": "",
+   "tokens": 0,
+   "ttft_ms": 0,
+   "wall_s": 0,
+   "gen_tps": 0
+  },
+  {
+   "id": "code",
+   "title": "Код",
+   "ok": false,
+   "detail": "HTTPError: HTTP Error 400: Bad Request",
+   "answer": "",
+   "tokens": 0,
+   "ttft_ms": 0,
+   "wall_s": 0,
+   "gen_tps": 0
+  },
+  {
+   "id": "tool",
+   "title": "Tool-call",
+   "ok": false,
+   "detail": "HTTPError: HTTP Error 400: Bad Request",
+   "answer": "",
+   "tokens": 0,
+   "ttft_ms": 0,
+   "wall_s": 0,
+   "gen_tps": 0
+  },
+  {
+   "id": "catalog",
+   "title": "Неизвестный остаток",
+   "ok": false,
+   "detail": "HTTPError: HTTP Error 400: Bad Request",
+   "answer": "",
+   "tokens": 0,
+   "ttft_ms": 0,
+   "wall_s": 0,
+   "gen_tps": 0
+  }
+ ],
+ "summary": {
+  "passed": 0,
+  "total": 7,
+  "wall_s": 0.03
+ }
+}

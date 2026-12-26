@@ -1,0 +1,40 @@
+{
+  "exe": "<models>/maya-v1.2.40/build-hy4/maya-hy4",
+  "args": [
+    "--pack",
+    "<models>/weights/hy41-dec25/model/maya-m/maya-hy4",
+    "--max-context",
+    "131072",
+    "--tp",
+    "3",
+    "--parallel",
+    "1",
+    "--kv",
+    "rq4",
+    "--dfly2"
+  ],
+  "cwd": "<models>/maya-v1.2.40",
+  "tokenizer": "<models>/weights/hy41-dec25/model/maya-m/maya-hy4/tokenizer",
+  "model_name": "hy4.1-flash",
+  "gpu": [
+    0,
+    1,
+    2
+  ],
+  "sampling": {
+    "temperature": 0.6,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0
+  },
+  "reasoning_effort": "high",
+  "lib_dirs": [
+    "<models>/strata-build/cf/targets/x86_64-linux/lib"
+  ],
+  "port": 18092,
+  "log": "<models>/weights/hy41-dec25/results/maya_m_tp3_p1_rq4/engine.log",
+  "env": {
+    "HY4_ENGRAM_LRU_MB": "4096",
+    "HY4_LEND": "1"
+  }
+}

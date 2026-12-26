@@ -1,0 +1,96 @@
+smoke    PASS    115.5 tok/s  ttft  232.9 ms  
+ru       PASS     65.6 tok/s  ttft  260.5 ms  
+math     PASS    108.9 tok/s  ttft  255.7 ms  
+json     PASS     63.4 tok/s  ttft  274.0 ms  
+code     PASS     60.6 tok/s  ttft  273.9 ms  
+tool     PASS     62.7 tok/s  ttft  261.4 ms  
+catalog  FAIL     65.1 tok/s  ttft  288.6 ms  ответ: Не могу ответить: в сообщении нет самого каталога/строки с данными. Пришлите стр
+{
+ "label": "<models>/weights/hy41-dec25/results/basalt_ampere_v011_FULL_ram/panel_off.json",
+ "model": "hy4.1-flash",
+ "base": "http://127.0.0.1:18092",
+ "results": [
+  {
+   "id": "smoke",
+   "title": "Отклик",
+   "ok": true,
+   "detail": "",
+   "answer": "Да",
+   "tokens": 2,
+   "ttft_ms": 232.9,
+   "wall_s": 0.25,
+   "gen_tps": 115.47
+  },
+  {
+   "id": "ru",
+   "title": "Русский список",
+   "ok": true,
+   "detail": "",
+   "answer": "Париж\nБерлин\nМадрид",
+   "tokens": 13,
+   "ttft_ms": 260.5,
+   "wall_s": 0.46,
+   "gen_tps": 65.56
+  },
+  {
+   "id": "math",
+   "title": "Арифметика",
+   "ok": true,
+   "detail": "",
+   "answer": "391",
+   "tokens": 2,
+   "ttft_ms": 255.7,
+   "wall_s": 0.27,
+   "gen_tps": 108.92
+  },
+  {
+   "id": "json",
+   "title": "Строгий JSON",
+   "ok": true,
+   "detail": "",
+   "answer": "{\"city\":\"Москва\",\"population_million\":13.1}",
+   "tokens": 16,
+   "ttft_ms": 274.0,
+   "wall_s": 0.53,
+   "gen_tps": 63.43
+  },
+  {
+   "id": "code",
+   "title": "Код",
+   "ok": true,
+   "detail": "",
+   "answer": "def fib(n):\n    if n < 0:\n        raise ValueError(\"n must be non-negative\")\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a",
+   "tokens": 56,
+   "ttft_ms": 273.9,
+   "wall_s": 1.2,
+   "gen_tps": 60.57
+  },
+  {
+   "id": "tool",
+   "title": "Tool-call",
+   "ok": true,
+   "detail": "",
+   "answer": "{\"name\": \"get_weather\", \"arguments\": {\"city\": \"Казань\"}}",
+   "tokens": 21,
+   "ttft_ms": 261.4,
+   "wall_s": 0.6,
+   "gen_tps": 62.74
+  },
+  {
+   "id": "catalog",
+   "title": "Неизвестный остаток",
+   "ok": false,
+   "detail": "ответ: Не могу ответить: в сообщении нет самого каталога/строки с данными. Пришлите стр",
+   "answer": "Не могу ответить: в сообщении нет самого каталога/строки с данными. Пришлите строку по перчаткам — посчитаю.",
+   "tokens": 36,
+   "ttft_ms": 288.6,
+   "wall_s": 0.84,
+   "gen_tps": 65.09
+  }
+ ],
+ "summary": {
+  "passed": 6,
+  "total": 7,
+  "wall_s": 4.15
+ }
+}

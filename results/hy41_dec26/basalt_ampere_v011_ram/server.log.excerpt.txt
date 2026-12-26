@@ -1,0 +1,121 @@
+[server] legend   pp=prompt read  tg=generation  c=cached  acc=drafts accepted  dl=tokens per window  hit=expert cache  pcie=routed experts over PCIe
+[server] ready    http://127.0.0.1:18092/v1  openai+anthropic  stats http://127.0.0.1:18092/
+[server] hy4.1-flash  ctx=131072 kv=fp8 ple-io=ram expert-profile=<models>/weights/hy41-dec25/model/basalt-int4/hy41-42x512.prof max-running=8 verify-window=8 temp=0.9 top_p=1.0
+[server] engine log: <home>/.cache/basalt/c51e13db2debeae1/engine.log
+[server] planning weight allocation
+[server] auto     ram-experts=36.7GB pool=31
+[server] ram      floor 5.0 GiB of 411.3 GiB free
+[server] placed   cuda0 6.6GiB 4.1s
+[server] placed   cuda1 21.3GiB 5.0s
+[server] loading model weights [========>               ]  50.3/143.9 GiB  24626 MB/s
+[server] placed   cuda2 22.3GiB 6.1s
+[server] placed   n-gram table 59.0GiB 16.4s
+[server] placed   ram 34.6GiB 22.8s
+[server] loading model weights [=======================>] 143.1/143.9 GiB  4982 MB/s
+[server] loaded   143.9GiB 30.1s  cuda0=6.6GiB cuda1=21.3GiB cuda2=22.4GiB ram=34.6GiB n-gram table=59.0GiB
+[server] slots    slots 8 × up to 131072 ctx, others queue
+[server] weights  loaded, ctx=131072 images=off
+[server] live | s1 tg=39/600 61.4t/s | total 61t/s
+[server] live | s1 tg=170/600 65.2t/s | total 65t/s
+[server] live | s1 tg=303/600 65.7t/s | total 66t/s
+[server] live | s1 tg=426/600 61.2t/s | total 61t/s
+[server] live | s1 tg=564/600 68.1t/s | total 68t/s
+[server] s1 done  pp=65/0c 0.3s  tg=600 66.0t/s acc=41% dl=1.2  ttft=0.4s  end=length  hit=89.2%  pcie=65.1%
+[server] live | s2 tg=116/600 68.2t/s | total 68t/s
+[server] live | s2 tg=249/600 66.3t/s | total 66t/s
+[server] live | s2 tg=380/600 64.7t/s | total 65t/s
+[server] live | s2 tg=515/600 66.9t/s | total 67t/s
+[server] s2 done  pp=65/0c 0.3s  tg=600 67.4t/s acc=50% dl=1.2  ttft=0.3s  end=length  hit=93.5%  pcie=66.5%
+[server] live | s1 tg=44/600 63.4t/s | total 63t/s
+[server] live | s3 tg=182/600 68.2t/s | total 68t/s
+[server] live | s3 tg=316/600 66.6t/s | total 67t/s
+[server] live | s3 tg=441/600 62.0t/s | total 62t/s
+[server] live | s3 tg=586/600 71.9t/s | total 72t/s
+[server] s3 done  pp=65/0c 0.3s  tg=600 67.0t/s acc=51% dl=1.1  ttft=0.3s  end=length  hit=94.4%  pcie=66.9%
+12-26 11:37:16 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.28 GiB lent (1783 MiB free)
+12-26 11:37:16 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.28 GiB lent (1783 MiB free)
+[server] live | s4 tg=112/400 67.2t/s | total 67t/s
+[server] live | s4 tg=243/400 64.2t/s | total 64t/s
+[server] live | s4 tg=376/400 66.0t/s | total 66t/s
+[server] s4 done  pp=65/0c 0.3s  tg=400 65.5t/s acc=55% dl=1.1  ttft=0.4s  end=length  hit=94.8%  pcie=66.4%
+12-26 11:37:23 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.28 GiB lent (1779 MiB free)
+12-26 11:37:23 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.28 GiB lent (1779 MiB free)
+12-26 11:37:23 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.28 GiB lent (1779 MiB free)
+12-26 11:37:23 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.28 GiB lent (1779 MiB free)
+12-26 11:37:23 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.28 GiB lent (1697 MiB free)
+12-26 11:37:23 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.28 GiB lent (1611 MiB free)
+[server] live | s5 tg=52/400 37.2t/s | s6 tg=52/400 37.2t/s | s7 tg=51/400 37.2t/s | s8 tg=52/400 37.2t/s | total 149t/s
+[server] live | s5 tg=127/400 36.9t/s | s6 tg=127/400 36.9t/s | s7 tg=127/400 36.9t/s | s8 tg=127/400 36.9t/s | total 148t/s
+[server] live | s5 tg=199/400 35.4t/s | s6 tg=198/400 35.4t/s | s7 tg=198/400 35.4t/s | s8 tg=199/400 35.4t/s | total 142t/s
+[server] live | s5 tg=271/400 35.1t/s | s6 tg=270/400 35.1t/s | s7 tg=271/400 35.1t/s | s8 tg=271/400 35.1t/s | total 140t/s
+12-26 11:37:31 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.28 GiB lent (1689 MiB free)
+[server] live | s5 tg=340/400 33.9t/s | s6 tg=340/400 33.9t/s | s7 tg=339/400 33.9t/s | s8 tg=340/400 33.9t/s | total 136t/s
+[server] s5 done  pp=65/64c 0.0s  tg=400 33.6t/s  ttft=0.7s  end=length  hit=95.5%  pcie=67.7%
+[server] s8 done  pp=65/0c 0.3s  tg=400 35.3t/s  ttft=0.6s  end=length  hit=95.5%  pcie=67.7%
+[server] s7 done  pp=65/0c 0.3s  tg=400 34.4t/s  ttft=0.7s  end=length  hit=95.5%  pcie=67.7%
+[server] s6 done  pp=65/64c 0.0s  tg=400 33.6t/s  ttft=0.7s  end=length  hit=95.5%  pcie=67.7%
+12-26 11:37:34 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.28 GiB lent (1607 MiB free)
+12-26 11:37:34 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.53 GiB lent (1781 MiB free)
+12-26 11:37:34 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.53 GiB lent (1781 MiB free)
+12-26 11:37:35 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.53 GiB lent (1699 MiB free)
+12-26 11:37:35 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.53 GiB lent (1699 MiB free)
+12-26 11:37:35 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.53 GiB lent (1699 MiB free)
+12-26 11:37:35 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.53 GiB lent (1699 MiB free)
+12-26 11:37:35 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.53 GiB lent (1699 MiB free)
+12-26 11:37:35 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.53 GiB lent (1699 MiB free)
+[server] live | s1 tg=10/400 9.4t/s | s2 tg=9/400 | s3 tg=9/400 | s4 tg=9/400 | s5 tg=9/400 | s6 tg=10/400 | s7 tg=9/400 | s8 tg=9/400 | total --
+[server] live | s1 tg=60/400 24.7t/s | s2 tg=59/400 24.7t/s | s3 tg=59/400 24.7t/s | s4 tg=59/400 24.7t/s | s5 tg=59/400 24.7t/s | s6 tg=59/400 24.7t/s | s7 tg=59/400 24.7t/s | s8 tg=60/400 24.7t/s | total 197t/s
+[server] live | s1 tg=110/400 24.6t/s | s2 tg=109/400 24.7t/s | s3 tg=109/400 24.6t/s | s4 tg=109/400 24.7t/s | s5 tg=109/400 24.7t/s | s6 tg=109/400 24.6t/s | s7 tg=109/400 24.7t/s | s8 tg=110/400 24.7t/s | total 197t/s
+[server] live | s1 tg=159/400 23.8t/s | s2 tg=158/400 23.8t/s | s3 tg=158/400 23.8t/s | s4 tg=158/400 23.8t/s | s5 tg=158/400 23.8t/s | s6 tg=158/400 23.8t/s | s7 tg=158/400 23.8t/s | s8 tg=159/400 23.8t/s | total 191t/s
+[server] live | s1 tg=207/400 23.8t/s | s2 tg=206/400 23.8t/s | s3 tg=206/400 23.8t/s | s4 tg=206/400 23.8t/s | s5 tg=206/400 23.8t/s | s6 tg=206/400 23.8t/s | s7 tg=206/400 23.8t/s | s8 tg=207/400 23.8t/s | total 190t/s
+[server] live | s1 tg=254/400 22.8t/s | s2 tg=253/400 22.8t/s | s3 tg=253/400 22.8t/s | s4 tg=253/400 22.8t/s | s5 tg=253/400 22.8t/s | s6 tg=253/400 22.8t/s | s7 tg=253/400 22.8t/s | s8 tg=254/400 22.8t/s | total 183t/s
+[server] live | s1 tg=300/400 22.6t/s | s2 tg=300/400 22.6t/s | s3 tg=299/400 22.6t/s | s4 tg=299/400 22.6t/s | s5 tg=299/400 22.6t/s | s6 tg=299/400 22.6t/s | s7 tg=299/400 22.6t/s | s8 tg=299/400 22.6t/s | total 181t/s
+[server] live | s1 tg=346/400 22.4t/s | s2 tg=345/400 22.4t/s | s3 tg=345/400 22.4t/s | s4 tg=345/400 22.4t/s | s5 tg=345/400 22.4t/s | s6 tg=345/400 22.4t/s | s7 tg=345/400 22.4t/s | s8 tg=346/400 22.4t/s | total 179t/s
+[server] live | s1 tg=393/400 22.4t/s | s2 tg=391/400 22.4t/s | s3 tg=391/400 22.4t/s | s4 tg=391/400 22.4t/s | s5 tg=391/400 22.4t/s | s6 tg=391/400 22.4t/s | s7 tg=391/400 22.4t/s | s8 tg=391/400 22.4t/s | total 179t/s
+[server] s1 done  pp=65/64c 0.0s  tg=400 22.7t/s  ttft=0.0s  end=length  hit=94.3%  pcie=68.6%
+[server] s8 done  pp=65/64c 0.0s  tg=400 23.4t/s  ttft=0.7s  end=length  hit=94.4%  pcie=68.6%
+[server] s2 done  pp=65/0c 0.3s  tg=400 23.0t/s  ttft=0.7s  end=length  hit=94.4%  pcie=68.6%
+[server] s6 done  pp=65/64c 0.0s  tg=400 23.4t/s  ttft=0.7s  end=length  hit=94.4%  pcie=68.6%
+[server] s4 done  pp=65/64c 0.0s  tg=400 23.4t/s  ttft=0.7s  end=length  hit=94.4%  pcie=68.6%
+[server] s3 done  pp=65/0c 0.3s  tg=400 23.4t/s  ttft=0.7s  end=length  hit=94.4%  pcie=68.6%
+... [truncated middle] ...
+12-26 11:37:35 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.53 GiB lent (1699 MiB free)
+12-26 11:37:35 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.53 GiB lent (1699 MiB free)
+12-26 11:37:35 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.53 GiB lent (1699 MiB free)
+12-26 11:37:35 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.53 GiB lent (1699 MiB free)
+12-26 11:37:35 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.53 GiB lent (1699 MiB free)
+12-26 11:37:35 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 0.53 GiB lent (1699 MiB free)
+[server] live | s1 tg=10/400 9.4t/s | s2 tg=9/400 | s3 tg=9/400 | s4 tg=9/400 | s5 tg=9/400 | s6 tg=10/400 | s7 tg=9/400 | s8 tg=9/400 | total --
+[server] live | s1 tg=60/400 24.7t/s | s2 tg=59/400 24.7t/s | s3 tg=59/400 24.7t/s | s4 tg=59/400 24.7t/s | s5 tg=59/400 24.7t/s | s6 tg=59/400 24.7t/s | s7 tg=59/400 24.7t/s | s8 tg=60/400 24.7t/s | total 197t/s
+[server] live | s1 tg=110/400 24.6t/s | s2 tg=109/400 24.7t/s | s3 tg=109/400 24.6t/s | s4 tg=109/400 24.7t/s | s5 tg=109/400 24.7t/s | s6 tg=109/400 24.6t/s | s7 tg=109/400 24.7t/s | s8 tg=110/400 24.7t/s | total 197t/s
+[server] live | s1 tg=159/400 23.8t/s | s2 tg=158/400 23.8t/s | s3 tg=158/400 23.8t/s | s4 tg=158/400 23.8t/s | s5 tg=158/400 23.8t/s | s6 tg=158/400 23.8t/s | s7 tg=158/400 23.8t/s | s8 tg=159/400 23.8t/s | total 191t/s
+[server] live | s1 tg=207/400 23.8t/s | s2 tg=206/400 23.8t/s | s3 tg=206/400 23.8t/s | s4 tg=206/400 23.8t/s | s5 tg=206/400 23.8t/s | s6 tg=206/400 23.8t/s | s7 tg=206/400 23.8t/s | s8 tg=207/400 23.8t/s | total 190t/s
+[server] live | s1 tg=254/400 22.8t/s | s2 tg=253/400 22.8t/s | s3 tg=253/400 22.8t/s | s4 tg=253/400 22.8t/s | s5 tg=253/400 22.8t/s | s6 tg=253/400 22.8t/s | s7 tg=253/400 22.8t/s | s8 tg=254/400 22.8t/s | total 183t/s
+[server] live | s1 tg=300/400 22.6t/s | s2 tg=300/400 22.6t/s | s3 tg=299/400 22.6t/s | s4 tg=299/400 22.6t/s | s5 tg=299/400 22.6t/s | s6 tg=299/400 22.6t/s | s7 tg=299/400 22.6t/s | s8 tg=299/400 22.6t/s | total 181t/s
+[server] live | s1 tg=346/400 22.4t/s | s2 tg=345/400 22.4t/s | s3 tg=345/400 22.4t/s | s4 tg=345/400 22.4t/s | s5 tg=345/400 22.4t/s | s6 tg=345/400 22.4t/s | s7 tg=345/400 22.4t/s | s8 tg=346/400 22.4t/s | total 179t/s
+[server] live | s1 tg=393/400 22.4t/s | s2 tg=391/400 22.4t/s | s3 tg=391/400 22.4t/s | s4 tg=391/400 22.4t/s | s5 tg=391/400 22.4t/s | s6 tg=391/400 22.4t/s | s7 tg=391/400 22.4t/s | s8 tg=391/400 22.4t/s | total 179t/s
+[server] s1 done  pp=65/64c 0.0s  tg=400 22.7t/s  ttft=0.0s  end=length  hit=94.3%  pcie=68.6%
+[server] s8 done  pp=65/64c 0.0s  tg=400 23.4t/s  ttft=0.7s  end=length  hit=94.4%  pcie=68.6%
+[server] s2 done  pp=65/0c 0.3s  tg=400 23.0t/s  ttft=0.7s  end=length  hit=94.4%  pcie=68.6%
+[server] s6 done  pp=65/64c 0.0s  tg=400 23.4t/s  ttft=0.7s  end=length  hit=94.4%  pcie=68.6%
+[server] s4 done  pp=65/64c 0.0s  tg=400 23.4t/s  ttft=0.7s  end=length  hit=94.4%  pcie=68.6%
+[server] s3 done  pp=65/0c 0.3s  tg=400 23.4t/s  ttft=0.7s  end=length  hit=94.4%  pcie=68.6%
+[server] s7 done  pp=65/64c 0.0s  tg=400 23.4t/s  ttft=0.7s  end=length  hit=94.4%  pcie=68.6%
+[server] s5 done  pp=65/64c 0.0s  tg=400 23.4t/s  ttft=0.7s  end=length  hit=94.4%  pcie=68.6%
+12-26 11:37:52 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 1.03 GiB lent (1563 MiB free)
+12-26 11:37:52 basalt hy4flash: warning: VRAM expert tier takes back 0.00 of its 1.03 GiB lent (1563 MiB free)
+[server] s1 read  pp=9362/81804 1854t/s 5s
+[server] s1 read  pp=20284/81804 1970t/s 10s
+[server] s1 read  pp=31207/81804 2011t/s 16s
+[server] s1 read  pp=42130/81804 2024t/s 21s
+[server] s1 read  pp=53052/81804 2014t/s 26s
+[server] s1 read  pp=63975/81804 2019t/s 32s
+[server] s1 read  pp=74831/81804 2014t/s 37s
+12-26 11:38:34 basalt hy4flash: warning: VRAM expert tier takes back 79 of its 89 slots per layer (14433 MiB free)
+[server] live | s1 tg=1/300 | total --
+12-26 11:38:35 basalt hy4flash: warning: VRAM expert tier takes back 83 of its 89 slots per layer (15007 MiB free)
+[server] live | s1 tg=110/300 55.3t/s | total 55t/s
+[server] live | s1 tg=246/300 67.8t/s | total 68t/s
+[server] s1 done  pp=81804/0c 41.6s 1966t/s  tg=300 61.7t/s acc=45% dl=1.2  ttft=42.6s  end=length  hit=86.2%  pcie=63.1%
+[server] stopping (Ctrl+C again to force)
+[server] stopped

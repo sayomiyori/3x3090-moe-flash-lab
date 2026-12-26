@@ -1,0 +1,4 @@
+basalt_ram_off прогон 1: 66.0 tok/s (600 ток. за 9.5с)
+basalt_ram_off прогон 2: 67.6 tok/s (600 ток. за 9.2с)
+basalt_ram_off прогон 3: 67.3 tok/s (600 ток. за 9.2с)
+ИТОГ basalt_ram_off: средний декод 66.9 tok/s (мин 66.0 / макс 67.6)

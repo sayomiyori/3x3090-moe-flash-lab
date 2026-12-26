@@ -1,0 +1,121 @@
+Project Maya v1.2.40 - NemoChonk Nano 95B-A7B, Qwen4-35B-A3B, GLM-5.3-Flash, DeepSeek-V4.1-Flash-1214 and -1017, MiniMax-M3.1-Flash, Hy4-Flash, Inkling 2 or Ling-3.2-air on your own GPU(s).
+
+  ----------------------------------------------------------------------------------------------------
+  Starting hy4.1-flash (config.json).
+  Dashboard:        http://127.0.0.1:18092/
+  API (OpenAI):     http://127.0.0.1:18092/v1        (any model name; the API key: any)
+  API (Anthropic):  http://127.0.0.1:18092/v1/messages
+  Loading takes a minute or a few: the engine places what must sit in VRAM and as many of the most-routed
+  experts as fit beside it; the others are computed on the CPU from the model file (RAM as the page cache),
+  the n-gram table is read from the SSD - the first answers are the slowest.
+  The first start on this PC measures it once before it is ready (where part of the model runs on the CPU:
+  its CPU lane and prompt route - about one minute more); later starts skip that.
+  Ctrl+C (or closing this terminal) stops it. Engine log: <models>/weights/hy41-dec25/results/maya_m_ls3_p8_rq4/engine.log
+  ----------------------------------------------------------------------------------------------------
+10:34:32 [maya] this server's lines go to <models>/weights/hy41-dec25/results/maya_m_ls3_p8_rq4/engine.log too
+10:34:33 [maya] sampling defaults from the config: temperature=0.6, top_p=0.95, top_k=20, min_p=0.0
+loading the model (the first start takes a minute or two) ...
+10:34:33 [maya] layer split across GPUs [0, 1, 2] (auto)
+10:34:33 [maya] starting the engine: reading the model's weights ...
+10:34:52 [maya] the first start on this PC measures it once before it is ready: the CPU lane's 4-bit copies and the prompt route, roughly one minute; the next starts skip this
+10:35:12 [maya] still starting (40 s) - please wait ...
+10:35:32 [maya] still starting (60 s) - please wait ...
+10:35:52 [maya] still starting (80 s) - please wait ...
+10:36:12 [maya] still starting (100 s) - please wait ...
+10:36:26 [maya] INFO prompt chunk: 4096 tokens (auto: the largest of 4096 / 2048 / 1024 this VRAM holds beside the model, its cache and the pictures; --chunk N sets one)
+10:36:26 [maya] INFO the latent cache in rq4 rows (400 B) (--kv rq4)
+10:36:26 [maya] INFO Engram: 4 layers, the table read from the disk a row at a time; row LRU 4096.0 MB (40139880 rows); norm eps 1.1920929e-07; row scales on
+10:36:26 [maya] INFO the DFly2 drafter runs with the layers it reads (25,29,33,37,41) and the head on one GPU (here: layer 25 on GPU 1, the head on GPU 0): decoding without drafts
+10:36:26 [maya] INFO CPU lane: 12054 of 20992 routed experts in VRAM (57%), the rest on 32 CPU threads from the model's file
+10:36:26 [maya] INFO HY4_HOT: the experts in VRAM follow the answers' routing (placed by their order, no scores yet), moved between requests only - an answer runs on one placement; learned by this start, kept in <models>/maya-v1.2.40/data/hy4-expert-hot-maya-m.bin for the next ones
+10:36:26 [maya] INFO prompt route: measured on this PC while prompts are read (a chunk's experts outside VRAM streamed to the GPU or on the CPU lane, in turns, until the times settle), then remembered in <models>/maya-v1.2.40/data/hy4-prompt-route.txt
+10:36:26 [maya] INFO hand-offs between GPUs: CUDA0 -> CUDA1 peer copy (tested), CUDA1 -> CUDA2 peer copy (tested), CUDA2 -> CUDA0 driver copy (tested)
+10:36:26 [maya] INFO maya-hy4: Hy4-flash, 42 layers, 512 experts (16 a token), context 131072, 59.3 GB of VRAM over 3 GPUs, loaded in 8.8 s
+10:36:26 [maya] INFO layers by GPU: GPU0:0-12 GPU1:13-26 GPU2:27-41
+10:36:26 [maya] INFO warmed up in 10.4 s (a prompt chunk, a token window, a draft)
+10:36:26 [maya] INFO measured this PC once in 94 s, before the first answer (the copies 0 s, the route 94 s; 0 s of it waiting for the lane's builder / placer): the prompt route not settled (the prompts go on timing it)
+10:36:26 [maya] the engine's places: 1 -> 8 (0 in use)
+10:36:26 [maya] 8 conversations at once (--parallel)
+10:36:26 [maya] thinking level when a request names none: high
+10:36:26 [maya] thinking budget: 32768 tokens (then the answer)
+10:36:26 [maya] model management: on (/models/load, /models/unload, /models/sse)
+ready: http://127.0.0.1:18092/v1  (OpenAI: /v1/chat/completions, /v1/responses, Anthropic: /v1/messages, context 131072 tokens)
+       open http://127.0.0.1:18092/ in a browser to chat; close this window to stop the model
+10:36:30 [maya] answering: 19 of max 600 tokens, 41.5 tok/s, 1 s
+10:36:31 [maya] answering: 59 of max 600 tokens, 40.3 tok/s, 2 s
+10:36:33 [maya] answering: 96 of max 600 tokens, 35.9 tok/s, 3 s
+10:36:34 [maya] answering: 143 of max 600 tokens, 38.8 tok/s, 4 s
+10:36:35 [maya] answering: 179 of max 600 tokens, 37.1 tok/s, 5 s
+10:36:36 [maya] answering: 233 of max 600 tokens, 39.8 tok/s, 6 s
+10:36:37 [maya] answering: 271 of max 600 tokens, 39.5 tok/s, 7 s
+10:36:38 [maya] answering: 316 of max 600 tokens, 40.1 tok/s, 8 s
+10:36:39 [maya] answering: 354 of max 600 tokens, 39.9 tok/s, 9 s
+10:36:40 [maya] answering: 395 of max 600 tokens, 39.9 tok/s, 10 s
+10:36:41 [maya] answering: 434 of max 600 tokens, 39.8 tok/s, 11 s
+10:36:42 [maya] answering: 476 of max 600 tokens, 39.8 tok/s, 13 s
+10:36:43 [maya] answering: 518 of max 600 tokens, 39.7 tok/s, 14 s
+10:36:44 [maya] answering: 561 of max 600 tokens, 39.8 tok/s, 15 s
+10:36:45 [maya] done: 600 tokens in 16 s (40.0 tok/s) (length, cancel=False), expert cache 58.0% hit
+10:36:46 [maya] answering: 19 of max 600 tokens, 42.4 tok/s, 1 s
+10:36:47 [maya] answering: 60 of max 600 tokens, 41.3 tok/s, 2 s
+10:36:48 [maya] answering: 93 of max 600 tokens, 36.4 tok/s, 3 s
+10:36:49 [maya] answering: 141 of max 600 tokens, 39.5 tok/s, 4 s
+10:36:50 [maya] answering: 176 of max 600 tokens, 37.6 tok/s, 5 s
+10:36:51 [maya] answering: 230 of max 600 tokens, 40.4 tok/s, 6 s
+10:36:52 [maya] answering: 271 of max 600 tokens, 40.5 tok/s, 7 s
+10:36:53 [maya] answering: 313 of max 600 tokens, 40.5 tok/s, 8 s
+10:36:54 [maya] answering: 354 of max 600 tokens, 40.5 tok/s, 9 s
+10:36:55 [maya] answering: 394 of max 600 tokens, 40.4 tok/s, 10 s
+10:36:56 [maya] answering: 436 of max 600 tokens, 40.4 tok/s, 11 s
+10:36:57 [maya] answering: 477 of max 600 tokens, 40.4 tok/s, 12 s
+10:36:58 [maya] answering: 518 of max 600 tokens, 40.3 tok/s, 13 s
+10:36:59 [maya] answering: 561 of max 600 tokens, 40.3 tok/s, 14 s
+10:37:00 [maya] done: 600 tokens in 15 s (40.5 tok/s) (length, cancel=False), expert cache 58.0% hit
+10:37:01 [maya] answering: 30 of max 600 tokens, 41.5 tok/s, 1 s
+10:37:02 [maya] answering: 69 of max 600 tokens, 39.4 tok/s, 2 s
+10:37:03 [maya] answering: 107 of max 600 tokens, 38.8 tok/s, 3 s
+10:37:04 [maya] answering: 148 of max 600 tokens, 39.2 tok/s, 4 s
+10:37:05 [maya] answering: 191 of max 600 tokens, 40.0 tok/s, 5 s
+10:37:06 [maya] answering: 230 of max 600 tokens, 39.7 tok/s, 6 s
+10:37:07 [maya] answering: 269 of max 600 tokens, 39.6 tok/s, 7 s
+... [truncated middle] ...
+10:39:37 [maya] answering: 372 of max 400 tokens, 4.3 tok/s, 87 s
+10:39:37 [maya] answering: 372 of max 400 tokens, 4.3 tok/s, 87 s
+10:39:37 [maya] answering: 372 of max 400 tokens, 4.3 tok/s, 87 s
+10:39:37 [maya] answering: 372 of max 400 tokens, 4.4 tok/s, 87 s
+10:39:37 [maya] answering: 372 of max 400 tokens, 4.4 tok/s, 87 s
+10:39:37 [maya] answering: 372 of max 400 tokens, 4.4 tok/s, 87 s
+10:39:38 [maya] answering: 380 of max 400 tokens, 4.3 tok/s, 89 s
+10:39:39 [maya] answering: 380 of max 400 tokens, 4.3 tok/s, 89 s
+10:39:39 [maya] answering: 380 of max 400 tokens, 4.3 tok/s, 89 s
+10:39:39 [maya] answering: 380 of max 400 tokens, 4.3 tok/s, 89 s
+10:39:39 [maya] answering: 380 of max 400 tokens, 4.3 tok/s, 89 s
+10:39:39 [maya] answering: 380 of max 400 tokens, 4.4 tok/s, 89 s
+10:39:39 [maya] answering: 380 of max 400 tokens, 4.4 tok/s, 89 s
+10:39:39 [maya] answering: 380 of max 400 tokens, 4.4 tok/s, 89 s
+10:39:40 [maya] answering: 384 of max 400 tokens, 4.3 tok/s, 90 s
+10:39:41 [maya] answering: 384 of max 400 tokens, 4.3 tok/s, 91 s
+10:39:41 [maya] answering: 384 of max 400 tokens, 4.3 tok/s, 91 s
+10:39:41 [maya] answering: 384 of max 400 tokens, 4.3 tok/s, 91 s
+10:39:41 [maya] answering: 384 of max 400 tokens, 4.3 tok/s, 91 s
+10:39:41 [maya] answering: 384 of max 400 tokens, 4.3 tok/s, 91 s
+10:39:41 [maya] answering: 384 of max 400 tokens, 4.3 tok/s, 91 s
+10:39:41 [maya] answering: 384 of max 400 tokens, 4.3 tok/s, 91 s
+10:39:41 [maya] answering: 394 of max 400 tokens, 4.3 tok/s, 92 s
+10:39:42 [maya] done: 400 tokens in 92 s (4.4 tok/s) (length, cancel=False), expert cache 58.1% hit
+10:39:42 [maya] answering: 397 of max 400 tokens, 4.3 tok/s, 92 s
+10:39:42 [maya] answering: 397 of max 400 tokens, 4.3 tok/s, 92 s
+10:39:42 [maya] answering: 397 of max 400 tokens, 4.4 tok/s, 92 s[maya] answering: 397 of max 400 tokens, 4.4 tok/s, 92 s
+10:39:42 [maya] done: 400 tokens in 92 s (4.4 tok/s) (length, cancel=False), expert cache 58.1% hit
+
+10:39:42 [maya] answering: 397 of max 400 tokens, 4.4 tok/s, 92 s
+10:39:42 [maya] answering: 397 of max 400 tokens, 4.4 tok/s, 92 s[maya] answering: 397 of max 400 tokens, 4.4 tok/s, 92 s
+
+10:39:42 [maya] done: 400 tokens in 92 s (4.4 tok/s) (length, cancel=False), expert cache 58.1% hit
+10:39:42 [maya] done: 400 tokens in 92 s (4.4 tok/s) (length, cancel=False), expert cache 58.1% hit
+10:39:42 [maya] done: 400 tokens in 92 s (4.4 tok/s) (length, cancel=False), expert cache 58.1% hit
+10:39:42 [maya] done: 400 tokens in 92 s (4.4 tok/s) (length, cancel=False), expert cache 58.1% hit
+10:39:42 [maya] done: 400 tokens in 92 s (4.5 tok/s) (length, cancel=False), expert cache 58.1% hit
+10:39:42 [maya] done: 400 tokens in 92 s (4.4 tok/s) (length, cancel=False), expert cache 58.1% hit
+10:39:42 [maya] stopping (SIGTERM): the engine ends
+10:39:43 [maya] the GPU readings' NVML reader stopped (its pipe broke ([Errno 32] Broken pipe): it had ended, killed by SIGTERM); starting it again

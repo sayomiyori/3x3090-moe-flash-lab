@@ -1,0 +1,96 @@
+smoke    PASS   6828.2 tok/s  ttft 7360.6 ms  
+ru       PASS    529.6 tok/s  ttft 5095.4 ms  
+math     PASS   4022.3 tok/s  ttft 4145.8 ms  
+json     PASS    548.4 tok/s  ttft 7783.2 ms  
+code     FAIL    938.7 tok/s  ttft 14066.7 ms  SyntaxError: unterminated string literal (detected at line 3)
+tool     FAIL     34.6 tok/s  ttft    0.0 ms  не JSON
+catalog  FAIL     34.2 tok/s  ttft    0.0 ms  ответ: 
+{
+ "label": "<models>/weights/hy41-dec25/results/xylo_llama_b13683/panel_off.json",
+ "model": "hy4.1-flash",
+ "base": "http://127.0.0.1:18092",
+ "results": [
+  {
+   "id": "smoke",
+   "title": "Отклик",
+   "ok": true,
+   "detail": "",
+   "answer": "Да",
+   "tokens": 216,
+   "ttft_ms": 7360.6,
+   "wall_s": 7.39,
+   "gen_tps": 6828.18
+  },
+  {
+   "id": "ru",
+   "title": "Русский список",
+   "ok": true,
+   "detail": "",
+   "answer": "Париж\nБерлин\nРим",
+   "tokens": 166,
+   "ttft_ms": 5095.4,
+   "wall_s": 5.41,
+   "gen_tps": 529.64
+  },
+  {
+   "id": "math",
+   "title": "Арифметика",
+   "ok": true,
+   "detail": "",
+   "answer": "391",
+   "tokens": 127,
+   "ttft_ms": 4145.8,
+   "wall_s": 4.18,
+   "gen_tps": 4022.33
+  },
+  {
+   "id": "json",
+   "title": "Строгий JSON",
+   "ok": true,
+   "detail": "",
+   "answer": "{\"city\":\"Москва\",\"population_million\":13.1}",
+   "tokens": 257,
+   "ttft_ms": 7783.2,
+   "wall_s": 8.25,
+   "gen_tps": 548.4
+  },
+  {
+   "id": "code",
+   "title": "Код",
+   "ok": false,
+   "detail": "SyntaxError: unterminated string literal (detected at line 3)",
+   "answer": "def fib(n):\n    if n < 0:\n        raise ValueError(\"n must be non",
+   "tokens": 500,
+   "ttft_ms": 14066.7,
+   "wall_s": 14.6,
+   "gen_tps": 938.68
+  },
+  {
+   "id": "tool",
+   "title": "Tool-call",
+   "ok": false,
+   "detail": "не JSON",
+   "answer": "",
+   "tokens": 500,
+   "ttft_ms": 0,
+   "wall_s": 14.46,
+   "gen_tps": 34.58
+  },
+  {
+   "id": "catalog",
+   "title": "Неизвестный остаток",
+   "ok": false,
+   "detail": "ответ: ",
+   "answer": "",
+   "tokens": 500,
+   "ttft_ms": 0,
+   "wall_s": 14.64,
+   "gen_tps": 34.16
+  }
+ ],
+ "summary": {
+  "passed": 4,
+  "total": 7,
+  "wall_s": 68.93
+ }
+}

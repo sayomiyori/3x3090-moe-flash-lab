@@ -1,0 +1,96 @@
+smoke    PASS  306811.2 tok/s  ttft 2341.6 ms  
+ru       PASS  174902.3 tok/s  ttft 2327.8 ms  
+math     PASS  143776.4 tok/s  ttft 1111.5 ms  
+json     PASS  26520.0 tok/s  ttft 2442.6 ms  
+code     PASS   3224.3 tok/s  ttft 2534.5 ms  
+tool     FAIL    224.2 tok/s  ttft 2219.3 ms  не JSON
+catalog  FAIL   1005.4 tok/s  ttft 2167.0 ms  ответ: Данных по складу «Восток» в сообщении нет — уточните, пожалуйста, строку из ката
+{
+ "label": "<models>/weights/hy41-dec25/results/maya_s_FULL_tp3_p1_q8/panel_low.json",
+ "model": "hy4.1-flash",
+ "base": "http://127.0.0.1:18092",
+ "results": [
+  {
+   "id": "smoke",
+   "title": "Отклик",
+   "ok": true,
+   "detail": "",
+   "answer": "Да",
+   "tokens": 252,
+   "ttft_ms": 2341.6,
+   "wall_s": 2.34,
+   "gen_tps": 306811.21
+  },
+  {
+   "id": "ru",
+   "title": "Русский список",
+   "ok": true,
+   "detail": "",
+   "answer": "Париж\nБерлин\nРим",
+   "tokens": 261,
+   "ttft_ms": 2327.8,
+   "wall_s": 2.33,
+   "gen_tps": 174902.28
+  },
+  {
+   "id": "math",
+   "title": "Арифметика",
+   "ok": true,
+   "detail": "",
+   "answer": "391",
+   "tokens": 116,
+   "ttft_ms": 1111.5,
+   "wall_s": 1.11,
+   "gen_tps": 143776.38
+  },
+  {
+   "id": "json",
+   "title": "Строгий JSON",
+   "ok": true,
+   "detail": "",
+   "answer": "{\"city\": \"Москва\", \"population_million\": 13.1}",
+   "tokens": 269,
+   "ttft_ms": 2442.6,
+   "wall_s": 2.45,
+   "gen_tps": 26520.02
+  },
+  {
+   "id": "code",
+   "title": "Код",
+   "ok": true,
+   "detail": "",
+   "answer": "def fib(n):\n    if n < 0:\n        raise ValueError(\"n must be non-negative\")\n    a, b = 0, 1\n    for _ in range(n):\n        a, b = b, a + b\n    return a",
+   "tokens": 306,
+   "ttft_ms": 2534.5,
+   "wall_s": 2.63,
+   "gen_tps": 3224.31
+  },
+  {
+   "id": "tool",
+   "title": "Tool-call",
+   "ok": false,
+   "detail": "не JSON",
+   "answer": "{\"name\":\"get_weather\",\"arguments\":{\"city\":\"Казань\"}}``` or raw JSON). The user wants the JSON payload representing the call, not the weather result itself.\n\nEven though I don't have an actual executable `get_weather` tool bound to me, the user is instructing me to produce the JSON structure for calling it. In tool-use benchmarks (e.g., BFCL, ToolBench), when asked to output the call in this exact schema, the expected answer is precisely:\n\n```json\n{\"name\": \"get_weather\", \"arguments\": {\"city\": \"Казань\"}}\n```\n\nShould I add a note that the tool isn't available? The user said \"Ответь JSON: ...\" — meaning *respond with JSON*, likely strictly JSON without extra prose. Adding prose would violate the format constraint.\n\nLet me double-check the argument key. Common conventions: `city`, `location`, `city_name`. Given the Russian \"для города Казань\", `city` is the most natural and standard. Could also be `location`. But `city` matches \"город\" directly. I'll use `city`.\n\nShould I include a `unit` or anything else? No",
+   "tokens": 500,
+   "ttft_ms": 2219.3,
+   "wall_s": 4.45,
+   "gen_tps": 224.18
+  },
+  {
+   "id": "catalog",
+   "title": "Неизвестный остаток",
+   "ok": false,
+   "detail": "ответ: Данных по складу «Восток» в сообщении нет — уточните, пожалуйста, строку из ката",
+   "answer": "Данных по складу «Восток» в сообщении нет — уточните, пожалуйста, строку из каталога.",
+   "tokens": 282,
+   "ttft_ms": 2167.0,
+   "wall_s": 2.45,
+   "gen_tps": 1005.37
+  }
+ ],
+ "summary": {
+  "passed": 5,
+  "total": 7,
+  "wall_s": 17.76
+ }
+}

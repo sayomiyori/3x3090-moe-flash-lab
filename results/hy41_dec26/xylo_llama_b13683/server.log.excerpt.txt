@@ -1,0 +1,121 @@
+0.00.001.795 I srv  llama_server: initializing ...
+0.00.480.072 I cmn  common_param: common_params_print_info: verbosity = 3 (adjust with the `-lv N` CLI arg)
+0.00.513.081 W srv  server_setup: security: no API key is set and CORS allows all origins (see https://github.com/ggml-org/llama.cpp/pull/25655)
+0.00.517.060 I srv    load_model: loading model '<models>/weights/hy41-dec25/model/xylo-iq3xxs/Hy4.1-flash-IQ3_XXS-00001-of-00002.gguf'
+0.05.681.512 W load: special_eos_id is not in special_eog_ids - the tokenizer config may be incorrect
+0.05.726.544 W llama_model_loader: tensor overrides to CPU are used with mmap enabled - consider using --load-mode none for better performance
+0.14.124.041 W llama_context: hy_v4_flash needs a unified KV cache, the sequences share n_ctx
+0.14.326.360 I cmn          init: llama threadpool init, n_threads = 32
+0.14.588.484 I srv    load_model: initializing, n_slots = 8, n_ctx_slot = 131072, kv_unified = 'false'
+0.14.588.580 I srv    load_model: prompt sharing between slots is disabled: it needs --kv-unified
+0.14.602.610 I srv  server_run_i: model loaded
+0.14.602.897 I srv  server_on_li: listening on http://localhost:18092
+0.15.189.436 I slot       select: id  0 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+0.15.189.718 I slot launch_slot_: id  0 | task 0 | processing task, is_child = 0
+0.18.597.615 I slot print_timing: id  0 | task 0 | n_gen =    108, tg =  35.61 t/s, tg_3s =  35.94 t/s
+0.21.619.504 I slot print_timing: id  0 | task 0 | n_gen =    216, tg =  35.67 t/s, tg_3s =  35.74 t/s
+0.24.625.199 I slot print_timing: id  0 | task 0 | n_gen =    322, tg =  35.54 t/s, tg_3s =  35.27 t/s
+0.27.633.720 I slot print_timing: id  0 | task 0 | n_gen =    430, tg =  35.63 t/s, tg_3s =  35.90 t/s
+0.30.656.844 I slot print_timing: id  0 | task 0 | n_gen =    538, tg =  35.65 t/s, tg_3s =  35.72 t/s
+0.32.381.372 I slot print_timing: id  0 | task 0 | prompt eval time =     403.05 ms /    62 tokens (    6.50 ms per token,   153.83 tokens per second)
+0.32.381.378 I slot print_timing: id  0 | task 0 |        eval time =   16788.55 ms /   600 tokens (   28.03 ms per token,    35.68 tokens per second)
+0.32.381.379 I slot print_timing: id  0 | task 0 |       total time =   17191.60 ms /   662 tokens
+0.32.381.385 I slot print_timing: id  0 | task 0 |    graphs reused =          0
+0.32.381.386 I slot print_timing: id  0 | task 0 |   graph reallocs =          3    /     0        (same size) / (changed size)
+0.32.381.423 I slot      release: id  0 | task 0 | stop processing: n_tokens = 661, truncated = 0
+0.32.387.809 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 0.094
+0.32.399.774 I slot launch_slot_: id  0 | task 603 | processing task, is_child = 0
+0.35.502.504 I slot print_timing: id  0 | task 603 | n_gen =    111, tg =  36.34 t/s, tg_3s =  36.67 t/s
+0.38.519.060 I slot print_timing: id  0 | task 603 | n_gen =    220, tg =  36.24 t/s, tg_3s =  36.13 t/s
+0.41.568.419 I slot print_timing: id  0 | task 603 | n_gen =    328, tg =  35.96 t/s, tg_3s =  35.42 t/s
+0.44.577.502 I slot print_timing: id  0 | task 603 | n_gen =    434, tg =  35.78 t/s, tg_3s =  35.23 t/s
+0.47.597.952 I slot print_timing: id  0 | task 603 | n_gen =    542, tg =  35.78 t/s, tg_3s =  35.76 t/s
+0.49.215.033 I slot print_timing: id  0 | task 603 | prompt eval time =      75.86 ms /     5 tokens (   15.17 ms per token,    65.91 tokens per second)
+0.49.215.039 I slot print_timing: id  0 | task 603 |        eval time =   16739.37 ms /   600 tokens (   27.95 ms per token,    35.78 tokens per second)
+0.49.215.040 I slot print_timing: id  0 | task 603 |       total time =   16815.23 ms /   605 tokens
+0.49.215.041 I slot print_timing: id  0 | task 603 |    graphs reused =          0
+0.49.215.041 I slot print_timing: id  0 | task 603 |   graph reallocs =          6    /     0        (same size) / (changed size)
+0.49.215.062 I slot      release: id  0 | task 603 | stop processing: n_tokens = 661, truncated = 0
+0.49.220.507 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 0.094
+0.49.232.410 I slot launch_slot_: id  0 | task 1205 | processing task, is_child = 0
+0.52.315.667 I slot print_timing: id  0 | task 1205 | n_gen =    112, tg =  36.91 t/s, tg_3s =  37.25 t/s
+0.55.316.796 I slot print_timing: id  0 | task 1205 | n_gen =    226, tg =  37.45 t/s, tg_3s =  37.99 t/s
+0.58.318.584 I slot print_timing: id  0 | task 1205 | n_gen =    340, tg =  37.63 t/s, tg_3s =  37.98 t/s
+1.01.325.161 I slot print_timing: id  0 | task 1205 | n_gen =    454, tg =  37.70 t/s, tg_3s =  37.92 t/s
+1.04.340.310 I slot print_timing: id  0 | task 1205 | n_gen =    568, tg =  37.72 t/s, tg_3s =  37.81 t/s
+1.05.186.366 I slot print_timing: id  0 | task 1205 | prompt eval time =      76.25 ms /     5 tokens (   15.25 ms per token,    65.58 tokens per second)
+1.05.186.370 I slot print_timing: id  0 | task 1205 |        eval time =   15877.68 ms /   600 tokens (   26.51 ms per token,    37.73 tokens per second)
+1.05.186.371 I slot print_timing: id  0 | task 1205 |       total time =   15953.93 ms /   605 tokens
+1.05.186.372 I slot print_timing: id  0 | task 1205 |    graphs reused =          0
+1.05.186.372 I slot print_timing: id  0 | task 1205 |   graph reallocs =          9    /     0        (same size) / (changed size)
+1.05.186.391 I slot      release: id  0 | task 1205 | stop processing: n_tokens = 661, truncated = 0
+1.05.280.982 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+1.05.367.004 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 0.094
+1.05.367.594 I slot launch_slot_: id  0 | task 1807 | processing task, is_child = 0
+1.08.440.722 I slot print_timing: id  0 | task 1807 | n_gen =    115, tg =  37.99 t/s, tg_3s =  38.32 t/s
+1.11.465.691 I slot print_timing: id  0 | task 1807 | n_gen =    230, tg =  38.00 t/s, tg_3s =  38.02 t/s
+1.14.465.710 I slot print_timing: id  0 | task 1807 | n_gen =    344, tg =  38.00 t/s, tg_3s =  38.00 t/s
+1.15.939.223 I slot print_timing: id  0 | task 1807 | prompt eval time =      72.41 ms /     5 tokens (   14.48 ms per token,    69.05 tokens per second)
+1.15.939.227 I slot print_timing: id  0 | task 1807 |        eval time =   10499.20 ms /   400 tokens (   26.31 ms per token,    38.00 tokens per second)
+1.15.939.228 I slot print_timing: id  0 | task 1807 |       total time =   10571.60 ms /   405 tokens
+1.15.939.229 I slot print_timing: id  0 | task 1807 |    graphs reused =          0
+1.15.939.229 I slot print_timing: id  0 | task 1807 |   graph reallocs =         11    /     0        (same size) / (changed size)
+1.15.939.244 I slot      release: id  0 | task 1807 | stop processing: n_tokens = 461, truncated = 0
+1.15.945.305 I slot       select: id  0 | task -1 | selected slot by LCP similarity, f_sim_best = 1.000 (> 0.100 thold), f_keep = 0.134
+1.15.945.603 I slot launch_slot_: id  0 | task 2209 | processing task, is_child = 0
+1.15.975.035 I slot       select: id  1 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+1.15.975.112 I slot launch_slot_: id  1 | task 2211 | processing task, is_child = 0
+1.15.975.117 I slot       select: id  2 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+1.15.975.147 I slot launch_slot_: id  2 | task 2212 | processing task, is_child = 0
+1.15.975.148 I slot       select: id  3 | task -1 | selected slot by LRU, n_tokens = 0, t_last = -1
+1.15.975.185 I slot launch_slot_: id  3 | task 2213 | processing task, is_child = 0
+1.20.142.406 I slot print_timing: id  0 | task 2209 | n_gen =    100, tg =  24.34 t/s, tg_3s =  24.58 t/s
+1.20.221.554 I slot print_timing: id  1 | task 2211 | n_gen =    100, tg =  25.68 t/s, tg_3s =  25.94 t/s
+1.20.221.760 I slot print_timing: id  2 | task 2212 | n_gen =    100, tg =  25.69 t/s, tg_3s =  25.95 t/s
+1.20.221.965 I slot print_timing: id  3 | task 2213 | n_gen =    100, tg =  25.69 t/s, tg_3s =  25.95 t/s
+1.23.177.681 I slot print_timing: id  0 | task 2209 | n_gen =    176, tg =  24.64 t/s, tg_3s =  25.04 t/s
+1.23.257.967 I slot print_timing: id  1 | task 2211 | n_gen =    176, tg =  25.40 t/s, tg_3s =  25.03 t/s
+1.23.258.184 I slot print_timing: id  2 | task 2212 | n_gen =    176, tg =  25.40 t/s, tg_3s =  25.03 t/s
+1.23.258.390 I slot print_timing: id  3 | task 2213 | n_gen =    176, tg =  25.40 t/s, tg_3s =  25.03 t/s
+1.26.200.594 I slot print_timing: id  0 | task 2209 | n_gen =    251, tg =  24.69 t/s, tg_3s =  24.81 t/s
+... [truncated middle] ...
+27.10.817.204 I slot launch_slot_: id  0 | task 50408 | processing task, is_child = 0
+27.14.048.295 I slot print_timing: id  0 | task 50408 | n_gen =    104, tg =  34.22 t/s, tg_3s =  34.55 t/s
+27.17.071.028 I slot print_timing: id  0 | task 50408 | n_gen =    209, tg =  34.48 t/s, tg_3s =  34.74 t/s
+27.20.089.562 I slot print_timing: id  0 | task 50408 | n_gen =    317, tg =  34.91 t/s, tg_3s =  35.78 t/s
+27.23.106.130 I slot print_timing: id  0 | task 50408 | n_gen =    422, tg =  34.89 t/s, tg_3s =  34.81 t/s
+27.25.397.476 I slot print_timing: id  0 | task 50408 | prompt eval time =     219.48 ms /    49 tokens (    4.48 ms per token,   223.25 tokens per second)
+27.25.397.482 I slot print_timing: id  0 | task 50408 |        eval time =   14359.08 ms /   500 tokens (   28.78 ms per token,    34.75 tokens per second)
+27.25.397.483 I slot print_timing: id  0 | task 50408 |       total time =   14578.56 ms /   549 tokens
+27.25.397.484 I slot print_timing: id  0 | task 50408 |    graphs reused =          0
+27.25.397.485 I slot print_timing: id  0 | task 50408 |   graph reallocs =        350    /     0        (same size) / (changed size)
+27.25.397.507 I slot      release: id  0 | task 50408 | stop processing: n_tokens = 559, truncated = 0
+27.25.490.048 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.25.491.972 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.25.493.261 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.25.494.090 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.25.495.401 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.25.497.429 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.25.499.411 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.25.501.053 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.25.501.977 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.25.502.764 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.25.590.536 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.25.620.783 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.25.650.354 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.25.679.117 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.25.774.534 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.25.868.438 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.25.964.379 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.26.105.792 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.26.247.278 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.26.494.308 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.26.494.755 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.26.496.022 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.26.496.063 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.26.528.052 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.26.528.602 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.26.531.855 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.26.595.719 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.26.626.358 W srv    operator(): got exception: {"error":{"code":400,"message":"Unable to generate parser for this template. Automatic parser generation failed: \n------------\nWhile executing CallExpression at line 44, column 28 in source:\n... {%- else %}↵        {{- raise_exception('reasoning_effort error : ' + reasoning...\n                                           ^\nError: Jinja Exception: reasoning_effort error : low, should be no_think/high","type":"invalid_request_error"}}
+27.26.763.752 I srv    operator(): operator(): cleaning up before exit...

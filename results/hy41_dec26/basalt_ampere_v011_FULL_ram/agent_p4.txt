@@ -1,0 +1,22 @@
+PASS b1-inventory-paging    32.9s tools= 5 repairs=0 tok=687
+PASS a2-chunk-compress    74.0s tools= 4 repairs=0 tok=1768
+PASS a3-parse-duration    77.5s tools= 4 repairs=0 tok=1840
+PASS a1-merge-intervals    94.8s tools= 6 repairs=1 tok=2186
+PASS b3-ttl-cache    29.8s tools= 5 repairs=0 tok=577
+PASS c3-validators    79.0s tools= 7 repairs=0 tok=1997
+PASS c1-price-rename   118.7s tools= 8 repairs=0 tok=2948
+PASS c2-pagination   148.8s tools=13 repairs=1 tok=4479
+PASS b2-csv-quotes   236.1s tools=10 repairs=1 tok=7675
+{
+ "label": "basalt_ram-p4",
+ "parallel": 4,
+ "tasks": 9,
+ "passed": 9,
+ "success_rate": 1.0,
+ "wall_s": 269.0,
+ "total_completion_tokens": 24157,
+ "aggregate_tokens_per_s": 89.8,
+ "mean_e2e_s": 99.1,
+ "mean_repairs": 0.33,
+ "tool_calls": 62
+}

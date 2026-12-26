@@ -1,0 +1,17 @@
+Traceback (most recent call last):
+  File "<models>/weights/glimmer15/bench/humaneval_probe.py", line 276, in <module>
+    main()
+  File "<models>/weights/glimmer15/bench/humaneval_probe.py", line 243, in main
+    res = fut.result()
+          ^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/concurrent/futures/_base.py", line 401, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.12/concurrent/futures/thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<models>/weights/glimmer15/bench/humaneval_probe.py", line 147, in run_task
+    raise RuntimeError(str(obj["error"])[:150])
+RuntimeError: {'type': 'server_error', 'message': "the engine stopped this answer itself because of an error after 84 tokens (not the token limit); the reason is in
